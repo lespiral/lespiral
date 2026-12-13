@@ -396,7 +396,7 @@ for p in pages:
                  description=p.get("description"), og_type="website" if p["path"] == "" else "article",
                  og_image=p.get("og_image"), ld=json_ld("page", p["path"], p.get("seo_title") or p["title"], p.get("description"), lang,
                  p.get("published"), p.get("modified"), p.get("image"), p.get("keyword"), p.get("title")))
-    pending += out.count("[PENDENT]") + out.count("[PER CONFIRMAR")
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
     # /articulos/: el llistat té paginació (/articulos/page/2/...), 9 per pàgina, com ara
     for s in p.get("sections") or []:
         for b in [b for c in s["cols"] for b in c]:
@@ -419,7 +419,7 @@ for i, a in enumerate(articles):
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=newer, older=older,
                  ld=json_ld("article", a["path"], a.get("seo_title") or a["title"], a.get("description"), lang,
                             a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
-    pending += out.count("[PENDENT]") + out.count("[PER CONFIRMAR")
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara
 arch = site["archives"]

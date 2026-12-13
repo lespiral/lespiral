@@ -1,2 +1,32 @@
 User-agent: *
+Allow: /
+
+# Eines de SEO, robots agressius i cercadors estrangers (com a la web anterior)
+User-agent: AhrefsBot
 Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+User-agent: Rogerbot
+Disallow: /
+User-agent: BLEXBot
+Disallow: /
+User-agent: SerpstatBot
+Disallow: /
+User-agent: PetalBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Amazonbot
+Disallow: /
+User-agent: Baiduspider
+Disallow: /
+User-agent: YandexBot
+Disallow: /
+User-agent: Sogou
+Disallow: /
+
+Sitemap: https://lespiral.cat/sitemap_index.xml

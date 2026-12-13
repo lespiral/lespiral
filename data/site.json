@@ -99,17 +99,17 @@
     "label": "Opinión de Google",
     "items": [
       {
-        "name": "Eduardo Murria",
+        "name": "Eduardo",
         "lang": "ca",
         "text": "Grans professionals que m’estan ajudant molt en el pitjor moment en el que m’he trobat. Recomano a qui necesiti ajuda psicologica que contacti amb ells perquè us ajudaran segur."
       },
       {
-        "name": "Sandra Malagarriga",
+        "name": "Sandra",
         "lang": "ca",
         "text": "Recomano 💯 l'Aleix i la pràctica de l'atenció plena (mindfullness) m'ha ajudat a guanyar concentració, més presència, a no aferrar me a les coses, baixar nivell d'estrès...\nMillorar el benestar emocional, mental...és la clau i d vital importància en la societat on vivim."
       },
       {
-        "name": "Carme Lopez",
+        "name": "Carme",
         "lang": "ca",
         "text": "Es un espai de suport molt integral. Professionals propers i atenció molt ajustada al que puguis necessitar"
       }
@@ -134,6 +134,7 @@
       {"title": "Aviso Legal", "href": "/aviso-legal/"},
       {"title": "Política de Privacidad", "href": "/politica-de-privacidad/"},
       {"title": "Política de Cookies", "href": "/politica-de-cookies/"},
+      {"title": "Preferencias de cookies", "href": "/personalizar-cookies/"},
       {"title": "Declaración de Accesibilidad", "href": "/declaracion-de-accesibilidad/"}
     ],
     "kit_digital": [
@@ -141,6 +142,15 @@
       {"src": "2023/05/plan.png", "alt": "Plan de Recuperación, Transformación y Resiliencia"}
     ],
     "copyright": "© L'Espiral · lespiral.cat"
+  },
+  "consent": {
+    "aria": "Aviso sobre el mapa de Google",
+    "text": "Si acepta, verá aquí el mapa de Google: su navegador se conectará a Google (recibe su dirección IP y puede usar cookies). Si no, puede ver la dirección y abrir Google Maps con el enlace «Cómo llegar».",
+    "link": "Política de cookies",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "status_yes": "Ahora: mapa aceptado",
+    "status_no": "Ahora: mapa no aceptado"
   },
   "archives": {
     "category": {"slug": "articulos", "name": "Artículos", "per_page": 10},

@@ -46,19 +46,18 @@
 </div>
 {%- endmacro %}
 
-{# Mapa de la fitxa de Google. No es carrega fins que es clica (sense galetes de Google en entrar a la pàgina) #}
-{# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. No es carrega res de Google fins que es clica «Mostrar el mapa». #}
+{# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. Segueixen l'aviso de consentiment de la web (src/site.js): els iframes no tenen «src» i no es carrega res de Google fins que la persona accepta l'aviso. Mentrestant: «Abrir en Google Maps». #}
 {% macro maps_cards() -%}
 <ul class="cards cards--3 maps">
   {% for l in site.maps.places %}
   <li class="card card--map reveal">
-    <div class="map map--ask" data-map-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" data-map-title="Mapa: {{ l.title }}">
+    <div class="map map--ask">
       <div class="map__ask">
         <span class="map__icon" aria-hidden="true">{{ icon('pin') }}</span>
-        <button type="button" class="btn btn--primary btn--sm map__btn" data-map-show>Mostrar el mapa</button>
         <a class="more map__link" href="https://www.google.com/maps/search/?api=1&amp;query={{ l.map|urlencode }}" rel="noopener" target="_blank">Abrir en Google Maps {{ icon('arrow') }}</a>
-        <p class="map__note">Al mostrar el mapa, tu navegador se conecta a Google. <a href="{{ '/politica-de-cookies/'|u }}">Más información</a></p>
+        <p class="map__note">Para ver aquí el mapa hay que aceptar el aviso de Google. <a href="{{ '/personalizar-cookies/'|u }}">Preferencias de cookies</a></p>
       </div>
+      <iframe data-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" title="Mapa: {{ l.title }}" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
     </div>
     <div class="card__body"><h3 class="card__title">{{ l.title }}</h3>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>{% endif %}</div>
   </li>
@@ -66,12 +65,13 @@
 </ul>
 {%- endmacro %}
 
+{# Mapa de la fitxa de Google. L'iframe no té «src»: la pàgina no es connecta a Google fins que la persona accepta l'aviso (src/site.js). Mentrestant, l'adreça i l'enllaç «Cómo llegar». #}
 {% macro map_box() -%}
 {% set g = site.geo %}{% set c = site.contact %}
 <div class="mapbox">
-  <div class="mapbox__frame" data-map="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near">
-    <button class="btn btn--outline mapbox__btn" type="button">{{ icon('map') }}Mostrar el mapa de Google</button>
+  <div class="mapbox__frame">
     <p class="mapbox__addr">{{ icon('pin') }}<span>{{ c.address }} · {{ c.postal_code }} {{ c.city }}</span></p>
+    <iframe data-src="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near" title="Mapa de Google" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
   </div>
   <p class="mapbox__link"><a href="{{ g.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>
 </div>

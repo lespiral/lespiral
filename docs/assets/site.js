@@ -35,21 +35,6 @@
     Array.prototype.forEach.call(els, function (el) { io.observe(el); });
   }
 
-  // Mapas de Google de /contacto-3/: el iframe se crea al pulsar «Mostrar el mapa» (antes, la página no se conecta a Google)
-  Array.prototype.forEach.call(document.querySelectorAll('[data-map-show]'), function (b) {
-    b.addEventListener('click', function () {
-      var box = b.closest('.map');
-      if (!box) return;
-      var f = document.createElement('iframe');
-      f.title = box.getAttribute('data-map-title') || 'Mapa';
-      f.referrerPolicy = 'no-referrer-when-downgrade';
-      f.src = box.getAttribute('data-map-src');
-      box.textContent = '';
-      box.classList.remove('map--ask');
-      box.appendChild(f);
-    });
-  });
-
   // Vídeos de YouTube: la imatge es canvia pel vídeo en clicar (la pàgina no carrega YouTube fins aleshores)
   Array.prototype.forEach.call(document.querySelectorAll('[data-yt]'), function (a) {
     a.addEventListener('click', function (e) {
@@ -63,18 +48,43 @@
     });
   });
 
-  // Mapa de Google: es carrega quan es clica el botó (abans, la pàgina no es connecta a Google)
-  Array.prototype.forEach.call(document.querySelectorAll('[data-map]'), function (box) {
-    var b = box.querySelector('button');
-    if (!b) return;
-    b.addEventListener('click', function () {
-      var f = document.createElement('iframe');
-      f.src = box.getAttribute('data-map');
-      f.title = 'Mapa de Google';
-      f.loading = 'lazy';
-      f.referrerPolicy = 'no-referrer-when-downgrade';
-      box.appendChild(f);
-      b.remove();
+  // Mapa de Google: la pàgina de contacte no es connecta a Google fins que la persona accepta l'aviso («Aceptar»).
+  // L'elecció es desa al navegador (localStorage, «lespiral-consent-mapa») i a les visites següents el mapa surt sol.
+  // Si rebutja, no es carrega res. Es pot canviar a /personalizar-cookies/ (enllaç «Preferencias de cookies» del peu).
+  (function () {
+    var KEY = 'lespiral-consent-mapa', st = null;
+    try { st = localStorage.getItem(KEY); } catch (e) {}
+    var banner = document.getElementById('consent');
+    var frames = document.querySelectorAll('iframe[data-src]');
+    var status = document.querySelector('[data-consent-status]');
+    function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+    function show() {
+      if (!status) return;
+      var s = document.querySelector('script[data-yes]');
+      status.textContent = st === 'yes' ? s.getAttribute('data-yes') : s.getAttribute('data-no');
+    }
+    function load() {
+      Array.prototype.forEach.call(frames, function (f) {
+        if (!f.getAttribute('src')) {
+          f.setAttribute('loading', 'lazy');
+          f.setAttribute('src', f.getAttribute('data-src'));
+          f.hidden = false;
+        }
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-consent]') : null;
+      if (!b) return;
+      var a = b.getAttribute('data-consent');
+      if (a === 'accept') { save('yes'); st = 'yes'; load(); if (banner) banner.hidden = true; show(); }
+      else if (a === 'reject') {
+        var was = st === 'yes';
+        save('no'); st = 'no'; if (banner) banner.hidden = true;
+        if (was) location.reload(); else show();
+      }
     });
-  });
+    show();
+    if (st === 'yes') load();
+    else if (st === null && frames.length && banner) banner.hidden = false;
+  })();
 })();

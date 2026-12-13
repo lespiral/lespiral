@@ -1,3 +1,8 @@
+/* Lletres servides des d'aquesta mateixa web (Inter i Playfair Display, llicència SIL OFL 1.1: vegeu fonts/LLICENCIA.txt). Cap connexió a Google Fonts. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:300 600;font-display:swap;src:url("fonts/inter-300-600.woff") format("woff")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 600;font-display:swap;src:url("fonts/playfair-display-400-600.woff") format("woff")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 600;font-display:swap;src:url("fonts/playfair-display-italic-400-600.woff") format("woff")}
+
 /* L'Espiral d'Osona · full d'estils
    Direcció visual: la proposta de Gemini (Playfair Display + Inter, aire, targetes amb foto),
    amb els blaus del logo de L'Espiral d'Osona. */
@@ -614,8 +619,7 @@ main{padding-top:var(--topbar)}
 .project-link__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 22px;padding-top:20px;padding-bottom:20px;text-align:center}
 .project-link p{font:500 18px/1.4 var(--serif);color:var(--c900)}
 
-/* ================================================================
-   Fase 1 de millores (13/12/2026) · solo diseño visual, accesibilidad y móvil.
+/* =========================================================   Fase 1 de millores (13/12/2026) · solo diseño visual, accesibilidad y móvil.
    No cambia URLs, títulos, H1, menú, enlaces, imágenes ni datos estructurados.
    ================================================================ */
 
@@ -645,12 +649,12 @@ main{padding-top:var(--topbar)}
 .card--map:hover{transform:none}
 .map{aspect-ratio:4/3;background:var(--stone)}
 .map iframe{width:100%;height:100%;border:0;display:block}
-.map--ask{display:flex;align-items:center;justify-content:center;padding:20px;background:var(--c50)}
+.map--ask{position:relative;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--c50)}
+.map--ask iframe{position:absolute;inset:0}
+.map--ask:has(iframe:not([hidden])) .map__ask{visibility:hidden}
 .map__ask{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;max-width:300px}
 .map__icon{width:38px;height:38px;color:var(--c600)}
 .map__icon .i{width:100%;height:100%}
-.map__btn{display:none}
-.js .map__btn{display:inline-flex}
 .map__link{padding-top:0}
 .map__note{margin:6px 0 0;font-size:14px!important;line-height:1.45;color:var(--muted)}
 .map__note a{color:var(--c700);text-decoration:underline;text-underline-offset:2px}
@@ -829,3 +833,16 @@ main{padding-top:var(--topbar)}
   .maps{gap:16px}
 }
 .pagehead a:not(.btn):not([class]){color:#fff;text-decoration:underline}
+=======
+/* Aviso del mapa de Google: caixa petita fixa a baix; «Aceptar» i «Rechazar» tenen exactament el mateix aspecte, mida i color */
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:100;max-width:760px;margin:0 auto;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:0 10px 34px rgba(0,0,0,.22);padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.consent[hidden]{display:none}
+.consent p{margin:0;flex:1 1 320px;font-size:15px;line-height:1.5}
+.consent p a{text-decoration:underline;text-underline-offset:3px}
+.consent__btns{display:flex;flex-wrap:wrap;gap:10px}
+.consent__btn{background:#fff;color:var(--c800);border:1px solid var(--c700);min-width:110px}
+.consent__btn:hover{background:var(--c50);color:var(--c900)}
+.consent__btn:focus-visible{outline:3px solid var(--c400);outline-offset:2px}
+.consent__btns--page{margin:1.2em 0 .6em}
+.consent__status{font-weight:600;color:var(--ink);margin:.2em 0 0}
+.consent__btns--page .consent__btn{min-width:210px}

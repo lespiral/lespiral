@@ -5,10 +5,10 @@ Web estàtica de L'Espiral, el centre de psicoteràpia del Prat de Llobregat. Su
 `lespiral/espiralosona` i `lespiral/elarasocial`): dades en JSON, plantilles i un sol full d'estils.
 Es publica amb GitHub Pages des de la carpeta `docs/` de la branca `main`.
 
-Estat (9/11/2026, fase 4 tancada): web sencera i comprovada a l'adreça de proves (226 pàgines, 35 adreces antigues
-redirigides), amb les ressenyes (decisió 7) i els textos de galetes (decisió 8) aprovats per l'Aleix. Cap marca
-`[PENDENT]`. Les decisions (D1–D21) són al pla de treball del projecte de Claude i a l'inventari. Següent pas: el canvi
-de DNS (fase 5), només amb l'OK de l'Aleix.
+Estat (13/12/2026, fase 5 feta): la web és a https://lespiral.cat/ des del 13/12/2026 (226 pàgines, 35 adreces
+antigues redirigides, cap marca `[PENDENT]`). Les decisions (D1–D21) i el detall del canvi són al pla de treball del
+projecte de Claude (i al document «estat-dns-i-fase-5») i a l'inventari. Ara: seguiment (fase 6). El WordPress antic
+segueix a Bluehost sense tocar fins que l'Aleix decideixi què se'n fa.
 
 ## On és cada cosa
 
@@ -78,11 +78,17 @@ El títol i la descripció per a Google (`seo_title`, `description`) són els qu
 ## Publicació
 
 - GitHub Pages, branca `main`, carpeta `/docs`.
-- L'adreça i si surt als cercadors són a `data/site.json`, a `publish`. Ara: `https://lespiral.github.io/lespiral/`
-  i `"index": false` (proves, amb noindex).
-- El dia del canvi de domini (fase 5, només amb l'OK de l'Aleix): fitxer `CNAME` amb `lespiral.cat`,
-  `publish` a `https://lespiral.cat/` i `"index": true`, i als DNS de Bluehost només el registre A de l'arrel
-  (les 4 IP de GitHub Pages) i el CNAME `www` → `lespiral.github.io`. El correu i els subdominis no es toquen.
+- L'adreça i si surt als cercadors són a `data/site.json`, a `publish`. Ara: `https://lespiral.cat/` i
+  `"index": true`. El fitxer `CNAME` de l'arrel (`lespiral.cat`) és imprescindible: `build.py` buida `docs/` i només
+  hi torna a posar `docs/CNAME` si el troba a l'arrel; sense ell, GitHub Pages perdria el domini.
+- Domini (des del 13/12/2026): GitHub › Settings › Pages amb el domini personalitzat `lespiral.cat` i «Enforce HTTPS».
+  El domini és verificat al compte `lespiral` (TXT `_github-pages-challenge-lespiral`; no s'ha d'esborrar).
+- DNS: a SWPanel (SWHosting), no a Bluehost. A l'arrel, els 4 registres A de GitHub Pages (185.199.108.153,
+  185.199.109.153, 185.199.110.153, 185.199.111.153) i el CNAME `www` → `lespiral.github.io`. El correu (Google
+  Workspace: MX, SPF, DKIM, DMARC) i els TXT de verificació no es toquen.
+- Per tornar enrere (si mai calgués): a SWPanel, un sol A de l'arrel a 162.241.217.234 (el WordPress de Bluehost) i
+  el CNAME `www` → `lespiral.cat`.
+- Canvis de contingut: branca i vista prèvia; es publiquen a `main` quan l'Aleix diu «publica».
 
 ## Importació del WordPress (una vegada)
 

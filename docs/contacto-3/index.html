@@ -18,10 +18,9 @@
   <link rel="alternate" type="application/rss+xml" title="L&#39;Espiral &raquo; Feed" href="/feed/">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-  <link rel="stylesheet" href="/assets/site.css?v=1797184643">
+  <link rel="preload" href="/assets/fonts/inter-300-600.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/assets/fonts/playfair-display-400-600.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=1797189251">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Place", "@id": "https://lespiral.cat/#place", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Jaume Casanovas, 177, local 2", "addressLocality": "El Prat de Llobregat", "addressRegion": "Barcelona", "postalCode": "08820", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": "41.3218699", "longitude": "2.0949635"}, "hasMap": "https://www.google.com/maps/search/?api=1&query=41.3218699,2.0949635"}, {"@type": "Organization", "@id": "https://lespiral.cat/#organization", "name": "L'Espiral", "url": "https://lespiral.cat", "email": "lespiral@lespiral.cat", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Jaume Casanovas, 177, local 2", "addressLocality": "El Prat de Llobregat", "addressRegion": "Barcelona", "postalCode": "08820", "addressCountry": "ES"}, "telephone": "+34 626 627 124", "location": {"@id": "https://lespiral.cat/#place"}, "logo": {"@type": "ImageObject", "@id": "https://lespiral.cat/#logo", "url": "https://lespiral.cat/wp-content/uploads/2023/05/Lespiral-terapia-gestalt-favicon.jpg", "caption": "L'Espiral", "inLanguage": "es"}, "sameAs": ["https://www.facebook.com/Lespiral.cat/", "https://twitter.com/lespiralcat"]}, {"@type": "WebSite", "@id": "https://lespiral.cat/#website", "url": "https://lespiral.cat", "name": "L'Espiral", "publisher": {"@id": "https://lespiral.cat/#organization"}, "inLanguage": "es"}, {"@type": "WebPage", "@id": "https://lespiral.cat/contacto-3/#webpage", "url": "https://lespiral.cat/contacto-3/", "name": "Contacto - L'Espiral", "isPartOf": {"@id": "https://lespiral.cat/#website"}, "inLanguage": "es", "datePublished": "2023-05-21", "dateModified": "2026-05-06"}, {"@type": "Person", "@id": "https://lespiral.cat/#aleix-boronat", "name": "Aleix Boronat", "worksFor": {"@id": "https://lespiral.cat/#organization"}}, {"@type": "Article", "@id": "https://lespiral.cat/contacto-3/#richSnippet", "headline": "Contacto", "description": "Contacta con nosotros para una atención personalizada online o en El Prat de Llobregat.", "datePublished": "2023-05-21", "dateModified": "2026-05-06", "author": {"@id": "https://lespiral.cat/#aleix-boronat", "name": "Aleix Boronat"}, "publisher": {"@id": "https://lespiral.cat/#organization"}, "isPartOf": {"@id": "https://lespiral.cat/contacto-3/#webpage"}, "mainEntityOfPage": {"@id": "https://lespiral.cat/contacto-3/#webpage"}, "inLanguage": "es", "keywords": "contacto"}]}</script></head>
 <body>
   <a class="skip" href="#contingut">Ir al contenido</a>
@@ -93,9 +92,9 @@
 <section class="band band--soft">
   <div class="wrap">
     <div class="single"><div class="mapbox">
-  <div class="mapbox__frame" data-map="https://maps.google.com/maps?q=L%27Espiral.%20Psic%C3%B2legs%20i%20Terapeutes%20Gestalt%20al%20Prat%20de%20Llobregat%2C%20Carrer%20de%20Jaume%20Casanovas%2C%20177%2C%20local%202%2C%2008820%20El%20Prat%20de%20Llobregat&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near">
-    <button class="btn btn--outline mapbox__btn" type="button"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Mostrar el mapa de Google</button>
+  <div class="mapbox__frame">
     <p class="mapbox__addr"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg><span>Carrer de Jaume Casanovas, 177, local 2 · 08820 El Prat de Llobregat</span></p>
+    <iframe data-src="https://maps.google.com/maps?q=L%27Espiral.%20Psic%C3%B2legs%20i%20Terapeutes%20Gestalt%20al%20Prat%20de%20Llobregat%2C%20Carrer%20de%20Jaume%20Casanovas%2C%20177%2C%20local%202%2C%2008820%20El%20Prat%20de%20Llobregat&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near" title="Mapa de Google" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
   </div>
   <p class="mapbox__link"><a href="https://www.google.com/maps/search/?api=1&amp;query=L%27Espiral.%20Psic%C3%B2legs%20i%20Terapeutes%20Gestalt%20al%20Prat%20de%20Llobregat%2C%20Carrer%20de%20Jaume%20Casanovas%2C%20177" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M237.33,106.21,61.41,41l-.16-.05A16,16,0,0,0,40.9,61.25a1,1,0,0,0,.05.16l65.26,175.92A15.77,15.77,0,0,0,121.28,248h.3a15.77,15.77,0,0,0,15-11.29l.06-.2,21.84-78,78-21.84.2-.06a16,16,0,0,0,.62-30.38ZM149.84,144.3a8,8,0,0,0-5.54,5.54L121.3,232l-.06-.17L56,56l175.82,65.22.16.06Z"/></svg>Cómo llegar (Google Maps)</a></p>
 </div>
@@ -128,7 +127,7 @@
         <p class="footer__h">Otros proyectos</p>
         <ul><li><a href="https://espiralosona.com/" rel="noopener">L&#39;Espiral d&#39;Osona</a></li><li><a href="https://elarasocial.com/" rel="noopener">Elara Social</a></li><li><a href="https://mindfulnesssensiblealtrauma.com/" rel="noopener">Mindfulness Sensible al Trauma</a></li></ul>
         <p class="footer__h footer__h--legal">Legal</p>
-        <ul><li><a href="/aviso-legal/">Aviso Legal</a></li><li><a href="/politica-de-privacidad/">Política de Privacidad</a></li><li><a href="/politica-de-cookies/">Política de Cookies</a></li><li><a href="/declaracion-de-accesibilidad/">Declaración de Accesibilidad</a></li></ul>
+        <ul><li><a href="/aviso-legal/">Aviso Legal</a></li><li><a href="/politica-de-privacidad/">Política de Privacidad</a></li><li><a href="/politica-de-cookies/">Política de Cookies</a></li><li><a href="/personalizar-cookies/">Preferencias de cookies</a></li><li><a href="/declaracion-de-accesibilidad/">Declaración de Accesibilidad</a></li></ul>
       </nav>
     </div>
     <div class="wrap footer__kit">
@@ -137,7 +136,15 @@
     <div class="wrap footer__bottom"><p>© L&#39;Espiral · lespiral.cat</p></div>
   </footer>
 
+  <div class="consent" id="consent" role="region" aria-label="Aviso sobre el mapa de Google" hidden>
+    <p>Si acepta, verá aquí el mapa de Google: su navegador se conectará a Google (recibe su dirección IP y puede usar cookies). Si no, puede ver la dirección y abrir Google Maps con el enlace «Cómo llegar». <a href="/politica-de-cookies/">Política de cookies</a></p>
+    <div class="consent__btns">
+      <button type="button" class="btn btn--sm consent__btn" data-consent="accept">Aceptar</button>
+      <button type="button" class="btn btn--sm consent__btn" data-consent="reject">Rechazar</button>
+    </div>
+  </div>
+
   <a class="wa-float" href="https://wa.me/34626627124" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.5 5 5.15-1.35A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.06.8.82-2.98-.2-.31a8.2 8.2 0 1 1 6.94 3.82zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43l-.76-1.83c-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.8 2.8 0 0 0-.87 2.07 4.8 4.8 0 0 0 1 2.56 11 11 0 0 0 4.2 3.72c1.57.68 2.18.74 2.97.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
-  <script src="/assets/site.js?v=1797184643" defer></script>
+  <script src="/assets/site.js?v=1797189251" data-yes="Ahora: mapa aceptado" data-no="Ahora: mapa no aceptado" defer></script>
 </body>
 </html>

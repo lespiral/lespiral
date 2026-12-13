@@ -46,13 +46,13 @@
 </div>
 {%- endmacro %}
 
-{# Mapa de la fitxa de Google. No es carrega fins que es clica (sense galetes de Google en entrar a la pàgina) #}
+{# Mapa de la fitxa de Google. L'iframe no té «src»: la pàgina no es connecta a Google fins que la persona accepta l'aviso (src/site.js). Mentrestant, l'adreça i l'enllaç «Cómo llegar». #}
 {% macro map_box() -%}
 {% set g = site.geo %}{% set c = site.contact %}
 <div class="mapbox">
-  <div class="mapbox__frame" data-map="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near">
-    <button class="btn btn--outline mapbox__btn" type="button">{{ icon('map') }}Mostrar el mapa de Google</button>
+  <div class="mapbox__frame">
     <p class="mapbox__addr">{{ icon('pin') }}<span>{{ c.address }} · {{ c.postal_code }} {{ c.city }}</span></p>
+    <iframe data-src="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near" title="Mapa de Google" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
   </div>
   <p class="mapbox__link"><a href="{{ g.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>
 </div>

@@ -29,9 +29,8 @@
   <link rel="alternate" type="application/rss+xml" title="{{ site.name }} &raquo; Feed" href="{{ '/feed/'|u }}">
   <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/img/favicon-48.png'|u }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png'|u }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="preload" href="{{ '/assets/fonts/inter-300-600.woff'|u }}" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/playfair-display-400-600.woff'|u }}" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/site.css'|u }}?v={{ version }}">
   {% if ld %}<script type="application/ld+json">{{ ld }}</script>{% endif %}
 </head>
@@ -103,7 +102,16 @@
     <div class="wrap footer__bottom"><p>{{ site.footer.copyright }}</p></div>
   </footer>
 
+  {# Aviso del mapa de Google: només es mostra a la pàgina que té mapa i mentre no s'hagi triat (src/site.js). #}
+  <div class="consent" id="consent" role="region" aria-label="{{ site.consent.aria }}" hidden>
+    <p>{{ site.consent.text }} <a href="{{ '/politica-de-cookies/'|u }}">{{ site.consent.link }}</a></p>
+    <div class="consent__btns">
+      <button type="button" class="btn btn--sm consent__btn" data-consent="accept">{{ site.consent.accept }}</button>
+      <button type="button" class="btn btn--sm consent__btn" data-consent="reject">{{ site.consent.reject }}</button>
+    </div>
+  </div>
+
   <a class="wa-float" href="{{ site.contact.whatsapp }}" rel="noopener" aria-label="Escríbenos por WhatsApp">{{ icon('whatsapp') }}</a>
-  <script src="{{ '/assets/site.js'|u }}?v={{ version }}" defer></script>
+  <script src="{{ '/assets/site.js'|u }}?v={{ version }}" data-yes="{{ site.consent.status_yes }}" data-no="{{ site.consent.status_no }}" defer></script>
 </body>
 </html>

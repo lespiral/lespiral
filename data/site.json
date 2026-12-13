@@ -57,6 +57,27 @@
     "email": "lespiral@lespiral.cat",
     "hours": [["Lunes a viernes", "8:00–21:00"], ["Sábado", "10:00–14:00"]]
   },
+  "maps": {
+    "places": [
+      {
+        "title": "L'Espiral del Prat",
+        "text": "Carrer de Jaume Casanovas, 177, local 2, 08820 El Prat de Llobregat",
+        "map": "L'Espiral. Psicòlegs i Terapeutes Gestalt al Prat de Llobregat, Carrer de Jaume Casanovas, 177, 08820 El Prat de Llobregat",
+        "zoom": 16,
+        "directions": true
+      },
+      {
+        "title": "L'Espiral d'Osona",
+        "map": "Ronda de Francesc Camprodon 25, 08500 Vic",
+        "zoom": 16
+      },
+      {
+        "title": "L'Espiral de Barcelona",
+        "map": "Gestalt Mindfulness - L'Espiral - Psicoteràpia i Mindfulness Barcelona",
+        "zoom": 14
+      }
+    ]
+  },
   "geo": {
     "lat": "41.3218699",
     "lng": "2.0949635",

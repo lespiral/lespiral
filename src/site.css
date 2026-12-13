@@ -613,3 +613,177 @@ main{padding-top:var(--topbar)}
 .project-link{background:var(--c100);border-bottom:1px solid var(--c200)}
 .project-link__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 22px;padding-top:20px;padding-bottom:20px;text-align:center}
 .project-link p{font:500 18px/1.4 var(--serif);color:var(--c900)}
+
+/* ================================================================
+   Fase 1 de millores (13/12/2026) · solo diseño visual, accesibilidad y móvil.
+   No cambia URLs, títulos, H1, menú, enlaces, imágenes ni datos estructurados.
+   ================================================================ */
+
+/* C · Contraste AA y foco visible */
+.footer__bottom{color:#a8a29e}
+.panel--dark :is(h1,h2,h3,h4,h5,h6),.band--dark :is(h1,h2,h3,h4,h5,h6){color:#fff}
+.footer a:focus-visible,.pagehead a:focus-visible,.band--dark a:focus-visible,.band--photo-img a:focus-visible,.panel--dark a:focus-visible,.mbar a:focus-visible{outline-color:#fff}
+.btn:focus-visible,.more:focus-visible,.menu__item>a:focus-visible,.menu-btn:focus-visible,.faq summary:focus-visible,.bio__btn:focus-visible{outline:3px solid var(--c500);outline-offset:3px}
+.pagehead .btn:focus-visible,.band--dark .btn:focus-visible,.band--photo-img .btn:focus-visible,.panel--dark .btn:focus-visible{outline-color:#fff}
+.pagehead--photo::before,.band--photo-img::before{background:linear-gradient(rgba(16,42,79,.8),rgba(16,42,79,.74))}
+.hero--photo::before{background:linear-gradient(rgba(16,42,79,.8),rgba(16,42,79,.7))}
+
+/* «Próximamente»: etiqueta apagada, parece texto y no enlace */
+.more--off{font:italic 400 15px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+
+/* F · Etiqueta de idioma de los cursos */
+.course-tag{align-self:flex-start;display:inline-block;background:var(--c100);color:var(--c900);font:600 14px/1 var(--sans);letter-spacing:.03em;padding:7px 12px;border-radius:999px;margin:0}
+
+/* E · Portada: el texto no espera al JavaScript (fundido corto) y aparición más ágil del resto */
+.js .pagehead__in.reveal{opacity:1;transform:none;transition:none;animation:heroIn .35s ease-out both}
+@keyframes heroIn{from{opacity:0}to{opacity:1}}
+.js .reveal{transform:translateY(16px);transition:opacity .3s ease-out,transform .3s ease-out}
+@media (prefers-reduced-motion:reduce){.js .pagehead__in.reveal{animation:none}.js .reveal{transform:none}}
+
+/* G · /contacto-3/: tres mapas (se cargan al pulsar) */
+.maps{align-items:stretch}
+.card--map:hover{transform:none}
+.map{aspect-ratio:4/3;background:var(--stone)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.map--ask{display:flex;align-items:center;justify-content:center;padding:20px;background:var(--c50)}
+.map__ask{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;max-width:300px}
+.map__icon{width:38px;height:38px;color:var(--c600)}
+.map__icon .i{width:100%;height:100%}
+.map__btn{display:none}
+.js .map__btn{display:inline-flex}
+.map__link{padding-top:0}
+.map__note{margin:6px 0 0;font-size:14px!important;line-height:1.45;color:var(--muted)}
+.map__note a{color:var(--c700);text-decoration:underline;text-underline-offset:2px}
+.card--map .card__body{padding:20px 22px 22px}
+.card--map .card__title{font-size:19px;margin-bottom:4px}
+.card--map p{font-size:15px;color:var(--muted)}
+.card--map .mapbox__link{margin-top:10px}
+
+/* Biografías del equipo: en escritorio, todo visible; el botón solo aparece en móvil */
+.bio__less{display:none}
+.bio[open] .bio__more{display:none}
+.bio[open] .bio__less{display:inline}
+@supports selector(::details-content){
+  .bio::details-content{content-visibility:visible}
+  .bio__btn{display:none}
+}
+
+/* D · Barra fija del móvil */
+.mbar{display:none}
+@media print{.mbar{display:none!important}}
+@media (max-width:768px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:95;height:calc(56px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:var(--c800);box-shadow:0 -4px 16px rgba(28,25,23,.14)}
+  .mbar a{flex:1 1 50%;display:flex;align-items:center;justify-content:center;gap:9px;min-height:56px;font:600 16px/1 var(--sans);text-decoration:none}
+  .mbar__call{background:var(--c800);color:#fff}
+  .mbar__call:hover{color:#fff}
+  .mbar__wa{background:var(--wa);color:var(--wa-ink)}
+  .mbar__wa:hover{color:var(--wa-ink)}
+  .mbar .i{width:20px;height:20px}
+  .mbar ~ .wa-float{display:none}
+  body:has(.mbar) .footer{padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))}
+}
+
+/* B + C · Móvil compacto (solo ≤640 px; el escritorio no cambia) */
+@media (max-width:640px){
+  /* Espacios verticales */
+  .band{padding:32px 0}
+  .band--slim{padding:30px 0}
+  .band--actions{padding:28px 0}
+  .band__head{margin-bottom:20px}
+  .band__intro{margin-top:12px}
+  .band__title::after{margin-top:14px}
+  .cards{gap:14px}
+  .cols{gap:22px}
+  .cols + .cols,.cards + .cols,.cols + .cards,.split + *{margin-top:22px}
+  .split,.split--img-left{gap:22px}
+  .pagehead{padding:48px 0 54px}
+  .hero--photo::before{background:linear-gradient(180deg,rgba(16,42,79,.8) 0%,rgba(16,42,79,.74) 62%,rgba(16,42,79,.14) 80%,rgba(16,42,79,.04) 100%)}
+  .band--help{margin-top:-56px}
+  .band--help + .band{padding-top:56px}
+  .pagehead:has(+ .band--help){padding-bottom:110px}
+  .panel{padding:20px 18px}
+  .single>*+*,.col>*+*,.panel>*+*{margin-top:12px}
+  .actions{margin-top:22px}
+  .footer{padding-top:44px}
+  .footer__in{gap:26px}
+  .footer__bottom{margin-top:30px}
+  .quote__mark{height:26px}
+
+  /* Tarjetas: imagen 16:9, descripción a 3 líneas, toda la tarjeta es un enlace */
+  .cards .card__media{aspect-ratio:16/9}
+  .card__body{padding:14px 16px 2px}
+  .card__body>*+*{margin-top:6px}
+  .card__title{font-size:19px;margin-bottom:0}
+  .card__body .b-p,.card__body .b-p--short{font-size:15px;line-height:1.5}
+  .cards .card{position:relative}
+  .cards .card:has(.more) .card__body>p.b-p:not(.course-tag){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card__body .more{padding:0;min-height:44px;margin-top:6px}
+  .card__body .more::after{content:"";position:absolute;inset:0;z-index:1}
+  .cards .card__media a,.cards .card__title a,.cards .card__body p a{position:relative;z-index:2}
+  .cards .card__title a{display:block;padding:10px 0;margin:-10px 0}
+  .cards .card:has(.more:focus-visible){outline:3px solid var(--c500);outline-offset:2px}
+  .cards .card .more:focus-visible{outline:0}
+  .card__body .more--off{padding:6px 0 14px;min-height:0}
+  .course-tag{margin-bottom:2px}
+
+  /* Equipo: foto desde arriba y biografía a 4 líneas con botón «Ver formación completa» */
+  .page-el-equipo-de-profesionales .cards .card{display:grid;grid-template-columns:112px 1fr}
+  .page-el-equipo-de-profesionales .cards .card__media{aspect-ratio:auto;min-height:150px}
+  .page-el-equipo-de-profesionales .cards .card__media img{object-position:50% 12%}
+  .page-el-equipo-de-profesionales .card__body{padding:12px 14px 2px;min-width:0}
+  @supports selector(::details-content){
+    .bio{display:flex;flex-direction:column}
+    .bio__btn{display:flex;order:2}
+    .bio::details-content{order:1}
+    .bio:not([open])>p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  }
+  .bio__btn{align-items:center;min-height:44px;cursor:pointer;list-style:none;color:var(--c700);font:600 14px/1.2 var(--sans)}
+  .bio__btn::-webkit-details-marker{display:none}
+  .bio__btn::after{content:"";width:8px;height:8px;margin-left:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  .bio[open] .bio__btn::after{transform:rotate(-135deg)}
+  .bio__btn::marker{content:""}
+
+  /* Tamaños de texto y zonas táctiles */
+  .more,.badge,.band__kicker,.footer__h,.footer__bottom,.post__date,.article__kicker,.video__note,.postnav a span,.entry figcaption,.b-img figcaption,.review__who,.brand__sub{font-size:14px}
+  .btn--sm{min-height:44px}
+  .menu__cta .btn{min-height:48px}
+  .menu__item>a{padding:14px 10px}
+  .menu__sub a{padding:12px 10px}
+  .phone-big{min-height:44px}
+  .footer ul{gap:0}
+  .footer li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  :is(h1,h2,h3,h4,h5,h6).b-h:not(.card__title) a,.b-p--short:not(.card__title) a{display:inline-block;padding:11px 0;margin:-11px 0}
+  .b-list li:not(.b-list__phone) a{display:inline-block;padding:11px 0;margin:-11px 0}
+  .map__link,.mapbox__link a{display:inline-flex;align-items:center;min-height:44px}
+  .footer__contact li{align-items:center}
+  .footer__contact .i{margin-top:0}
+  .footer__social a{width:44px;height:44px}
+  .tag{display:inline-flex;align-items:center;min-height:44px}
+  .pager a,.pager span{min-width:44px;height:44px}
+  .postnav a{min-height:44px;justify-content:center}
+
+  /* Texto de lectura algo más compacto (16 px, interlineado 1,58) */
+  body{font-size:16px;line-height:1.58}
+  .b-p,.b-text,.prose--before{font-size:16px}
+  .prose__text>*+*,.b-text>*+*{margin-top:10px}
+  .benefits__list{gap:12px}
+  .benefits__list li{font-size:16px}
+  .tile{padding:12px 14px}
+
+  /* Artículos y logos grandes */
+  .posts{gap:14px}
+  .post__img img{aspect-ratio:16/9}
+  .post__body{padding:14px 16px 16px;gap:6px}
+  .post__title{font-size:19px}
+  .post__summary{font-size:15px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:none}
+  .panel .b-img img{max-height:130px;width:auto}
+  .review{padding:18px}
+  .faq summary{padding:14px 16px}
+  .faq__body{padding:0 16px 16px 44px}
+  .footer__logos img{height:34px}
+
+  /* /contacto-3/: el logo grande se encoge */
+  .page-contacto-3 .b-img img{max-width:130px}
+  .maps{gap:16px}
+}
+.pagehead a:not(.btn):not([class]){color:#fff;text-decoration:underline}

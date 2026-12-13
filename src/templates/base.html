@@ -2,7 +2,7 @@
 <html lang="{{ lang or site.lang }}">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   {# «js»: els blocs poden aparèixer suaument (src/site.js). Si site.js no arriba a carregar, al cap de 4 s es treu i tot es veu quiet. #}
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.espiralMoviment)document.documentElement.classList.remove("js")},4000)</script>
   <title>{{ page_title }}</title>
@@ -67,7 +67,7 @@
     </div>
   </header>
 
-  <main id="contingut">
+  <main id="contingut" class="page-{{ (path|replace('/', '--')) or 'home' }}">
 {% block content %}{% endblock %}
   </main>
 
@@ -103,6 +103,8 @@
     <div class="wrap footer__bottom"><p>{{ site.footer.copyright }}</p></div>
   </footer>
 
+  {# Barra fija del móvil (solo ≤768 px): llamar y WhatsApp. No sale en /contacto-3/, que ya tiene los botones. No carga nada de terceros. #}
+  {% if path != "contacto-3" %}<nav class="mbar" aria-label="Contacto rápido"><a class="mbar__call" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}<span>Llamar</span></a><a class="mbar__wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}<span>WhatsApp</span></a></nav>{% endif %}
   <a class="wa-float" href="{{ site.contact.whatsapp }}" rel="noopener" aria-label="Escríbenos por WhatsApp">{{ icon('whatsapp') }}</a>
   <script src="{{ '/assets/site.js'|u }}?v={{ version }}" defer></script>
 </body>

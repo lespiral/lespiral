@@ -26,11 +26,29 @@
   if (reduce || !('IntersectionObserver' in window)) {
     Array.prototype.forEach.call(els, function (el) { el.classList.add('is-in'); });
   } else {
+    // Se activan un poco antes de entrar en pantalla (160 px) y, si ya quedaron por encima (salto a un ancla, scroll rápido), se muestran al instante: sin huecos en blanco.
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
-    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+      entries.forEach(function (e) {
+        if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px 160px 0px' });
     Array.prototype.forEach.call(els, function (el) { io.observe(el); });
   }
+
+  // Mapas de Google de /contacto-3/: el iframe se crea al pulsar «Mostrar el mapa» (antes, la página no se conecta a Google)
+  Array.prototype.forEach.call(document.querySelectorAll('[data-map-show]'), function (b) {
+    b.addEventListener('click', function () {
+      var box = b.closest('.map');
+      if (!box) return;
+      var f = document.createElement('iframe');
+      f.title = box.getAttribute('data-map-title') || 'Mapa';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.src = box.getAttribute('data-map-src');
+      box.textContent = '';
+      box.classList.remove('map--ask');
+      box.appendChild(f);
+    });
+  });
 
   // Vídeos de YouTube: la imatge es canvia pel vídeo en clicar (la pàgina no carrega YouTube fins aleshores)
   Array.prototype.forEach.call(document.querySelectorAll('[data-yt]'), function (a) {

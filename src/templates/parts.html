@@ -47,6 +47,25 @@
 {%- endmacro %}
 
 {# Mapa de la fitxa de Google. No es carrega fins que es clica (sense galetes de Google en entrar a la pàgina) #}
+{# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. No es carrega res de Google fins que es clica «Mostrar el mapa». #}
+{% macro maps_cards() -%}
+<ul class="cards cards--3 maps">
+  {% for l in site.maps.places %}
+  <li class="card card--map reveal">
+    <div class="map map--ask" data-map-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" data-map-title="Mapa: {{ l.title }}">
+      <div class="map__ask">
+        <span class="map__icon" aria-hidden="true">{{ icon('pin') }}</span>
+        <button type="button" class="btn btn--primary btn--sm map__btn" data-map-show>Mostrar el mapa</button>
+        <a class="more map__link" href="https://www.google.com/maps/search/?api=1&amp;query={{ l.map|urlencode }}" rel="noopener" target="_blank">Abrir en Google Maps {{ icon('arrow') }}</a>
+        <p class="map__note">Al mostrar el mapa, tu navegador se conecta a Google. <a href="{{ '/politica-de-cookies/'|u }}">Más información</a></p>
+      </div>
+    </div>
+    <div class="card__body"><h3 class="card__title">{{ l.title }}</h3>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>{% endif %}</div>
+  </li>
+  {% endfor %}
+</ul>
+{%- endmacro %}
+
 {% macro map_box() -%}
 {% set g = site.geo %}{% set c = site.contact %}
 <div class="mapbox">
@@ -107,9 +126,10 @@
 {%- endmacro %}
 
 {# Una llista de blocs. Els botons seguits van junts. «card»: dins d'una targeta (els botons són enllaços «més»). #}
-{% macro blocks(list, page=none, paged=none, card=false, dark=false) -%}
+{% macro blocks(list, page=none, paged=none, card=false, dark=false, bio=false) -%}
 {% for b in list|group_buttons %}
-  {% if b.t == 'h' %}{{ heading(b, 'card__title' if card and b.tag in ('h2','h3','h4') else '') }}
+  {% if b.t == 'h' and bio and b.tag not in ('h1','h2','h3','h4','h5','h6') and (b.html|plain|length) > 170 %}<details class="bio"><summary class="bio__btn"><span class="bio__more">Ver formación completa</span><span class="bio__less">Ocultar formación</span></summary>{{ heading(b) }}</details>
+  {% elif b.t == 'h' %}{{ heading(b, 'card__title' if card and b.tag in ('h2','h3','h4') else '') }}
   {% elif b.t == 'text' %}<div class="b-text">{{ b.html|fix }}</div>
   {% elif b.t == 'img' %}
     <figure class="b-img">{% if b.href %}<a href="{{ b.href|u }}"{% if b.href.startswith('http') %} rel="noopener"{% endif %}>{% endif %}{{ image(b.src, b.alt) }}{% if b.href %}</a>{% endif %}{% if b.caption %}<figcaption>{{ b.caption }}</figcaption>{% endif %}</figure>
@@ -130,6 +150,8 @@
   {% elif b.t == 'articles' %}{{ articles_block(b, page, paged) }}
   {% elif b.t == 'contacte' %}{{ contact_box() }}
   {% elif b.t == 'mapa' %}{{ map_box() }}
+  {% elif b.t == 'mapes' %}{{ maps_cards() }}
+  {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}
 {%- endmacro %}
@@ -144,7 +166,7 @@
     {% set im = c|selectattr('t', 'equalto', 'img')|first %}
     <li class="card reveal">
       <div class="card__media">{% if im.href %}<a href="{{ im.href|u }}" tabindex="-1"{% if im.href.startswith('http') %} rel="noopener"{% endif %}>{% endif %}{{ image(im.src, im.alt, '(max-width: 700px) 100vw, 400px') }}{% if im.href %}</a>{% endif %}</div>
-      <div class="card__body">{{ blocks(c|reject('sameas', im)|list, page, paged, true) }}</div>
+      <div class="card__body">{{ blocks(c|reject('sameas', im)|list, page, paged, true, false, page and page.path == 'el-equipo-de-profesionales') }}</div>
     </li>
     {% endfor %}
   </ul>

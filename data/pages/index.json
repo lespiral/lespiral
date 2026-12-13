@@ -144,12 +144,12 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Lo hacemos a través de las actitudes, principios y técnicas que son propias de nuestra manera de trabajar. Con ellas, te ayudamos a amplia la consciencia de tus dificultades y tus recursos."
+      "html": "Lo hacemos a través de las actitudes, principios y técnicas que son propias de nuestra manera de trabajar. Con ellas, te ayudamos a ampliar la consciencia de tus dificultades y tus recursos."
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Para que tu mismo puedas llegar a proponerte tus propias metas y a dar libre, creativa y responsablemente respuesta a tus conflictos contigo mismo y con el entorno."
+      "html": "Para que tú mismo puedas llegar a proponerte tus propias metas y a dar libre, creativa y responsablemente respuesta a tus conflictos contigo mismo y con el entorno."
      }
     ],
     [
@@ -437,7 +437,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Carls Gustav Jung"
+      "html": "Carl Gustav Jung"
      }
     ]
    ],
@@ -632,6 +632,11 @@
    "cols": [
     [
      {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
+     {
       "t": "img",
       "src": "2023/10/casos-ansiedad-historias.jpg",
       "alt": "Casos Ansiedad",
@@ -656,6 +661,11 @@
      }
     ],
     [
+     {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
      {
       "t": "img",
       "src": "2024/08/miedo-ansiedad-mindfulness-taller.jpg",
@@ -682,6 +692,11 @@
     ],
     [
      {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
+     {
       "t": "img",
       "src": "2024/08/sanar-la-ansiedad.jpg",
       "alt": "sanar-la-ansiedad.jpg",
@@ -696,7 +711,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Con este ccurso podras hacer frente a las creencias y los pensamientos que te hacen sufrir.<br> <br>Este curso muestra como puedes observar y darte cuenta de cuáles son las creencias limitantes qu Realizar este curso permite saborear la libertad que es posible cuando sueltas estas creencias.<br><br>",
+      "html": "Con este curso podrás hacer frente a las creencias y los pensamientos que te hacen sufrir.<br> <br>Este curso muestra como puedes observar y darte cuenta de cuáles son las creencias limitantes qu Realizar este curso permite saborear la libertad que es posible cuando sueltas estas creencias.<br><br>",
       "href": "https://espiral-elara-social.thinkific.com/products/courses/deslliurar-se-de-creences-i-patrons-de-pensament-amb-atencio-plena"
      },
      {
@@ -706,6 +721,11 @@
      }
     ],
     [
+     {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
      {
       "t": "img",
       "src": "2024/08/grupo-terapeutico-psicologo-en-el-prat-1.jpg",
@@ -743,6 +763,11 @@
    "cols": [
     [
      {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
+     {
       "t": "img",
       "src": "2026/09/5.png",
       "alt": "5",
@@ -767,6 +792,11 @@
      }
     ],
     [
+     {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
      {
       "t": "img",
       "src": "2026/09/7.png",
@@ -793,6 +823,11 @@
     ],
     [
      {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
+     {
       "t": "img",
       "src": "2026/09/6.png",
       "alt": "6",
@@ -817,6 +852,11 @@
      }
     ],
     [
+     {
+      "t": "tag",
+      "text": "Curso en catalán",
+      "lang": "es"
+     },
      {
       "t": "img",
       "src": "2026/09/8.png",

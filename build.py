@@ -396,7 +396,7 @@ for p in pages:
                  description=p.get("description"), og_type="website" if p["path"] == "" else "article",
                  og_image=p.get("og_image"), ld=json_ld("page", p["path"], p.get("seo_title") or p["title"], p.get("description"), lang,
                  p.get("published"), p.get("modified"), p.get("image"), p.get("keyword"), p.get("title")))
-    pending += out.count("[PENDENT]")
+    pending += out.count("[PENDENT]") + out.count("[PER CONFIRMAR")
     # /articulos/: el llistat té paginació (/articulos/page/2/...), 9 per pàgina, com ara
     for s in p.get("sections") or []:
         for b in [b for c in s["cols"] for b in c]:
@@ -419,7 +419,7 @@ for i, a in enumerate(articles):
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=newer, older=older,
                  ld=json_ld("article", a["path"], a.get("seo_title") or a["title"], a.get("description"), lang,
                             a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
-    pending += out.count("[PENDENT]")
+    pending += out.count("[PENDENT]") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara
 arch = site["archives"]
@@ -521,6 +521,7 @@ if ONLY is None:
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")
 shutil.copytree(SRC / "img", OUT / "assets" / "img", dirs_exist_ok=True)
+shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts", dirs_exist_ok=True)   # lletres servides des de la mateixa web (no des de Google Fonts)
 (OUT / ".nojekyll").write_text("")
 # robots.txt. En proves: no hi entra ningú. Amb el domini: hi entren els cercadors i els robots de cerca de les IA
 # (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot...: calen perquè les IA puguin citar la web).
@@ -568,7 +569,7 @@ if errors:
     print("Cal arreglar:", *("- " + e for e in errors), sep="\n")
     sys.exit(1)
 print(f"Fet: {len(PAGES_DONE)} pàgines generades; {n_red} adreces antigues redirigides; {n_static} fitxers copiats de static/; "
-      f"{pending} marques [PENDENT]. adreça={PUBLISH} cercadors={'no' if NOINDEX else 'sí'}")
+      f"{pending} marques [PENDENT] o [PER CONFIRMAR]. adreça={PUBLISH} cercadors={'no' if NOINDEX else 'sí'}")
 if broken:
     print(f"Enllaços interns que no porten enlloc ({len(broken)}):")
     for src, t in sorted(broken)[:60]:

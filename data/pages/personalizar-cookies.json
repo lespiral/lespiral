@@ -9,6 +9,6 @@
  "lang": "es",
  "h1_inventari": "Personalizar Cookies",
  "og_title": "Personalizar Cookies - L'Espiral",
- "html": "<p>Este Sitio Web <strong>no instala cookies propias</strong> ni utiliza cookies de análisis o de publicidad. Por eso no hay ningún aviso de cookies ni nada que configurar.</p>\n<p>Solo se pueden instalar cookies de Google si usted decide cargar el mapa de Google (página de contacto). Si no lo carga, no se instala ninguna.</p>\n<p>Si ya lo ha cargado y quiere borrar esas cookies, puede hacerlo desde la configuración de su navegador. Encontrará más información en la <a href=\"/politica-de-cookies/\">Política de Cookies</a>.</p>",
+ "html": "<p>Esta web no usa cookies de análisis ni de publicidad. Lo único que usted puede decidir es si se carga el mapa de Google de la página de contacto. Si lo acepta, su navegador se conecta a Google, que recibe su dirección IP y puede usar cookies. Su elección se guarda en su navegador, solo para recordarla. Más información en la <a href=\"/politica-de-cookies/\">Política de Cookies</a>.</p>\n<div class=\"consent__btns consent__btns--page\">\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"accept\">Aceptar el mapa</button>\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"reject\">Rechazar el mapa</button>\n</div>\n<p class=\"consent__status\" data-consent-status aria-live=\"polite\"></p>",
  "robots": "noindex, follow"
 }

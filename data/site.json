@@ -113,6 +113,7 @@
       {"title": "Aviso Legal", "href": "/aviso-legal/"},
       {"title": "Política de Privacidad", "href": "/politica-de-privacidad/"},
       {"title": "Política de Cookies", "href": "/politica-de-cookies/"},
+      {"title": "Preferencias de cookies", "href": "/personalizar-cookies/"},
       {"title": "Declaración de Accesibilidad", "href": "/declaracion-de-accesibilidad/"}
     ],
     "kit_digital": [
@@ -120,6 +121,15 @@
       {"src": "2023/05/plan.png", "alt": "Plan de Recuperación, Transformación y Resiliencia"}
     ],
     "copyright": "© L'Espiral · lespiral.cat"
+  },
+  "consent": {
+    "aria": "Aviso sobre el mapa de Google",
+    "text": "Si acepta, verá aquí el mapa de Google: su navegador se conectará a Google (recibe su dirección IP y puede usar cookies). Si no, puede ver la dirección y abrir Google Maps con el enlace «Cómo llegar».",
+    "link": "Política de cookies",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "status_yes": "Ahora: mapa aceptado",
+    "status_no": "Ahora: mapa no aceptado"
   },
   "archives": {
     "category": {"slug": "articulos", "name": "Artículos", "per_page": 10},

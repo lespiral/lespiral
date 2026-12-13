@@ -35,7 +35,7 @@ segueix a Bluehost sense tocar fins que l'Aleix decideixi què se'n fa.
 ## Com es fa un canvi
 
 1. Canvia el text al fitxer de `data/`.
-2. Genera la web: `python3 build.py`. Diu quantes marques `[PENDENT]` queden i quins enllaços interns no porten enlloc.
+2. Genera la web: `python3 build.py`. Diu quantes marques `[PENDENT]` o `[PER CONFIRMAR]` queden (no es pot publicar si en queda cap) i quins enllaços interns no porten enlloc.
 3. Prova-la: `python3 tools/proves.py` (mòbil i ordinador: errors, scroll lateral, imatges i enllaços) i
    `python3 tools/comprova.py inventari.xlsx` (cada adreça de l'inventari, títols, descripcions, H1 i H2).
 4. Desa i puja els canvis. GitHub Pages la publica sola.
@@ -71,8 +71,12 @@ El títol i la descripció per a Google (`seo_title`, `description`) són els qu
 - Arxius i paginacions: `/category/articulos/` (10 per pàgina), `/tag/gestaltmindfulness/` i `/articulos/page/N/` (9 per pàgina) (decisió 9).
 - Adreces antigues (22 del 2023 i 7 variants mal escrites): porten a la bona a l'instant (meta refresh i canònic;
   GitHub Pages no fa redireccions 301) (decisions 10 i 11). Les adreces que no existeixen porten a `404.html`.
-- Sense Tag Manager, sense avís de galetes, sense GTranslate ni Trustindex (decisions 1, 7 i 8). El mapa de Google
-  només es carrega quan es clica. Els 3 vídeos de YouTube dels articles són un enllaç que els obre a YouTube (el canal
+- Sense Tag Manager, sense GTranslate ni Trustindex (decisions 1, 7 i 8). Les lletres (Inter i Playfair Display) són
+  a `src/fonts/` i es serveixen des de la mateixa web (sense Google Fonts). El mapa de Google de `/contacto-3/` només es
+  carrega si la persona accepta el bàner petit de baix (`Aceptar` / `Rechazar`, iguals): l'elecció es desa al navegador
+  (`localStorage`, clau `lespiral-consent-mapa`), a les visites següents el mapa surt sol i es pot canviar a
+  `/personalizar-cookies/` (enllaç «Preferencias de cookies» del peu de totes les pàgines). Abans d'acceptar, la pàgina no fa
+  cap connexió a Google (`src/site.js`, `parts.html › map_box`, `base.html › #consent`). Textos: `data/site.json › consent`. Els 3 vídeos de YouTube dels articles són un enllaç que els obre a YouTube (el canal
   no deixa inserir-los; l'Aleix ho revisarà quan els passi a un altre canal).
 
 ## Publicació

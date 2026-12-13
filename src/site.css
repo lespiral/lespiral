@@ -726,6 +726,17 @@ main{padding-top:var(--topbar)}
   .card__body .more--off{padding:6px 0 14px;min-height:0}
   .course-tag{margin-bottom:2px}
 
+  /* Servicios, cursos y talleres: tarjeta horizontal (foto pequeña a la izquierda) */
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card{display:grid;grid-template-columns:104px minmax(0,1fr)}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media{position:relative;aspect-ratio:auto;min-height:128px}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media a{position:absolute;inset:0;height:auto}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media img{position:absolute;inset:0;width:100%;height:100%}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body{padding:12px 14px 2px}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__title{font-size:17px;line-height:1.25}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__title a{padding:12px 0;margin:-12px 0}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body .b-p,
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body .b-p--short{font-size:14.5px;line-height:1.45}
+
   /* Equipo: foto desde arriba y biografía a 4 líneas con botón «Ver formación completa» */
   .page-el-equipo-de-profesionales .cards .card{display:grid;grid-template-columns:112px 1fr}
   .page-el-equipo-de-profesionales .cards .card__media{aspect-ratio:auto;min-height:150px}

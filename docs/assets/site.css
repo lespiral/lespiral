@@ -727,15 +727,46 @@ main{padding-top:var(--topbar)}
   .course-tag{margin-bottom:2px}
 
   /* Servicios, cursos y talleres: tarjeta horizontal (foto pequeña a la izquierda) */
-  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card{display:grid;grid-template-columns:104px minmax(0,1fr)}
-  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media{position:relative;aspect-ratio:auto;min-height:128px}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card{display:grid;grid-template-columns:132px minmax(0,1fr)}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media{position:relative;aspect-ratio:auto;min-height:148px}
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media a{position:absolute;inset:0;height:auto}
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__media img{position:absolute;inset:0;width:100%;height:100%}
-  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body{padding:12px 14px 2px}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body{padding:12px 10px 2px 14px}
+  main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body .more{letter-spacing:0;gap:.4em;white-space:nowrap}
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__title{font-size:17px;line-height:1.25}
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__title a{padding:12px 0;margin:-12px 0}
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body .b-p,
   main:not(.page-el-equipo-de-profesionales) .cards:not(.maps) .card__body .b-p--short{font-size:14.5px;line-height:1.45}
+  /* Encuadre de cada foto (punto de interés) y banners con texto, en vertical */
+  .cards .card__media img[src*="Terapia-Individual-El-Melic"]{object-position:62% 50%}
+  .cards .card__media img[src*="Terapia-de-Parella-b"]{object-position:50% 50%}
+  .cards .card__media img[src*="Com-parlar-als-fills-b"]{object-position:42% 50%}
+  .cards .card__media img[src*="Terapia-Adolescents-3-Psicologos-el-prat.jpg"]{object-position:82% 50%}
+  .cards .card__media img[src*="Terapia-Adolescents-3-Psicologos-el-prat-2.jpg"]{object-position:28% 50%}
+  .cards .card__media img[src*="guia-para-explorar-trance-miedo"]{object-position:52% 50%}
+  .cards .card__media img[src*="articulos-psicologo-el-prat"]{object-position:30% 50%}
+  .cards .card__media img[src*="mindfulness-el-prat-llobregat"]{object-position:82% 50%}
+  .cards .card__media img[src*="casos-ansiedad-historias"]{object-position:50% 50%}
+  .cards .card__media img[src*="miedo-ansiedad-mindfulness-taller"]{object-position:25% 50%}
+  .cards .card__media img[src*="sanar-la-ansiedad"]{object-position:45% 50%}
+  .cards .card__media img[src*="grupo-terapeutico-psicologo-en-el-prat-1"]{object-position:25% 50%}
+  .cards .card__media img[src*="Grup-de-crianca"]{object-position:40% 50%}
+  .cards .card__media img[src*="Terapia-para-adolescentes.png"]{object-position:30% 50%}
+  .cards .card__media img[src*="Terapia-infantil.png"]{object-position:40% 50%}
+  .cards .card__media img[src*="Mindfulness-terapeuticos.png"]{object-position:35% 50%}
+  .cards .card__media img[src*="la-presencia-encarnada"]{object-position:60% 50%}
+  .cards .card__media img[src*="soltar-lo-viejo"]{object-position:55% 50%}
+  .cards .card__media img[src*="Los-4-elementos"]{object-position:45% 50%}
+  .cards .card__media img[src*="introduccion-a-la-terapia-gestalt"]{object-position:68% 50%}
+  .cards .card__media img[src*="librarse-de-pensamiento"]{object-position:70% 50%}
+  .cards .card__media img[src*="trabajo-psicoterapeutico-con-suenos"]{object-position:25% 50%}
+  .cards .card__media img[src*="comunicacion-conmigo"]{object-position:35% 50%}
+  .cards .card__media img[src*="ansiedad-3-psicologo"]{object-position:35% 50%}
+  .cards .card__media img[src*="taller-elimina-pensamientos"]{object-position:70% 50%}
+  .cards .card__media img[src*="mindfulness-grupo-prat-llobregat"]{object-position:70% 50%}
+  .cards .card__media img[src*="Mindfulness-Yoga-Psique"]{object-position:55% 50%}
+  main .cards:not(.maps) .card:has(img[src*="/2026/09/"]){grid-template-columns:1fr}
+  main .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media{aspect-ratio:16/9;min-height:0}
 
   /* Equipo: foto desde arriba y biografía a 4 líneas con botón «Ver formación completa» */
   .page-el-equipo-de-profesionales .cards .card{display:grid;grid-template-columns:112px 1fr}

@@ -58,24 +58,85 @@
     "hours": [["Lunes a viernes", "8:00–21:00"], ["Sábado", "10:00–14:00"]]
   },
   "maps": {
+    "_nota": "reviews_on: true mostra les ressenyes noves (apartat «Opiniones de Google» antic retirat); false torna a l'apartat antic. A cada ressenya, on: false la retira. Textos literals de Google, no es corregeixen.",
+    "reviews_on": true,
     "places": [
-      {
-        "title": "L'Espiral del Prat",
-        "text": "Carrer de Jaume Casanovas, 177, local 2, 08820 El Prat de Llobregat",
-        "map": "L'Espiral. Psicòlegs i Terapeutes Gestalt al Prat de Llobregat, Carrer de Jaume Casanovas, 177, 08820 El Prat de Llobregat",
-        "zoom": 16,
-        "directions": true
-      },
-      {
-        "title": "L'Espiral d'Osona",
-        "map": "Ronda de Francesc Camprodon 25, 08500 Vic",
-        "zoom": 16
-      },
-      {
-        "title": "L'Espiral de Barcelona",
-        "map": "Gestalt Mindfulness - L'Espiral - Psicoteràpia i Mindfulness Barcelona",
-        "zoom": 14
-      }
+          {
+                "title": "L'Espiral del Prat",
+                "text": "Carrer de Jaume Casanovas, 177, local 2, 08820 El Prat de Llobregat",
+                "map": "L'Espiral. Psicòlegs i Terapeutes Gestalt al Prat de Llobregat, Carrer de Jaume Casanovas, 177, 08820 El Prat de Llobregat",
+                "zoom": 16,
+                "directions": true,
+                "more": "https://www.google.com/maps/place/L%27Espiral.+Psic%C3%B2legs+i+Terapeutes+Gestalt+al+Prat+de+Llobregat/@41.3218699,2.0949635,17z/data=!4m8!3m7!1s0x12a49ee81ebcf909:0x642cb35c1509ae32!8m2!3d41.3218699!4d2.0949635!9m1!1b1!16s%2Fg%2F1264jd36j",
+                "reviews": [
+                      {
+                            "name": "Juan Antonio",
+                            "text": "Serietat, empatia i implicació dels professionals. Què mes es pot demanar ?",
+                            "on": true
+                      },
+                      {
+                            "name": "Alba",
+                            "text": "L'Aleix sap crear un espai de confiança, on no et sents jutjat, t'escolta i et fa escoltar-te, és transparent i a la vegada alliberador!",
+                            "on": true
+                      },
+                      {
+                            "name": "Sonia",
+                            "text": "Altament recomanable. Lloc net, confortable i acollidor. La terapeuta Chiara propera i molt professional.",
+                            "on": true
+                      },
+                      {
+                            "name": "Susana",
+                            "text": "Molt agraïda per aquest temps que he pogut estar amb vosaltres, m'heu ajudat moltíssim i la pena és no poder haver continuat amb vosaltres per qüestions personals, mil gràcies a tots i sobretot a l'Aleix perquè és tan professional.",
+                            "on": true
+                      }
+                ]
+          },
+          {
+                "title": "L'Espiral d'Osona",
+                "map": "Ronda de Francesc Camprodon 25, 08500 Vic",
+                "zoom": 16,
+                "more": "https://www.google.com/maps/place/L%27Espiral+d%27Osona+-+Centre+de+Psicoter%C3%A0pia/@41.3300846,0.8747551,9z/data=!4m12!1m2!2m1!1sL%27Espiral+d%27Osona+Vic!3m8!1s0x12a49fad23c421f3:0x8914ded22a71c37b!8m2!3d41.3300846!4d2.0942375!9m1!1b1!15sChVMJ0VzcGlyYWwgZCdPc29uYSBWaWNaFyIVbCBlc3BpcmFsIGQgb3NvbmEgdmljkgEMcHN5Y2hvbG9naXN04AEA!16s%2Fg%2F11f6nqlkhd",
+                "reviews": [
+                      {
+                            "name": "Bea",
+                            "text": "Una sort immensa poder comptar amb els terapeutes de l'Espiral aquí mateix a Vic; totalment recomanable!",
+                            "on": true
+                      },
+                      {
+                            "name": "Gerard",
+                            "text": "Molt recomanable. És una sort poder comptar amb l'Espiral a Vic mateix.",
+                            "on": true
+                      },
+                      {
+                            "name": "Núria",
+                            "text": "Grans professionals i persones. Encantada de tenir un espai així a Vic.",
+                            "on": true
+                      }
+                ]
+          },
+          {
+                "title": "L'Espiral de Barcelona",
+                "map": "Gestalt Mindfulness - L'Espiral - Psicoteràpia i Mindfulness Barcelona",
+                "zoom": 14,
+                "more": "https://www.google.com/maps/place/L%27Espiral+%C2%B7+Elara+Social+-+Psicoter%C3%A0pia+i+Treball+Social/@41.3747445,2.1586182,17z/data=!4m8!3m7!1s0x12a4a3de7079787b:0x51d6c479016cc423!8m2!3d41.3747445!4d2.1586182!9m1!1b1!16s%2Fg%2F11fqvg0cfd",
+                "reviews": [
+                      {
+                            "name": "Patt",
+                            "text": "Primera presa de contacte amb atenció plena amb molt bona experiència.Bon comunicador i professional. Gràcies per tot!",
+                            "on": true
+                      },
+                      {
+                            "name": "Lázaro",
+                            "text": "M'encanta i ho recomano molt",
+                            "on": true
+                      },
+                      {
+                            "name": "Monica",
+                            "text": "Com sempre supera les me es expectatives, estic molt agraïda pet poder ser participe de aquestes experiències. Moltes gràcies.",
+                            "on": true
+                      }
+                ]
+          }
     ]
   },
   "geo": {

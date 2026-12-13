@@ -311,6 +311,9 @@ def split_head(p):
 def assign_bands(p):
     """Color de cada franja: capçalera, foto de fons, fosca, o blanc i blau clar alternats."""
     split_head(p)
+    if (site.get("maps") or {}).get("reviews_on"):
+        # Ressenyes noves activades: l'apartat antic «Opiniones de Google» es retira (data/site.json → maps.reviews_on)
+        p["sections"] = [s for s in (p.get("sections") or []) if not s.get("old_reviews")]
     alt = 0
     for i, s in enumerate(p.get("sections") or []):
         if i == 0 and first_section_is_head(p) and not p.get("show_title"):

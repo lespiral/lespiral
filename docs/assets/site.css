@@ -773,10 +773,10 @@ main{padding-top:var(--topbar)}
   main .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media{aspect-ratio:16/9;min-height:0}
 
   /* Equipo: foto desde arriba y biografía a 4 líneas con botón «Ver formación completa» */
-  .page-el-equipo-de-profesionales .cards .card{display:grid;grid-template-columns:112px 1fr}
-  .page-el-equipo-de-profesionales .cards .card__media{aspect-ratio:auto;min-height:150px}
-  .page-el-equipo-de-profesionales .cards .card__media img{object-position:50% 12%}
-  .page-el-equipo-de-profesionales .card__body{padding:12px 14px 2px;min-width:0}
+  .page-el-equipo-de-profesionales .cards:not(.maps) .card{display:grid;grid-template-columns:112px 1fr}
+  .page-el-equipo-de-profesionales .cards:not(.maps) .card__media{aspect-ratio:auto;min-height:150px}
+  .page-el-equipo-de-profesionales .cards:not(.maps) .card__media img{object-position:50% 12%}
+  .page-el-equipo-de-profesionales .cards:not(.maps) .card__body{padding:12px 14px 2px;min-width:0}
   @supports selector(::details-content){
     .bio{display:flex;flex-direction:column}
     .bio__btn{display:flex;order:2}
@@ -833,7 +833,6 @@ main{padding-top:var(--topbar)}
   .maps{gap:16px}
 }
 .pagehead a:not(.btn):not([class]){color:#fff;text-decoration:underline}
-=======
 /* Aviso del mapa de Google: caixa petita fixa a baix; «Aceptar» i «Rechazar» tenen exactament el mateix aspecte, mida i color */
 .consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:100;max-width:760px;margin:0 auto;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:0 10px 34px rgba(0,0,0,.22);padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
 .consent[hidden]{display:none}
@@ -846,3 +845,53 @@ main{padding-top:var(--topbar)}
 .consent__btns--page{margin:1.2em 0 .6em}
 .consent__status{font-weight:600;color:var(--ink);margin:.2em 0 0}
 .consent__btns--page .consent__btn{min-width:210px}
+
+/* ---- Avís dels mapes: FLOTA a baix de la pantalla (document 03, 2A) ---- */
+.consent{z-index:60;background:#fff;box-shadow:0 8px 30px rgba(28,25,23,.28)}
+.consent__btn{min-height:44px;padding:.7em 1.4em}
+.consent__btn:focus-visible{outline:3px solid var(--c700);outline-offset:2px}
+@media (min-width:769px) and (max-width:920px){.consent{right:92px}}
+@media (max-width:768px){
+  body:has(.mbar) .consent{bottom:calc(56px + 12px + env(safe-area-inset-bottom,0px))}
+  .consent{max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);overflow-y:auto;padding:14px 16px}
+  .consent__btns{width:100%}
+  .consent__btn{flex:1 1 0}
+}
+
+/* ---- Bloc dels tres centres: mapes i carrusel de ressenyes ---- */
+.centres .b-h{margin-bottom:26px}
+.card--map{display:flex;flex-direction:column}
+.card--map .card__body{flex:0 0 auto}
+.rv{padding:0 0 22px 22px}
+@media (min-width:641px){.maps .card--map .card__body{min-height:176px}}
+.rv__scroll{overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:4px 22px 12px 0;scroll-padding-left:0;border-radius:8px}
+.rv__scroll:focus-visible{outline:3px solid var(--c700);outline-offset:2px}
+.rv__list{display:flex;gap:12px;list-style:none;margin:0;padding:0}
+.rv__card{flex:0 0 280px;min-width:280px;scroll-snap-align:start;background:var(--c50);border:1px solid var(--line);border-radius:10px;padding:16px 16px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.rv__card blockquote{margin:0}
+.rv__card blockquote p{margin:0;font-size:16px;line-height:1.55;color:var(--ink)}
+.rv__who{margin:0;font-size:16px;line-height:1.4;color:var(--muted)}
+.rv__who strong{color:var(--ink);font-weight:600}
+.rv__more{margin:6px 0 0;font-size:16px}
+.rv__more a{display:inline-flex;align-items:center;min-height:44px;color:var(--c800);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.rv__more a:hover{color:var(--c900)}
+.rv__more a:focus-visible{outline:3px solid var(--c700);outline-offset:2px}
+.card--map .rv__card p,.card--map .rv__who,.card--map .rv__more{font-size:16px}
+.card--map .rv__card blockquote p{color:var(--ink)}
+.card--map .rv__who{color:var(--muted)}
+/* Mòbil: bloc dels centres més compacte (mapes 16:9, franja amb menys marge) */
+@media (max-width:640px){
+  .maps .map{aspect-ratio:2/1;padding:12px}
+  .maps .map__ask{gap:6px}
+  .maps .map__icon{width:30px;height:30px}
+  .centres .rv{padding-bottom:12px}
+  .centres .rv__scroll{padding-bottom:6px}
+  .centres .card--map .card__body{padding:16px 20px 14px}
+  .centres .rv__more{margin-top:0}
+  .band:has(.centres){padding:40px 0 40px}
+  .centres .b-h{margin-bottom:18px}
+  .centres .maps{gap:16px}
+  .rv__card{padding:14px 14px 12px;gap:10px}
+}
+/* Portada: la targeta «Terapia individual» mostra el text sencer (doc 05) */
+.page-home .card:has(.card__title a[href="/psicoterapias/psicoterapia-adultos/"]) .card__body>p.b-p:not(.course-tag){display:block;overflow:visible;-webkit-line-clamp:unset}

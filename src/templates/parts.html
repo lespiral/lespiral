@@ -47,7 +47,21 @@
 {%- endmacro %}
 
 {# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. Segueixen l'aviso de consentiment de la web (src/site.js): els iframes no tenen «src» i no es carrega res de Google fins que la persona accepta l'aviso. Mentrestant: «Abrir en Google Maps». #}
-{% macro maps_cards() -%}
+{% macro reviews_carousel(l) -%}
+{% set rv = [] %}{% for r in (l.reviews or []) %}{% if r.on %}{% set _ = rv.append(r) %}{% endif %}{% endfor %}
+{% if site.maps.reviews_on and rv %}
+<div class="rv">
+  <div class="rv__scroll" role="region" aria-label="Opiniones de Google de {{ l.title }}" tabindex="0">
+    <ul class="rv__list">
+      {% for r in rv %}<li class="rv__card"><blockquote lang="ca"><p>{{ r.text }}</p></blockquote><p class="rv__who"><strong>{{ r.name }}</strong> · Opinión de Google</p></li>{% endfor %}
+    </ul>
+  </div>
+  <p class="rv__more"><a href="{{ l.more }}" target="_blank" rel="noopener noreferrer">Más opiniones en Google Maps<span class="sr-only"> de {{ l.title }} (se abre en una pestaña nueva)</span></a></p>
+</div>
+{% endif %}
+{%- endmacro %}
+
+{% macro maps_cards(level='h3') -%}
 <ul class="cards cards--3 maps">
   {% for l in site.maps.places %}
   <li class="card card--map reveal">
@@ -59,10 +73,19 @@
       </div>
       <iframe data-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" title="Mapa: {{ l.title }}" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
     </div>
-    <div class="card__body"><h3 class="card__title">{{ l.title }}</h3>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>{% endif %}</div>
+    <div class="card__body"><{{ level }} class="card__title">{{ l.title }}</{{ level }}>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>{% endif %}</div>
+    {{ reviews_carousel(l) }}
   </li>
   {% endfor %}
 </ul>
+{%- endmacro %}
+
+{# Bloc dels tres centres (mapa + ressenyes) al final de les pàgines que tenien «Opiniones de Google». Amb ressenyes activades porta el títol de l'apartat (mateix text i etiqueta que abans); desactivades, l'apartat antic es queda i el bloc va sense títol. #}
+{% macro centres_block(b) -%}
+<div class="centres">
+{% if site.maps.reviews_on and b.title %}{{ heading(b.title) }}{% endif %}
+{{ maps_cards(b.level or 'h3') }}
+</div>
 {%- endmacro %}
 
 {# Mapa de la fitxa de Google. L'iframe no té «src»: la pàgina no es connecta a Google fins que la persona accepta l'aviso (src/site.js). Mentrestant, l'adreça i l'enllaç «Cómo llegar». #}
@@ -151,6 +174,7 @@
   {% elif b.t == 'contacte' %}{{ contact_box() }}
   {% elif b.t == 'mapa' %}{{ map_box() }}
   {% elif b.t == 'mapes' %}{{ maps_cards() }}
+  {% elif b.t == 'centres' %}{{ centres_block(b) }}
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}

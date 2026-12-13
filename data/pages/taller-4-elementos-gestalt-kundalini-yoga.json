@@ -276,6 +276,23 @@
      }
     ]
    ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opiniones de Google de Psicólogos L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
    "tone": "light"
   }
  ]

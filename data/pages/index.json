@@ -204,7 +204,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Trabajamos para ayudarte a encontrar soluciones a tus problemas de pareja, familia, trabajo, emocionales, relación, autovaloración, duelos, angustia, hijos…",
+      "html": "Un espacio individual para trabajar duelos, angustia, autovaloración, trabajo, familia, pareja, hijos…",
       "href": "/psicoterapias/psicoterapia-adultos/"
      },
      {
@@ -351,7 +351,7 @@
       "t": "img",
       "src": "2023/09/guia-para-explorar-trance-miedo.jpg",
       "alt": "Guía para explorar el trance del miedo",
-      "href": "/psicoterapias/psicoterapia-adolescentes/"
+      "href": "/terapia-congnitivo-conductual/"
      },
      {
       "t": "h",
@@ -375,8 +375,7 @@
      {
       "t": "img",
       "src": "2023/11/Grupo-regular-de-mindfulness.jpg",
-      "alt": "Grupo-regular-de-mindfulness",
-      "href": "/psicoterapias/psicoterapia-perinatal/"
+      "alt": "Grupo-regular-de-mindfulness"
      },
      {
       "t": "h",
@@ -399,7 +398,7 @@
       "t": "img",
       "src": "2023/06/articulos-psicologo-el-prat.jpg",
       "alt": "articulos-psicologo-el-prat",
-      "href": "/psicoterapias/mindfulness-terapeutico/"
+      "href": "/contrapericiales-e-informes-periciales-psicologicos/"
      },
      {
       "t": "h",
@@ -530,7 +529,7 @@
       "t": "img",
       "src": "2023/09/Grup-de-crianca-a-El-Melic-El-Prat-de-Llobregat-1024x683-1.jpg",
       "alt": "Grup-de-criança-a-El-Melic-El-Prat-de-Llobregat-1024x683",
-      "href": "http://www.elmelic.com/"
+      "href": "https://creixer.cat/"
      },
      {
       "t": "h",
@@ -960,7 +959,8 @@
      }
     ]
    ],
-   "tone": "light"
+   "tone": "light",
+   "old_reviews": true
   },
   {
    "cols": [
@@ -971,6 +971,22 @@
      }
     ]
    ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h2",
+       "html": "Opiniones de Google de Psicólogos L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
   }
  ]
 }

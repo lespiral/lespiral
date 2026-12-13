@@ -85,6 +85,20 @@
     });
     show();
     if (st === 'yes') load();
-    else if (st === null && frames.length && banner) banner.hidden = false;
+    else if (st === null && frames.length && banner) {
+      // L'avís no surt en arribar: només quan el bloc dels mapes entra a la pantalla, o quan la persona toca un mapa.
+      var shown = false;
+      var ask = function () { if (!shown && st === null) { shown = true; banner.hidden = false; } };
+      var maps = document.querySelectorAll('.maps');
+      if ('IntersectionObserver' in window && maps.length) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (en) { if (en.isIntersecting) { ask(); io.disconnect(); } });
+        }, { threshold: 0.1 });
+        Array.prototype.forEach.call(maps, function (m) { io.observe(m); });
+      } else ask();
+      document.addEventListener('click', function (e) {
+        if (e.target.closest && e.target.closest('.map--ask')) ask();
+      });
+    }
   })();
 })();

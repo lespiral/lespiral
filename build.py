@@ -349,7 +349,7 @@ def simple_autop(t):
 
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html", "xml"]), trim_blocks=True, lstrip_blocks=True)
 env.filters.update(u=u, fix=fix_html, plain=plain, fecha=fecha, row_kind=row_kind, group_buttons=group_buttons, wpautop=simple_autop)
-env.globals.update(cursos_ap=load_json(DATA / "cursos-atencio-plena.json"), icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
+env.globals.update(cursos_ap=load_json(DATA / "cursos-atencio-plena.json"), anunci_ap=load_json(DATA / "anunci-atencio-plena.json"), icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
                    articles=articles, by_path=by_path, Markup=Markup)
 
 REVIEWS_MARK = "<div data-ressenyes></div>"
@@ -409,11 +409,11 @@ for p in pages:
     if not want(p["path"]):
         continue
     lang = p.get("lang", "es")
-    if p.get("template") == "curs":
-        # Pàgines dels cursos d'Atenció Plena (curs.html): només WebPage + BreadcrumbList, en català
-        out = render("curs.html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
+    if p.get("template") in ("curs", "anunci"):
+        # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
+        out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
                      description=p.get("description"), og_type="website", og_image=None,
-                     ld=json_ld_curs(p["path"], p.get("seo_title") or p["title"], p["title"], p.get("description"), lang, p.get("published"), p.get("modified")))
+                     ld=json_ld_curs(p["path"], p.get("seo_title") or p["title"], p.get("crumb") or p["title"], p.get("description"), lang, p.get("published"), p.get("modified")))
         pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue
     tpl = "home.html" if p["path"] == "" else "page.html"
@@ -532,7 +532,7 @@ def sitemap(name, entries):
 if ONLY is None:
     post_entries = [(canonical(a["path"]), a.get("modified") or a["published"], images_of(a)) for a in articles]
     page_entries = [(canonical(p["path"]), p.get("modified") or p.get("published"), images_of(p))
-                    for p in sorted(pages, key=lambda p: (p["path"] != "", p.get("modified") or ""), reverse=False)]
+                    for p in sorted(pages, key=lambda p: (p["path"] != "", p.get("modified") or ""), reverse=False) if not p.get("no_sitemap")]
     sitemap("post-sitemap.xml", post_entries)
     sitemap("page-sitemap.xml", page_entries)
     last_post = max(e[1] for e in post_entries)

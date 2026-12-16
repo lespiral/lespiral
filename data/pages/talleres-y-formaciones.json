@@ -555,6 +555,21 @@
           "href": "/atencio-plena-transformar-patiment/"
          }
         ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Cuatro cursos gratuitos y en línea, en catalán. Puedes hacerlos con el grupo de enero de 2027 (una sesión nueva cada día desde el 1 de enero) o a tu ritmo."
+       },
+       {
+        "t": "btn",
+        "text": "Ver el grupo de enero",
+        "href": "/atencio-plena-grup-gener-2027/"
+       },
+       {
+        "t": "btn",
+        "text": "Ver la versión a tu ritmo",
+        "href": "/atencio-plena-ritme-personal/"
        }
       ]
      }

@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% from "curs_svg.html" import spiral, ic, illu %}
+{# Pàgina d'anunci dels quatre cursos gratuïts d'Atenció Plena (grup de gener 2027 / al teu ritme). Textos comuns a data/anunci-atencio-plena.json;
+   textos de cada pàgina a data/pages/<adreça>.json; els quatre cursos (títol, sessions, adreça), a data/cursos-atencio-plena.json.
+   Mateixos components que curs.html; els estils nous van dins «.curs» (src/site.css). Una sola crida: «Inscripció gratuïta». #}
+{% set a = anunci_ap %}
+{% set enroll = a.enroll_base ~ page.enroll %}
+{% block content %}
+<div class="curs curs--anunci">
+<section class="pagehead">
+  {{ spiral() }}
+  <div class="wrap pagehead__in">
+    <nav class="curs-crumb" aria-label="Ruta de navegació">
+      <ol>
+        <li><a href="{{ '/'|u }}">Inicio</a></li>
+        <li><a href="{{ '/talleres-y-formaciones/'|u }}">Talleres y formaciones</a></li>
+        <li aria-current="page">{{ page.crumb }}</li>
+      </ol>
+    </nav>
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1 class="pagehead__title">{{ page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+    <div class="actions">
+      <a class="btn btn--light" href="{{ enroll }}" rel="noopener">{{ a.hero.btn_main }}</a>
+      <a class="btn btn--ghost" href="#cursos">{{ a.hero.btn_second }}</a>
+    </div>
+    <p class="micro">{{ a.hero.micro }}</p>
+  </div>
+</section>
+
+<section class="band"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ a.tiles_h }}</h2></div>
+  <div class="tiles">
+    <div class="tile"><div class="tile__i">{{ ic('heart') }}</div><p class="tile__l">{{ a.tiles.preu.l }}</p><p class="tile__v">{{ a.tiles.preu.v }}</p><p>{{ a.tiles.preu.p }}</p></div>
+    <div class="tile"><div class="tile__i">{{ ic('cal') }}</div><p class="tile__l">Quan comença</p><p class="tile__v">{{ page.quan.v }}</p><p>{{ page.quan.p }}</p></div>
+    <div class="tile"><div class="tile__i">{{ ic('play') }}</div><p class="tile__l">{{ a.tiles.on.l }}</p><p class="tile__v">{{ a.tiles.on.v }}</p><p>{{ a.tiles.on.p }}</p></div>
+    <div class="tile"><div class="tile__i">{{ ic('globe') }}</div><p class="tile__l">{{ a.tiles.idioma.l }}</p><p class="tile__v">{{ a.tiles.idioma.v }}</p><p>{{ a.tiles.idioma.p }}</p></div>
+  </div>
+</div></section>
+
+<section class="band band--soft"><div class="wrap"><div class="split">
+  <div>
+    <h2>{{ a.per_a_qui.h }}</h2>
+    <p class="prose__lead">{{ a.per_a_qui.lead }}</p>
+    <p>{{ page.version }}</p>
+    <ul class="ticks">{% for t in a.per_a_qui.points %}<li>{{ t }}</li>{% endfor %}</ul>
+  </div>
+  <div class="spiral-box" aria-hidden="true">{{ spiral() }}</div>
+</div></div></section>
+
+<section class="band" id="cursos"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ a.cursos_h }}</h2><p class="band__intro">{{ page.cursos_intro }}</p></div>
+  <ol class="steps steps--4 cursos-list">
+    {% for c in cursos_ap.cursos %}
+    <li class="step step--img">
+      <div class="cillu">{{ illu(c.n, 'o') }}</div>
+      <div class="step__n" aria-hidden="true">{{ c.n }}</div>
+      <div class="step__body">
+        <span class="badge">{{ c.sessions_anunci or c.sessions }} sessions{% if page.dates %} · {{ page.dates[loop.index0] }}{% endif %}</span>
+        {% if page.dates and page.dates_tbc[loop.index0] %}<span class="tbc">[PER CONFIRMAR]</span>{% endif %}
+        <h3>{{ c.title }}</h3>
+        <p>{{ a.cursos[c.n|string] }}</p>
+        {% if c.built %}<a class="more" href="{{ ('/' ~ c.path ~ '/')|u }}">Veure el curs <span class="sr-only">«{{ c.title }}»</span><span aria-hidden="true">→</span></a>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+<section class="band band--soft"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ a.com_h }}</h2></div>
+  <ol class="steps steps--3">
+    <li class="step"><div class="step__n" aria-hidden="true">1</div><h3>{{ a.com[0].h }}</h3><p>{{ a.com[0].p }}</p></li>
+    <li class="step"><div class="step__n" aria-hidden="true">2</div><h3>{{ a.com[1].h }}</h3><p>{{ a.com[1].p }}</p></li>
+    <li class="step"><div class="step__n" aria-hidden="true">3</div><h3>{{ page.step3.h }}</h3><p>{{ page.step3.p }}</p></li>
+  </ol>
+  <p class="actions"><a class="btn btn--primary" href="{{ enroll }}" rel="noopener">{{ a.hero.btn_main }}</a></p>
+</div></section>
+
+<section class="band band--app"><div class="wrap"><div class="app">
+  <div class="app__text">
+    <h2>{{ a.app.h }}</h2>
+    <p>{{ a.app.p }}</p>
+    <ol class="app__steps">{% for t in a.app.steps %}<li>{{ t }}</li>{% endfor %}</ol>
+    <ul class="app__stores">{% for s in a.app.stores %}<li><a href="{{ s.href }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}</ul>
+  </div>
+  {% if a.app.shots %}
+  <ul class="app__shots">{% for s in a.app.shots %}<li><figure><img src="{{ s.src|u }}" alt="{{ s.alt }}" loading="lazy" decoding="async">{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure></li>{% endfor %}</ul>
+  {% endif %}
+</div></div></section>
+
+<section class="band band--soft band--slim"><div class="wrap"><div class="stack">
+  <div class="note note--soft note--row"><div class="note__i">{{ ic('chat') }}</div><div>
+    <h3>{{ a.whatsapp.h }}</h3>
+    <p>{{ a.whatsapp.p1|replace('{nom}', page.whatsapp_name) }}</p>
+    <p>{{ a.whatsapp.p2 }}</p>
+  </div></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ a.qui.h }}</h2></div>
+  <div class="member"><div class="avatar" aria-hidden="true">AB</div><div><h3>{{ a.qui.nom }}</h3><p style="margin-top:6px">{{ a.qui.p }}</p></div></div>
+</div></section>
+
+<section class="band band--stone"><div class="wrap"><div class="stack">
+  <div class="note note--care"><div class="note__i">{{ ic('alert') }}</div><div>
+    <h3>{{ a.abans.h }}</h3>
+    <p>{{ a.abans.p1 }}</p>
+    <p>{{ a.abans.p2 }}</p>
+  </div></div>
+  <div class="note note--soft note--row"><div class="note__i">{{ ic('chat') }}</div><div>
+    <h3>{{ a.acompanyament.h }}</h3>
+    <p>{{ a.acompanyament.pre }}<a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a>{{ a.acompanyament.post }}</p>
+    <p class="actions actions--left"><a class="btn btn--outline" href="{{ '/contacto-3/'|u }}">{{ a.acompanyament.btn }}</a></p>
+  </div></div>
+</div></div></section>
+
+<section class="band band--slim"><div class="wrap">
+  <p class="xlinks"><a href="{{ page.other.href|u }}">{{ page.other.text }}</a></p>
+</div></section>
+
+<section class="band band--dark"><div class="wrap"><div class="cta">
+  <h2>{{ a.banda.h }}</h2>
+  <p>{{ a.banda.p }}</p>
+  <p class="actions"><a class="btn btn--light" href="{{ enroll }}" rel="noopener">{{ a.hero.btn_main }}</a></p>
+  <p class="cta__direct">{{ a.banda.directe }} <a class="plain" href="{{ enroll }}" rel="noopener">{{ enroll|replace('https://', '') }}</a></p>
+</div></div></section>
+</div>
+{% endblock %}

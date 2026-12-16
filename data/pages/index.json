@@ -650,7 +650,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Una entrada clara y progresiva al mindfulness <br><br> Empezarás por prácticas sencillas (hacer una pausa, relajar el cuerpo, volver a los sentidos y observar la respiración) e irás avanzando paso a paso hacia una presencia más estable y amable. <br><br>",
+      "html": "Puedes empezar desde cero. Hay prácticas sencillas (hacer una pausa, relajar el cuerpo, volver a los sentidos, la respiración) y, si te va bien, puedes ir probándolas poco a poco.",
       "href": "/atencio-plena-curs-introductori/"
      },
      {
@@ -680,7 +680,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Un curso para desarrollar recursos internos de seguridad, fuerza y ​​conexión. <br><br>Para mantenernos presentes cuando surge el miedo y la angustia. Y poder afrontar la situación con valentía, sabiduría, interés y cuidado. <br><br> Aprenderemos a responder, en lugar de reaccionar.<br><br>",
+      "html": "Si te va bien, puedes practicar cómo estar presente cuando aparece el miedo o la angustia, con prácticas sencillas que puedes hacer a tu ritmo.",
       "href": "/atencio-plena-por-ansietat/"
      },
      {
@@ -710,7 +710,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Con este curso podrás hacer frente a las creencias y los pensamientos que te hacen sufrir.<br> <br>Este curso muestra cómo puedes observar y darte cuenta de cuáles son estas creencias limitantes y permite saborear la libertad que es posible cuando sueltas estas creencias.<br><br>",
+      "html": "Si te va bien, puedes explorar las creencias y los patrones de pensamiento que te suenan y practicar observarlos con curiosidad.",
       "href": "/atencio-plena-creences-patrons/"
      },
      {
@@ -740,7 +740,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Con este curso tendrás la oportunidad de aprender a gestionar las situaciones difíciles con Mindfulness. <br><br> Profundizaremos en una de las técnicas más completas de Mindfulness y más efectivas para transitar las dificultades de la vida: La meditación R.A.I.N. <br><br>",
+      "html": "Si te va bien, puedes conocer y practicar R.A.I.N. (Reconocer, Aceptar, Investigar y Nutrir), una manera de mirar las situaciones difíciles.",
       "href": "/atencio-plena-transformar-patiment/"
      },
      {
@@ -755,6 +755,24 @@
      "t": "h",
      "tag": "h2",
      "html": "Talleres de Mindfulness gratuitos y online (en catalán)"
+    }
+   ],
+   "top": [
+    {
+     "t": "promo",
+     "tag": "Cursos gratuitos · desde el 1 de enero de 2027",
+     "title": "Atención Plena gratuita, en línea y en catalán",
+     "text": "Cuatro cursos de Atención Plena, gratuitos y en línea, en catalán. Si te apetece, puedes hacerlos con el grupo de enero (una sesión nueva cada día desde el 1 de enero) o a tu ritmo.",
+     "btns": [
+      {
+       "text": "Ver el grupo de enero",
+       "href": "/atencio-plena-grup-gener-2027/"
+      },
+      {
+       "text": "Ver la versión a tu ritmo",
+       "href": "/atencio-plena-ritme-personal/"
+      }
+     ]
     }
    ]
   },

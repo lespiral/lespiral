@@ -24,6 +24,7 @@
    "path": "atencio-plena-por-ansietat",
    "title": "Por, ansietat i Atenció Plena",
    "sessions": 22,
+   "sessions_anunci": 21,
    "enroll": "3813380",
    "built": true,
    "card": "Si et va bé, pots practicar com estar present quan apareix la por o l'angoixa, al teu ritme."
@@ -33,6 +34,7 @@
    "path": "atencio-plena-transformar-patiment",
    "title": "Transformar el patiment amb Atenció Plena",
    "sessions": 17,
+   "sessions_anunci": 16,
    "enroll": "3815580",
    "built": true,
    "card": "Si et va bé, pots conèixer i practicar R.A.I.N., una manera de mirar les situacions difícils."

@@ -175,6 +175,8 @@
   {% elif b.t == 'mapa' %}{{ map_box() }}
   {% elif b.t == 'mapes' %}{{ maps_cards() }}
   {% elif b.t == 'centres' %}{{ centres_block(b) }}
+  {% elif b.t == 'promo' %}
+    <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p></div>
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}
@@ -215,6 +217,7 @@
 <section class="band band--{{ s._band }}{% if bgi %} band--photo-img{% endif %}"{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
   <div class="wrap">
     {% if s.head %}<div class="band__head reveal">{{ blocks(s.head, page, paged, false, s._band in ('dark', 'photo')) }}</div>{% endif %}
+    {% if s.top %}{{ blocks(s.top, page, paged) }}{% endif %}
     {{ row(s.cols, page, paged, s._band in ('dark', 'photo')) }}
   </div>
 </section>

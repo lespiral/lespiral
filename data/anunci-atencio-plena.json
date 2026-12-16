@@ -1,0 +1,76 @@
+{
+ "enroll_base": "https://espiral-elara-social.thinkific.com/enroll/",
+ "hero": {
+  "micro": "Gratuït · En català · S'obre la plataforma de cursos",
+  "btn_main": "Inscripció gratuïta",
+  "btn_second": "Veure els cursos"
+ },
+ "tiles_h": "Quan, on i quant costa",
+ "tiles": {
+  "preu": {"l": "Preu", "v": "Gratuït", "p": "No hi ha cap pagament."},
+  "on": {"l": "On es fa", "v": "Al navegador o a l'app gratuïta de Thinkific", "p": "Tot es fa en línia, amb el teu correu."},
+  "idioma": {"l": "Idioma", "v": "Català", "p": "Els cursos són en català."}
+ },
+ "per_a_qui": {
+  "h": "Per a qui és",
+  "lead": "Per a qui vulgui provar l'Atenció Plena i per a qui ja la practica.",
+  "points": [
+   "Si no n'has fet mai: el primer curs és una introducció.",
+   "Si ja la practiques i vols seguir un ordre.",
+   "Si prefereixes anar a poc a poc: pots parar quan ho necessitis i tornar-hi quan et vagi bé."
+  ]
+ },
+ "cursos_h": "Els quatre cursos",
+ "cursos": {
+  "1": "Pots començar des de zero. Hi ha pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració) i, si et va bé, les pots anar provant a poc a poc.",
+  "2": "Si et va bé, pots explorar les creences i els patrons de pensament que et sonen i practicar observar-los amb curiositat.",
+  "3": "Si et va bé, pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme.",
+  "4": "Si et va bé, pots conèixer i practicar R.A.I.N. (Reconèixer, Acceptar, Investigar i Nodrir), una manera de mirar les situacions difícils."
+ },
+ "com_h": "Com t'hi apuntes",
+ "com": [
+  {"h": "Fes clic a «Inscripció gratuïta»", "p": "S'obre la plataforma de cursos (Thinkific), on fas la inscripció."},
+  {"h": "Crea el teu accés", "p": "Hi poses el teu correu i unes poques dades, com el telèfon mòbil i la comarca."}
+ ],
+ "app": {
+  "h": "Si et ve de gust, un avís al mòbil quan s'obre una sessió",
+  "p": "Pots fer els cursos des del mòbil amb l'app gratuïta de Thinkific. Si hi actives les notificacions, t'avisa quan s'obre una sessió nova. És opcional: també hi pots entrar des del navegador quan et vagi bé.",
+  "steps": [
+   "Baixa l'app «Thinkific» a l'App Store o a Google Play.",
+   "Obre-la i cerca l'escola pel nom: «L'Espiral - Elara Social».",
+   "Entra amb el mateix correu amb què t'has inscrit (o amb Google, si t'hi vas apuntar així).",
+   "Quan l'app et ho demani, activa-hi les notificacions. Si ho vas deixar per a més endavant, pots activar-ho a Ajustaments del mòbil > Aplicacions > Thinkific > Notificacions."
+  ],
+  "stores": [
+   {"text": "Descarrega a l'App Store", "href": "https://apps.apple.com/app/id1557573471"},
+   {"text": "Disponible a Google Play", "href": "https://play.google.com/store/apps/details?id=com.thinkific.android"}
+  ],
+  "shots": []
+ },
+ "whatsapp": {
+  "h": "Comunitat de WhatsApp",
+  "p1": "Si et ve de gust, hi ha una comunitat de WhatsApp d'Atenció Plena amb material complementari. Es diu «{nom}».",
+  "p2": "Només hi publiquem nosaltres i ningú no veu qui hi és. No forma part dels cursos: els pots fer igual sense entrar-hi. Dins del curs t'expliquem com entrar-hi, si vols."
+ },
+ "qui": {
+  "h": "Qui ho imparteix",
+  "nom": "Aleix Boronat",
+  "p": "Director i cofundador de L'Espiral. Terapeuta gestalt i mentor de Mindfulness."
+ },
+ "abans": {
+  "h": "Abans de començar",
+  "p1": "Els cursos són una pràctica personal i no substitueixen la psicoteràpia.",
+  "p2": "Si estàs passant un moment de crisi, truca al 112 (emergències) o al 024 (conducta suïcida), o al 061 o al teu centre de salut."
+ },
+ "acompanyament": {
+  "h": "Si vols acompanyament",
+  "pre": "A L'Espiral podem ajudar-te. Truca'ns al ",
+  "post": " o escriu-nos, i t'orientem.",
+  "btn": "Contacta amb nosaltres"
+ },
+ "banda": {
+  "h": "Si et va bé, t'hi pots apuntar",
+  "p": "És gratuït. Si un dia no pots, no passa res: hi pots tornar quan et vagi bé.",
+  "directe": "Enllaç directe d'inscripció:"
+ }
+}

@@ -7,9 +7,21 @@
  },
  "tiles_h": "Quan, on i quant costa",
  "tiles": {
-  "preu": {"l": "Preu", "v": "Gratuït", "p": "No hi ha cap pagament."},
-  "on": {"l": "On es fa", "v": "Al navegador o a l'app gratuïta de Thinkific", "p": "Tot es fa en línia, amb el teu correu."},
-  "idioma": {"l": "Idioma", "v": "Català", "p": "Els cursos són en català."}
+  "preu": {
+   "l": "Preu",
+   "v": "Gratuït",
+   "p": "No hi ha cap pagament."
+  },
+  "on": {
+   "l": "On es fa",
+   "v": "Al navegador o a l'app gratuïta de Thinkific",
+   "p": "Tot es fa en línia, amb el teu correu."
+  },
+  "idioma": {
+   "l": "Idioma",
+   "v": "Català",
+   "p": "Els cursos són en català."
+  }
  },
  "per_a_qui": {
   "h": "Per a qui és",
@@ -29,8 +41,14 @@
  },
  "com_h": "Com t'hi apuntes",
  "com": [
-  {"h": "Fes clic a «Inscripció gratuïta»", "p": "S'obre la plataforma de cursos (Thinkific), on fas la inscripció."},
-  {"h": "Crea el teu accés", "p": "Hi poses el teu correu i unes poques dades, com el telèfon mòbil i la comarca."}
+  {
+   "h": "Fes clic a «Inscripció gratuïta»",
+   "p": "S'obre la plataforma de cursos (Thinkific), on fas la inscripció."
+  },
+  {
+   "h": "Crea el teu accés",
+   "p": "Hi poses el teu correu i unes poques dades, com el telèfon mòbil i la comarca."
+  }
  ],
  "app": {
   "h": "Si et ve de gust, un avís al mòbil quan s'obre una sessió",
@@ -42,10 +60,31 @@
    "Quan l'app et ho demani, activa-hi les notificacions. Si ho vas deixar per a més endavant, pots activar-ho a Ajustaments del mòbil > Aplicacions > Thinkific > Notificacions."
   ],
   "stores": [
-   {"text": "Descarrega a l'App Store", "href": "https://apps.apple.com/app/id1557573471"},
-   {"text": "Disponible a Google Play", "href": "https://play.google.com/store/apps/details?id=com.thinkific.android"}
+   {
+    "text": "Descarrega a l'App Store",
+    "href": "https://apps.apple.com/app/id1557573471"
+   },
+   {
+    "text": "Disponible a Google Play",
+    "href": "https://play.google.com/store/apps/details?id=com.thinkific.android"
+   }
   ],
-  "shots": []
+  "shots": [
+   {
+    "src": "/assets/img/app-thinkific-cerca.jpg",
+    "w": 540,
+    "h": 1115,
+    "alt": "Pantalla de l'app de Thinkific amb «L'Espiral - Elara Social» escrit al cercador i l'escola trobada com a únic resultat.",
+    "caption": "La cerca de l'escola pel nom."
+   },
+   {
+    "src": "/assets/img/app-thinkific-inici.jpg",
+    "w": 540,
+    "h": 1055,
+    "alt": "Pantalla d'inici de l'app de Thinkific amb els cursos de l'escola L'Espiral - Elara Social.",
+    "caption": "L'inici de l'app."
+   }
+  ]
  },
  "whatsapp": {
   "h": "Comunitat de WhatsApp",

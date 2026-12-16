@@ -85,7 +85,7 @@
     <ul class="app__stores">{% for s in a.app.stores %}<li><a href="{{ s.href }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}</ul>
   </div>
   {% if a.app.shots %}
-  <ul class="app__shots">{% for s in a.app.shots %}<li><figure><img src="{{ s.src|u }}" alt="{{ s.alt }}" loading="lazy" decoding="async">{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure></li>{% endfor %}</ul>
+  <ul class="app__shots">{% for s in a.app.shots %}<li><figure><img src="{{ s.src|u }}" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}" loading="lazy" decoding="async">{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure></li>{% endfor %}</ul>
   {% endif %}
 </div></div></section>
 

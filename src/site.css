@@ -1008,3 +1008,10 @@ main{padding-top:var(--topbar)}
 .promo__actions{display:flex;flex-wrap:wrap;gap:12px;margin:0;flex:none}
 .promo__actions .btn{min-height:44px}
 @media (max-width:860px){.promo{flex-direction:column;align-items:flex-start;padding:24px 22px}.promo__actions{width:100%}.promo__actions .btn{width:100%}}
+.curs .app__shots{align-items:flex-start}
+.curs .app__shots li{flex:1 1 0;max-width:240px;min-width:0}
+.curs .app__shots img{border-radius:22px;border:5px solid var(--c100);background:#fff}
+.curs .app__shots figcaption{margin-top:10px;font-size:14px;color:var(--muted);text-align:center}
+.curs .app__shots{width:100%}
+.curs .app__shots li{max-width:280px}
+@media (max-width:640px){.curs .app__shots{gap:16px}.curs .app__shots li{max-width:170px}}

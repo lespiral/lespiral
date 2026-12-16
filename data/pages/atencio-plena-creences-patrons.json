@@ -1,0 +1,57 @@
+{
+ "n": 2,
+ "title": "Deslliurar-se de creences i patrons de pensament negatius",
+ "seo_title": "Curs gratuït: deslliurar-se de creences negatives | L'Espiral",
+ "description": "Curs gratuït en línia d'Atenció Plena per explorar creences i patrons de pensament: 24 sessions en català, al teu ritme.",
+ "lead": "Pràctiques d'Atenció Plena per adonar-te de les creences que et fan patir i començar a deixar-les anar.",
+ "topic": {
+  "h": "Per què patim?",
+  "tbc": false,
+  "lead": "Moltes vegades patim perquè ens creiem alguna cosa que ens limita.",
+  "paras": [
+   "Hi ha creences de fons que ens lliguen a la por i a la sensació de no ser prou.",
+   "Aquestes creences ens porten cap a hàbits que fan mal, com els conflictes o evitar situacions, i ens allunyen de la intimitat amb els altres i d'una vida creativa."
+  ]
+ },
+ "about": {
+  "paras": [
+   "El curs et convida a adonar-te de quines són aquestes creences i a explorar la llibertat que apareix quan les deixes anar.",
+   "El patiment és una crida a parar atenció. Investigarem els moments en què ens sentim en perill, separats, avergonyits o atrapats, i com l'Atenció Plena ens pot ajudar a alliberar-nos d'aquests patrons."
+  ],
+  "useful_h": "Et pot ser útil si notes que això condiciona la teva vida i les teves relacions:",
+  "useful": [
+   "L'autoexigència.",
+   "El judici intern.",
+   "La sensació de no ser prou."
+  ]
+ },
+ "step3": "Cada sessió té un vídeo i exercicis o meditacions guiades; algunes porten un full de treball.",
+ "practice": {
+  "h": "Què hi pots practicar",
+  "tbc": false,
+  "kind": "tiles",
+  "items": [
+   {
+    "h": "Reconèixer les creences",
+    "p": "Notar quines són les que et fan patir i mirar-les amb curiositat."
+   },
+   {
+    "h": "Qüestionar-les i deixar-les anar",
+    "p": "Provar què passa quan no t'hi aferres."
+   },
+   {
+    "h": "Veure els patrons",
+    "p": "Adonar-te dels que generen patiment i buscar-hi alternatives."
+   },
+   {
+    "h": "Explorar-te",
+    "p": "Mirar quins recursos tens a mà per cuidar-te."
+   }
+  ]
+ },
+ "lang": "ca",
+ "template": "curs",
+ "published": "2026-12-16",
+ "modified": "2026-12-16",
+ "path": "atencio-plena-creences-patrons"
+}

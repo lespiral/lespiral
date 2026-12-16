@@ -1,10 +1,9 @@
 {% extends "base.html" %}
 {% from "curs_svg.html" import spiral, ic, illu %}
 {# Pàgina d'un curs gratuït en línia d'Atenció Plena. Textos a data/pages/<adreça>.json; els quatre cursos i els seus enllaços, a data/cursos-atencio-plena.json.
-   Les marques «data-marca» porten «[PER CONFIRMAR]» perquè build.py les compti mentre quedi res per confirmar. #}
+   #}
 {% set cur = cursos_ap.cursos|selectattr('n', 'equalto', page.n)|first %}
 {% set enroll = cursos_ap.enroll_base ~ cur.enroll %}
-{% macro tbc(text='Text a confirmar') %}<span class="tbc" data-marca="[PER CONFIRMAR]">{{ text }}</span>{% endmacro %}
 {% block content %}
 <div class="curs">
 <section class="pagehead">
@@ -40,7 +39,7 @@
 
 <section class="band band--soft"><div class="wrap"><div class="split">
   <div>
-    <h2>{{ page.topic.h }}{% if page.topic.tbc %} {{ tbc() }}{% endif %}</h2>
+    <h2>{{ page.topic.h }}</h2>
     <p class="prose__lead">{{ page.topic.lead }}</p>
     {% for t in page.topic.paras %}<p>{{ t }}</p>{% endfor %}
   </div>
@@ -69,7 +68,7 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="band__head"><h2 class="band__title">{{ page.practice.h }}{% if page.practice.tbc %} {{ tbc() }}{% endif %}</h2></div>
+  <div class="band__head"><h2 class="band__title">{{ page.practice.h }}</h2></div>
   {% if page.practice.kind == 'rain' %}
   <ol class="steps steps--4 rain">
     {% for it in page.practice['items'] %}<li class="step"><div class="step__n" aria-hidden="true">{{ it.l }}</div><h3>{{ it.h }}</h3><p>{{ it.p }}</p></li>{% endfor %}
@@ -85,7 +84,7 @@
   <div class="band__head"><h2 class="band__title">Els altres cursos d'Atenció Plena</h2><p class="band__intro">Aquest és el curs {{ cur.n }} dels quatre cursos gratuïts de L'Espiral. Cada un té la seva pàgina.</p></div>
   <div class="steps steps--3">
     {% for o in cursos_ap.cursos if o.n != cur.n %}
-    {% if o.built %}<a class="step step--img card-link" href="{{ ('/' ~ o.path ~ '/')|u }}">{% else %}<div class="step step--img" data-marca="[PER CONFIRMAR]">{% endif %}
+    {% if o.built %}<a class="step step--img card-link" href="{{ ('/' ~ o.path ~ '/')|u }}">{% else %}<div class="step step--img">{% endif %}
       <div class="cillu">{{ illu(o.n, 'o') }}</div>
       <div class="step__n" aria-hidden="true">{{ o.n }}</div>
       <div class="step__body">
@@ -97,7 +96,6 @@
     {% if o.built %}</a>{% else %}</div>{% endif %}
     {% endfor %}
   </div>
-  <p class="xlinks" data-marca="[PER CONFIRMAR]">Si els vols fer seguits, mira el grup de gener de 2027 o la versió al teu ritme.</p>
 </div></section>
 
 <section class="band"><div class="wrap">

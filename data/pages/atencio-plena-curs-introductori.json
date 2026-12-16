@@ -6,7 +6,7 @@
  "lead": "Un primer pas per conèixer l'Atenció Plena (Mindfulness) des de zero, amb pràctiques senzilles i al teu ritme.",
  "topic": {
   "h": "Per començar des de zero",
-  "tbc": true,
+  "tbc": false,
   "lead": "Pots començar des de zero: no cal cap experiència prèvia.",
   "paras": [
    "L'Atenció Plena és una manera de portar l'atenció al que passa ara, amb curiositat i amabilitat. Aquest curs te la presenta amb pràctiques senzilles."
@@ -27,7 +27,7 @@
  "step3": "Les sessions són en vídeo i les pots fer quan et vagi bé. Pots parar quan ho necessitis i tornar-hi més endavant.",
  "practice": {
   "h": "Què hi pots practicar",
-  "tbc": true,
+  "tbc": false,
   "kind": "tiles",
   "items": [
    {

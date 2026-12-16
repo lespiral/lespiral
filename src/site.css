@@ -1001,12 +1001,19 @@ main{padding-top:var(--topbar)}
 @media (max-width:640px){.curs .spiral-box{box-shadow:8px 8px 0 var(--c100)}.curs .app__stores{flex-direction:column;gap:0}}
 
 /* Bloc «promo» (targeta nova a tot l'ample, a dalt d'una fila de targetes; portada: cursos gratuïts d'Atenció Plena) */
-.promo{display:flex;gap:24px;align-items:center;justify-content:space-between;background:var(--c50);border:1px solid var(--c100);border-radius:var(--radius-lg);padding:30px 34px;margin:0 0 26px;text-align:left}
+.promo{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;background:var(--c50);border:1px solid var(--c100);border-radius:var(--radius-lg);padding:30px 34px;margin:0 0 26px;text-align:left}
 .promo__title{font:500 clamp(22px,2.4vw,28px)/1.25 var(--serif);color:var(--ink);margin:0 0 10px}
 .promo__text p:not(.badge){max-width:62ch}
-.promo .badge{margin-bottom:12px;line-height:1.45}
+.promo .badge{margin-bottom:12px;line-height:1.45;background:var(--c900);color:#fff}
 .promo__actions{display:flex;flex-wrap:wrap;gap:12px;margin:0;flex:none}
 .promo__actions .btn{min-height:44px}
+/* Infografia de tres passos (figures SVG pròpies; el text és HTML) */
+.promo__steps{flex:none;width:100%;list-style:none;margin:6px 0 0;padding:26px 0 0;border-top:1px solid var(--c200);display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:pas}
+.promo__step{counter-increment:pas;position:relative;background:var(--paper);border:1px solid var(--c100);border-radius:var(--radius-lg);padding:18px 20px 22px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.promo__step::before{content:counter(pas);position:absolute;top:14px;left:14px;width:30px;height:30px;border-radius:50%;background:var(--c800);color:#fff;font:700 15px/30px var(--sans);text-align:center}
+.promo__fig{width:100%;max-width:210px;height:auto;display:block}
+.promo__step p{max-width:34ch}
+@media (max-width:860px){.promo__steps{grid-template-columns:1fr;gap:16px}.promo__fig{max-width:160px}}
 @media (max-width:860px){.promo{flex-direction:column;align-items:flex-start;padding:24px 22px}.promo__actions{width:100%}.promo__actions .btn{width:100%}}
 .curs .app__shots{align-items:flex-start}
 .curs .app__shots li{flex:1 1 0;max-width:240px;min-width:0}

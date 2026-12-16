@@ -19,6 +19,32 @@
 <{{ tag }} class="b-h b-{{ tag }}{% if short %} b-p--short{% endif %}{% if extra %} {{ extra }}{% endif %}">{% if b.href %}<a href="{{ b.href|u }}"{% if b.href.startswith('http') %} rel="noopener"{% endif %}>{{ b.html|fix }}</a>{% else %}{{ b.html|fix }}{% endif %}</{{ tag }}>
 {%- endmacro %}
 
+{# Il·lustracions pròpies (SVG) de la targeta «Grupo especial» de la portada: figures humanes abstractes, colors de la paleta; l'alt va a l'SVG (role="img") i el text del pas és HTML real #}
+{% macro promo_fig(name, alt) -%}
+<svg class="promo__fig" viewBox="0 0 200 140" role="img" aria-label="{{ alt }}" focusable="false">
+<circle cx="100" cy="70" r="62" fill="#e3edf9"/>
+{% if name == 'movil' %}
+<circle cx="158" cy="30" r="15" fill="#fff" stroke="#1f5aa6" stroke-width="3"/><path d="M158 30V20M158 30H149" fill="none" stroke="#1f5aa6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="86" cy="42" r="15" fill="#1b4683"/>
+<path d="M60 120c0-26 11-45 26-45s26 19 26 45z" fill="#2a6fbf"/>
+<path d="M104 92l20-9" fill="none" stroke="#2a6fbf" stroke-width="9" stroke-linecap="round"/>
+<rect x="118" y="56" width="24" height="40" rx="6" fill="#102a4f"/><rect x="121.5" y="61" width="17" height="28" rx="2.5" fill="#94bce8"/>
+{% elif name == 'audio' %}
+<path d="M54 44q-7 9 0 18M45 37q-13 16 0 32M146 44q7 9 0 18M155 37q13 16 0 32" fill="none" stroke="#5aa9e6" stroke-width="3" stroke-linecap="round"/>
+<path d="M68 118c0-24 14-45 32-45s32 21 32 45z" fill="#2a6fbf"/>
+<ellipse cx="100" cy="118" rx="46" ry="10" fill="#1f5aa6"/>
+<circle cx="100" cy="48" r="18" fill="#1b4683"/>
+<path d="M92 49q4 4 8 0M101 49q4 4 8 0" fill="none" stroke="#c6daf2" stroke-width="2" stroke-linecap="round"/>
+<path d="M80 48a20 20 0 0 1 40 0" fill="none" stroke="#5aa9e6" stroke-width="5" stroke-linecap="round"/><rect x="75" y="44" width="9" height="17" rx="4.5" fill="#5aa9e6"/><rect x="116" y="44" width="9" height="17" rx="4.5" fill="#5aa9e6"/>
+{% else %}
+<path d="M30 64Q100 0 170 64" fill="none" stroke="#5aa9e6" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.5 8"/>
+<g fill="#5aa9e6"><circle cx="30" cy="80" r="9"/><circle cx="170" cy="80" r="9"/></g><g fill="#3f86d1"><path d="M15 122c0-15 6-23 15-23s15 8 15 23z"/><path d="M155 122c0-15 6-23 15-23s15 8 15 23z"/></g>
+<g fill="#2a6fbf"><circle cx="65" cy="62" r="9"/><circle cx="135" cy="62" r="9"/></g><g fill="#2a6fbf"><path d="M50 106c0-15 6-23 15-23s15 8 15 23z"/><path d="M120 106c0-15 6-23 15-23s15 8 15 23z"/></g>
+<circle cx="100" cy="52" r="10.5" fill="#173a6b"/><path d="M83 94c0-17 7-26 17-26s17 9 17 26z" fill="#173a6b"/>
+{% endif %}
+</svg>
+{%- endmacro %}
+
 {# Espai de les ressenyes (decisió 7): 3 o 4 ressenyes reals de la fitxa de Google, que tria l'Aleix, i un botó a la fitxa #}
 {% macro reviews() -%}
 {% set r = site.reviews %}
@@ -176,6 +202,8 @@
   {% elif b.t == 'mapes' %}{{ maps_cards() }}
   {% elif b.t == 'centres' %}{{ centres_block(b) }}
   {% elif b.t == 'promo' %}
+    <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>
+    {% if b.steps %}<ol class="promo__steps">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol>{% endif %}</div>
     <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p></div>
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}

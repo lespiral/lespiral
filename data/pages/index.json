@@ -760,17 +760,30 @@
    "top": [
     {
      "t": "promo",
-     "tag": "Cursos gratuitos · desde el 1 de enero de 2027",
+     "tag": "Grupo especial · 1 de enero de 2027",
      "title": "Atención Plena gratuita, en línea y en catalán",
-     "text": "Cuatro cursos de Atención Plena, gratuitos y en línea, en catalán. Si te apetece, puedes hacerlos con el grupo de enero (una sesión nueva cada día desde el 1 de enero) o a tu ritmo.",
+     "text": "Cuatro cursos de Atención Plena (Mindfulness), gratuitos y en línea, en catalán. Si te apetece, el 1 de enero empieza un grupo especial: todas las personas empiezan a la vez y siguen el mismo calendario, con una sesión nueva cada día a las 9 h.",
      "btns": [
       {
        "text": "Ver el grupo de enero",
        "href": "/atencio-plena-grup-gener-2027/"
+      }
+     ],
+     "steps": [
+      {
+       "fig": "movil",
+       "alt": "Ilustración: una persona abstracta con el móvil en la mano y un reloj que marca las 9 h.",
+       "text": "Cada día se abre una sesión nueva, a las 9 h. La abres en el móvil cuando te vaya bien."
       },
       {
-       "text": "Ver la versión a tu ritmo",
-       "href": "/atencio-plena-ritme-personal/"
+       "fig": "audio",
+       "alt": "Ilustración: una persona abstracta sentada con los ojos cerrados y auriculares, rodeada de ondas de sonido.",
+       "text": "Pones el audio y practicas a tu manera, en el sitio que prefieras."
+      },
+      {
+       "fig": "grup",
+       "alt": "Ilustración: cinco personas abstractas sentadas en arco, unidas por una línea de puntos.",
+       "text": "Y no vas solo: el grupo de enero sigue el mismo calendario, con otras personas practicando los mismos días."
       }
      ]
     }

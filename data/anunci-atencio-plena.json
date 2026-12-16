@@ -53,6 +53,12 @@
  "app": {
   "h": "Si et ve de gust, un avís al mòbil quan s'obre una sessió",
   "p": "Pots fer els cursos des del mòbil amb l'app gratuïta de Thinkific. Si hi actives les notificacions, t'avisa quan s'obre una sessió nova. És opcional: també hi pots entrar des del navegador quan et vagi bé.",
+  "more": {
+   "pre": "Si ho vols veure amb imatges, mira ",
+   "text": "Com descarregar i fer servir l'app de Thinkific",
+   "href": "/app-cursos/",
+   "post": "."
+  },
   "steps": [
    "Baixa l'app «Thinkific» a l'App Store o a Google Play.",
    "Obre-la i cerca l'escola pel nom: «L'Espiral - Elara Social».",

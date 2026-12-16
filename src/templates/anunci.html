@@ -81,6 +81,7 @@
   <div class="app__text">
     <h2>{{ a.app.h }}</h2>
     <p>{{ a.app.p }}</p>
+    {% if a.app.more %}<p class="app__more">{{ a.app.more.pre }}<a href="{{ a.app.more.href|u }}">{{ a.app.more.text }}</a>{{ a.app.more.post }}</p>{% endif %}
     <ol class="app__steps">{% for t in a.app.steps %}<li>{{ t }}</li>{% endfor %}</ol>
     <ul class="app__stores">{% for s in a.app.stores %}<li><a href="{{ s.href }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}</ul>
   </div>

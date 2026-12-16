@@ -203,12 +203,14 @@
      {
       "t": "img",
       "src": "2023/05/Psicologo-El-Prat-lEspiral.jpg",
-      "alt": "Psicologo-El-Prat-lEspiral"
+      "alt": "Psicologo-El-Prat-lEspiral",
+      "href": "https://www.johntula.com/"
      },
      {
       "t": "h",
       "tag": "h3",
-      "html": "John Tula Vidal"
+      "html": "John Tula Vidal",
+      "href": "https://www.johntula.com/"
      },
      {
       "t": "h",

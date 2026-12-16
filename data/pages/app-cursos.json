@@ -1,0 +1,66 @@
+{
+ "path": "app-cursos",
+ "title": "Com descarregar i fer servir l'app de Thinkific",
+ "seo_title": "App de Thinkific: com descarregar-la i entrar a l'escola · L'Espiral",
+ "description": "Guia per a l'alumnat dels cursos de L'Espiral: com instal·lar l'app gratuïta de Thinkific i entrar a l'escola «L'Espiral - Elara Social». És opcional.",
+ "crumb": "App de Thinkific",
+ "kicker": "Guia per a l'alumnat dels cursos",
+ "lead": "Aquesta pàgina és per a l'alumnat dels cursos en línia de L'Espiral. T'expliquem, pas a pas, com instal·lar l'app gratuïta de Thinkific al mòbil o a la tauleta i com entrar a la nostra escola. L'app és opcional: si et va millor, pots seguir els cursos des del navegador.",
+ "btn": "Veure els passos",
+ "micro": "Gratuïta · iPhone, iPad i Android · Opcional",
+ "optional": {
+  "h": "L'app no és obligatòria",
+  "p": "Tot el que fas a l'app també ho pots fer des del navegador, amb el mateix usuari i la mateixa contrasenya. Tria el que et resulti més còmode."
+ },
+ "what": {
+  "h": "Què és l'app de Thinkific?",
+  "paras": [
+   "Thinkific és la plataforma on tenim els cursos. La seva app és gratuïta i es baixa a l'App Store (iPhone i iPad) i a Google Play (Android). Hi pots entrar a l'escola «L'Espiral - Elara Social» i seguir els cursos des del mòbil.",
+   "És l'app general de Thinkific, no una app pròpia de L'Espiral. Per això no hi veuràs el nostre logo ni la nostra marca. L'escola la trobaràs pel nom, tal com t'expliquem a continuació."
+  ]
+ },
+ "steps": {
+  "h": "Com la instal·lem i hi entrem?",
+  "intro": "Són quatre passos. Si t'encalles, escriu-nos i t'orientem.",
+  "items": [
+   {"h": "Instal·la l'app «Thinkific».", "p": "Obre l'App Store o Google Play, cerca «Thinkific» i instal·la-la. És gratuïta."},
+   {"h": "Obre-la i escriu el nom de l'escola.", "p": "Quan l'obres, l'app et demana l'escola. Escriu-hi el nom: «L'Espiral - Elara Social»."},
+   {"h": "Tria l'escola de la llista.", "p": "Quan escrius el nom, l'escola surt a la llista. Toca-la per triar-la."},
+   {"h": "Inicia la sessió.", "p": "Entra amb el mateix usuari i la mateixa contrasenya que ja tens a l'escola. No cal crear cap compte nou."}
+  ],
+  "warn": {
+   "h": "Cerca pel nom, no per l'adreça web",
+   "p": "Si hi escrius l'adreça web de l'escola, l'app no la troba. Escriu-hi el nom: «L'Espiral - Elara Social»."
+  }
+ },
+ "inside": {
+  "h": "Què hi trobem un cop dins?",
+  "paras": [
+   "A l'app hi trobes els cursos de l'escola en què estàs inscrita o inscrit. Són els mateixos que pots seguir des del navegador, i hi pots tornar quan et vagi bé."
+  ]
+ },
+ "faq": {
+  "h": "Preguntes freqüents",
+  "items": [
+   {"q": "Puc seguir els cursos sense l'app?", "a": "Sí. Pots entrar a l'escola des del navegador del mòbil, de la tauleta o de l'ordinador, amb el mateix usuari i la mateixa contrasenya. L'app només és una altra manera de fer-ho."},
+   {"q": "Què faig si no trobo l'escola?", "a": "Comprova que escrius el nom de l'escola, «L'Espiral - Elara Social», i no l'adreça web. L'app no troba l'escola per l'adreça. Si encara no et surt, escriu-nos o truca'ns i ho mirem junts."},
+   {"q": "L'app costa diners?", "a": "No. L'app de Thinkific és gratuïta per a l'alumnat."},
+   {"q": "Necessito un compte nou per a l'app?", "a": "No. Entres amb el mateix usuari i la mateixa contrasenya que ja tens a l'escola."},
+   {"q": "Per què no veig el logo de L'Espiral a l'app?", "a": "Perquè és l'app general de Thinkific, no una app pròpia de L'Espiral. L'escola la trobes pel nom."}
+  ]
+ },
+ "help": {"h": "Si et cal un cop de mà"},
+ "more": {
+  "pre": "Si encara no t'has inscrit, mira els cursos gratuïts d'Atenció Plena: ",
+  "grup": "el grup de gener de 2027",
+  "mid": " o ",
+  "ritme": "al teu ritme",
+  "post": ".",
+  "all": "Veure tots els cursos i tallers"
+ },
+ "updated": "Actualitzat el 16/12/2026.",
+ "lang": "ca",
+ "template": "guia",
+ "published": "2026-12-16",
+ "modified": "2026-12-16"
+}

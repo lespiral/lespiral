@@ -409,7 +409,7 @@ for p in pages:
     if not want(p["path"]):
         continue
     lang = p.get("lang", "es")
-    if p.get("template") in ("curs", "anunci"):
+    if p.get("template") in ("curs", "anunci", "guia"):
         # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
                      description=p.get("description"), og_type="website", og_image=None,

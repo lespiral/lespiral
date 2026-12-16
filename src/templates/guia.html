@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% from "curs_svg.html" import spiral, ic, illu %}
+{# Guia per a l'alumnat: com descarregar i fer servir l'app de Thinkific (/app-cursos/). Textos a data/pages/app-cursos.json;
+   les botigues i les captures de l'app són les de data/anunci-atencio-plena.json (bloc «app»), que ja són publicades.
+   Només text confirmat: res de «Per confirmar» ni espais de captura buits. Mateixos components i estils que curs.html i anunci.html. #}
+{% set ap = anunci_ap.app %}
+{% block content %}
+<div class="curs curs--guia">
+<section class="pagehead">
+  {{ spiral() }}
+  <div class="wrap pagehead__in">
+    <nav class="curs-crumb" aria-label="Ruta de navegació">
+      <ol>
+        <li><a href="{{ '/'|u }}">Inicio</a></li>
+        <li><a href="{{ '/talleres-y-formaciones/'|u }}">Talleres y formaciones</a></li>
+        <li aria-current="page">{{ page.crumb }}</li>
+      </ol>
+    </nav>
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1 class="pagehead__title">{{ page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+    <div class="actions">
+      <a class="btn btn--light" href="#passos">{{ page.btn }}</a>
+    </div>
+    <p class="micro">{{ page.micro }}</p>
+  </div>
+</section>
+
+<section class="band"><div class="wrap"><div class="stack">
+  <div class="note note--soft note--row"><div class="note__i">{{ ic('check') }}</div><div>
+    <h3>{{ page.optional.h }}</h3>
+    <p>{{ page.optional.p }}</p>
+  </div></div>
+</div></div></section>
+
+<section class="band band--soft"><div class="wrap"><div class="app">
+  <div class="app__text">
+    <h2>{{ page.what.h }}</h2>
+    {% for t in page.what.paras %}<p>{{ t }}</p>{% endfor %}
+    <ul class="app__stores">{% for s in ap.stores %}<li><a href="{{ s.href }}" rel="noopener">{{ s.text }}</a></li>{% endfor %}</ul>
+  </div>
+</div></div></section>
+
+<section class="band" id="passos"><div class="wrap"><div class="app">
+  <div class="app__text">
+    <h2>{{ page.steps.h }}</h2>
+    <p>{{ page.steps.intro }}</p>
+    <ol class="app__steps">{% for s in page.steps['items'] %}<li><strong>{{ s.h }}</strong> {{ s.p }}</li>{% endfor %}</ol>
+    <div class="note note--soft" style="margin-top:22px"><h3>{{ page.steps.warn.h }}</h3><p>{{ page.steps.warn.p }}</p></div>
+  </div>
+  {% if ap.shots %}
+  <ul class="app__shots">{% for s in ap.shots %}<li><figure><img src="{{ s.src|u }}" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}" loading="lazy" decoding="async">{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure></li>{% endfor %}</ul>
+  {% endif %}
+</div></div></section>
+
+<section class="band band--soft"><div class="wrap"><div class="app">
+  <div class="app__text">
+    <h2>{{ page.inside.h }}</h2>
+    {% for t in page.inside.paras %}<p>{{ t }}</p>{% endfor %}
+  </div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ page.faq.h }}</h2></div>
+  <div class="stack">
+    {% for q in page.faq['items'] %}<div class="note note--soft"><h3>{{ q.q }}</h3><p>{{ q.a }}</p></div>{% endfor %}
+  </div>
+</div></section>
+
+<section class="band band--stone"><div class="wrap"><div class="stack">
+  <div class="note note--soft note--row"><div class="note__i">{{ ic('chat') }}</div><div>
+    <h3>{{ page.help.h }}</h3>
+    <p>Pots trucar-nos al <a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a> o escriure'ns a <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>.</p>
+    <p class="actions actions--left"><a class="btn btn--outline" href="{{ '/contacto-3/'|u }}">Contacta amb nosaltres</a></p>
+  </div></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+  <p class="xlinks">{{ page.more.pre }}<a href="{{ '/atencio-plena-grup-gener-2027/'|u }}">{{ page.more.grup }}</a>{{ page.more.mid }}<a href="{{ '/atencio-plena-ritme-personal/'|u }}">{{ page.more.ritme }}</a>{{ page.more.post }}</p>
+  <p class="xlinks"><a href="{{ '/talleres-y-formaciones/'|u }}">{{ page.more.all }}</a></p>
+  <p class="xlinks">{{ page.updated }}</p>
+</div></section>
+</div>
+{% endblock %}

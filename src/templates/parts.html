@@ -203,8 +203,7 @@
   {% elif b.t == 'centres' %}{{ centres_block(b) }}
   {% elif b.t == 'promo' %}
     <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>
-    {% if b.steps %}<ol class="promo__steps">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol>{% endif %}</div>
-    <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p></div>
+    {% if b.steps %}<ol class="promo__steps" tabindex="0" aria-label="Los tres pasos">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol><p class="promo__dots" aria-hidden="true">{% for st in b.steps %}<span></span>{% endfor %}</p>{% endif %}</div>
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}

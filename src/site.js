@@ -102,3 +102,31 @@
     }
   })();
 })();
+
+/* Targeta «Grupo especial» de la portada: puntet actiu del carrusel de passos (només mòbil; els textos són a l'HTML). */
+(function () {
+  var ol = document.querySelector('.promo__steps');
+  if (!ol) return;
+  var dots = ol.parentNode.querySelectorAll('.promo__dots span');
+  var items = ol.children, tick = false;
+  function upd() {
+    tick = false;
+    var max = ol.scrollWidth - ol.clientWidth;
+    if (max <= 2) { ol.removeAttribute('tabindex'); return; }   // escriptori: els tres passos caben; sense parada de teclat
+    if (!ol.hasAttribute('tabindex')) ol.setAttribute('tabindex', '0');
+    var on = 0;
+    if (ol.scrollLeft >= max - 2) on = items.length - 1;
+    else {
+      var best = 1e9;
+      for (var k = 0; k < items.length; k++) {
+        var d = Math.abs(items[k].offsetLeft - ol.scrollLeft);
+        if (d < best) { best = d; on = k; }
+      }
+    }
+    for (var j = 0; j < dots.length; j++) dots[j].className = j === on ? 'is-on' : '';
+  }
+  function req() { if (!tick) { tick = true; (window.requestAnimationFrame || setTimeout)(upd); } }
+  ol.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('resize', req);
+  upd();
+})();

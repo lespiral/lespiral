@@ -1013,7 +1013,19 @@ main{padding-top:var(--topbar)}
 .promo__step::before{content:counter(pas);position:absolute;top:14px;left:14px;width:30px;height:30px;border-radius:50%;background:var(--c800);color:#fff;font:700 15px/30px var(--sans);text-align:center}
 .promo__fig{width:100%;max-width:210px;height:auto;display:block}
 .promo__step p{max-width:34ch}
-@media (max-width:860px){.promo__steps{grid-template-columns:1fr;gap:16px}.promo__fig{max-width:160px}}
+/* Puntets del carrusel (només al mòbil; decoratius) */
+.promo__dots{display:none}
+@media (max-width:860px){
+  /* Mòbil: els tres passos, en carrusel horitzontal (scroll-snap, sense barra, amb un tros del següent) */
+  .promo__steps{display:flex;gap:12px;grid-template-columns:none;position:relative;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none}
+  .promo__steps::-webkit-scrollbar{display:none}
+  .promo__step{flex:0 0 80%;scroll-snap-align:start}
+  .promo__fig{max-width:160px}
+  .promo__dots{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;margin:-8px 0 0}
+  .promo__dots span{display:block;width:8px;height:8px;border-radius:999px;background:#cfe0f4;transition:width .2s ease,background-color .2s ease}
+  .promo__dots span.is-on{width:24px;background:#1f5aa6}
+}
+@media (max-width:860px) and (prefers-reduced-motion:reduce){.promo__dots span{transition:none}}
 @media (max-width:860px){.promo{flex-direction:column;align-items:flex-start;padding:24px 22px}.promo__actions{width:100%}.promo__actions .btn{width:100%}}
 .curs .app__shots{align-items:flex-start}
 .curs .app__shots li{flex:1 1 0;max-width:240px;min-width:0}

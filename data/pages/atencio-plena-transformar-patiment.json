@@ -1,0 +1,59 @@
+{
+ "n": 4,
+ "title": "Transformar el patiment amb Atenció Plena",
+ "seo_title": "Transformar el patiment amb Atenció Plena: curs gratuït | L'Espiral",
+ "description": "Curs gratuït en línia per conèixer R.A.I.N. i l'Atenció Plena davant les situacions difícils: 17 sessions en català, al teu ritme.",
+ "lead": "Pràctiques d'Atenció Plena i compassió per acompanyar les situacions difícils.",
+ "topic": {
+  "h": "Reconèixer, Acceptar, Investigar, Nodrir",
+  "tbc": false,
+  "lead": "En aquest curs aprofundirem en la pràctica R.A.I.N., una de les eines d'Atenció Plena més completes per travessar les dificultats de la vida.",
+  "paras": [
+   "La va proposar la mestra Michele McDonald i l'ha difós sobretot Tara Brach. Uneix l'atenció plena i la compassió, i ens ajuda a canviar la relació amb les emocions difícils."
+  ]
+ },
+ "about": {
+  "paras": [
+   "R.A.I.N. és una meditació per al dia a dia que ens retorna a la presència, a la claredat i al contacte amb un cor amable.",
+   "Aprendrem a respondre en lloc de reaccionar, i cultivarem la consciència i l'autocompassió."
+  ],
+  "useful_h": "Et pot ser útil si…",
+  "useful": [
+   "La reactivitat, el ressentiment o la culpa t'atrapen sovint.",
+   "Vols aprendre a sostenir les emocions difícils sense evitar-les."
+  ]
+ },
+ "step3": "Cada sessió té un vídeo i exercicis o meditacions guiades; algunes porten un full de treball.",
+ "practice": {
+  "h": "Què hi pots practicar: R.A.I.N.",
+  "tbc": true,
+  "kind": "rain",
+  "items": [
+   {
+    "h": "Reconèixer",
+    "l": "R",
+    "p": "Notar què està passant ara."
+   },
+   {
+    "h": "Acceptar",
+    "l": "A",
+    "p": "Deixar que sigui com és, sense empènyer-ho."
+   },
+   {
+    "h": "Investigar",
+    "l": "I",
+    "p": "Mirar-ho amb interès i amabilitat."
+   },
+   {
+    "h": "Nodrir",
+    "l": "N",
+    "p": "Oferir-te cura i compassió."
+   }
+  ]
+ },
+ "lang": "ca",
+ "template": "curs",
+ "published": "2026-12-16",
+ "modified": "2026-12-16",
+ "path": "atencio-plena-transformar-patiment"
+}

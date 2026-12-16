@@ -895,3 +895,85 @@ main{padding-top:var(--topbar)}
 }
 /* Portada: la targeta «Terapia individual» mostra el text sencer (doc 05) */
 .page-home .card:has(.card__title a[href="/psicoterapias/psicoterapia-adultos/"]) .card__body>p.b-p:not(.course-tag){display:block;overflow:visible;-webkit-line-clamp:unset}
+
+/* ===== Pàgines dels cursos d'Atenció Plena (curs.html). Tot va dins «.curs» perquè cap pàgina existent canviï. ===== */
+.curs .pagehead{overflow:hidden}
+.curs .pagehead__in{position:relative}
+.curs .curs-spiral{position:absolute;right:-60px;bottom:-90px;width:420px;height:420px;opacity:.35;pointer-events:none}
+.curs-crumb{margin:0 auto 26px;font-size:14px;color:var(--c200)}
+.curs-crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px}
+.curs-crumb li+li::before{content:"›";margin-right:8px;color:var(--c300)}
+.curs-crumb a{color:var(--c100);text-decoration:underline;text-underline-offset:3px}
+.curs-crumb a:hover{color:#fff}
+.curs-crumb [aria-current]{color:#fff}
+.curs .kicker{font:500 14px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--c200);margin-bottom:22px}
+.curs .lead{margin:20px auto 0;max-width:720px;font:300 clamp(18px,2vw,21px)/1.55 var(--sans);color:var(--c100)}
+.curs .micro{margin-top:18px;font-size:14px;color:var(--c200)}
+.curs .btn--ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.curs .btn--ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.curs .btn{min-height:44px}
+.curs .band{padding:68px 0}
+.curs .band--slim{padding:44px 0}
+.curs .tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.curs .tile{display:block;background:var(--c50);border:1px solid var(--c100);padding:24px}
+.curs .tile__i{width:46px;height:46px;border-radius:9px;background:#fff;color:var(--c700);margin-bottom:14px}
+.curs .tile__i svg{width:24px;height:24px}
+.curs .tile__l{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.curs .tile__v{font:500 23px/1.25 var(--serif);color:var(--ink);margin-bottom:8px}
+.curs .tile p:not(.tile__l):not(.tile__v){font-size:15px;line-height:1.55}
+.curs .tile--item .tile__v{font-size:20px;line-height:1.3}
+.curs .tile--item .tile__i{border-radius:50%}
+.curs .split h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:16px}
+.curs .prose__lead{font:400 clamp(19px,2vw,22px)/1.55 var(--serif);color:var(--c900);margin-bottom:6px}
+.curs .split p+p{margin-top:12px}
+.curs .illu2{border-radius:14px;box-shadow:14px 14px 0 var(--c100);overflow:hidden;aspect-ratio:16/9;width:100%;background:var(--c50)}
+.curs .illu2 svg,.curs .cillu svg{display:block;width:100%;height:100%}
+.curs .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.curs .steps--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.curs .step{display:flex;flex-direction:column}
+.band--soft.band .step{border-color:#e9e7e4}
+.curs .step h3{font-size:20px;margin-bottom:10px}
+.curs .rain .step__n{width:52px;height:52px;font-size:24px}
+.curs .step--img{position:relative;padding:0;overflow:hidden}
+.curs .step--img .cillu{aspect-ratio:16/9}
+.curs .step--img .step__n{position:absolute;top:12px;left:12px;margin:0;box-shadow:0 2px 8px rgba(23,58,107,.25)}
+.curs .step--img .step__body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.curs .step--img .more{margin-top:auto;padding-top:14px;font:500 14px/1.3 var(--sans);letter-spacing:0;text-transform:none}
+.curs .card-link{text-decoration:none;color:inherit}
+.curs .card-link:hover h3{color:var(--c700)}
+.curs .card-link:focus-visible{outline:3px solid var(--c500);outline-offset:3px}
+.curs .xlinks{margin-top:34px;text-align:center;font-size:16px;color:var(--muted)}
+.curs .note{display:flex;gap:20px;align-items:flex-start;padding:32px}
+.curs .note--soft{display:block}
+.curs .note--soft.note--row{display:flex}
+.curs .note h3{font-size:22px;margin-bottom:10px}
+.curs .note__i{flex:none;width:46px;height:46px;border-radius:9px;display:grid;place-items:center;background:#fff}
+.curs .note__i svg{width:24px;height:24px}
+.curs .note--care .note__i{color:#c46a4c}
+.curs .note--soft .note__i{color:var(--c700)}
+.curs .stack{display:grid;gap:18px;max-width:880px;margin:0 auto}
+.curs .stack .note--soft{background:#fff}
+.curs .member{display:flex;gap:22px;align-items:center;max-width:720px;margin:0 auto;text-align:left}
+.curs .avatar{flex:none;width:76px;height:76px;border-radius:50%;background:var(--c100);color:var(--c800);display:grid;place-items:center;font:600 24px/1 var(--serif)}
+.curs .member h3{font-size:21px}
+.curs .cta{text-align:center;max-width:760px;margin:0 auto}
+.curs .cta h2{color:#fff;font-size:clamp(27px,3.5vw,40px)}
+.curs .cta p{margin-top:14px;font-size:18px;color:var(--c100)}
+.curs .cta .actions{margin-top:28px}
+.curs .cta p.cta__direct{font-size:15px;color:var(--c200);overflow-wrap:anywhere}
+.curs .cta a.plain{color:#fff}
+.curs .tbc{display:inline-block;margin-left:8px;vertical-align:middle;background:#fff4d6;color:#7a5200;border:1px dashed #d9a21b;border-radius:999px;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px}
+@media (max-width:980px){
+  .curs .tiles,.curs .steps--4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .curs .split{grid-template-columns:1fr;gap:32px}
+}
+@media (max-width:640px){
+  .curs .band{padding:48px 0}
+  .curs .tiles,.curs .steps,.curs .steps--4{grid-template-columns:1fr}
+  .curs .note{flex-direction:column;padding:24px 20px}
+  .curs .member{flex-direction:column;text-align:center}
+  .curs .actions .btn{width:100%}
+  .curs .illu2{box-shadow:8px 8px 0 var(--c100)}
+  .curs .pagehead{padding:48px 0 54px}
+  .curs .curs-spiral{width:300px;height:300px;right:-80px;bottom:-70px}
+}

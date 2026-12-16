@@ -1,0 +1,57 @@
+{
+ "n": 3,
+ "title": "Por, ansietat i Atenció Plena",
+ "seo_title": "Por, ansietat i Atenció Plena: curs gratuït | L'Espiral",
+ "description": "Curs gratuït en línia d'Atenció Plena per estar present quan apareixen la por i l'angoixa: 22 sessions en català, al teu ritme.",
+ "lead": "Pràctiques d'Atenció Plena per trobar seguretat i connexió quan apareixen la por i l'ansietat.",
+ "topic": {
+  "h": "De què tenim por?",
+  "tbc": false,
+  "lead": "Si hi parem atenció, notem un corrent de por que travessa el dia a dia: por de perdre la feina, la salut o el que més estimem.",
+  "paras": [
+   "La ment crea històries sense fi sobre el que pot passar i busca com evitar-ho. Sovint intentem controlar-ho culpant els altres o a nosaltres mateixos.",
+   "Així costa més viure plenament i relacionar-nos amb espontaneïtat i compassió."
+  ]
+ },
+ "about": {
+  "paras": [
+   "El curs et convida a trobar recursos interns de seguretat i connexió per mantenir-te present quan apareix la por, i a mirar la situació amb valentia, saviesa, interès i cura.",
+   "Cultivarem la consciència i l'autocompassió. La pràctica ens pot ajudar a sortir del tràngol de la por i a trobar més calma."
+  ],
+  "useful_h": "Et pot ser útil si…",
+  "useful": [
+   "Vius amb estrès, preocupació o anticipació freqüent.",
+   "Et costa descansar.",
+   "Ja practiques Mindfulness i el vols portar a la por i l'ansietat del dia a dia."
+  ]
+ },
+ "step3": "Pots escoltar o mirar cada sessió i fer-ne la pràctica guiada.",
+ "practice": {
+  "h": "Què hi pots practicar",
+  "tbc": false,
+  "kind": "tiles",
+  "items": [
+   {
+    "h": "Estar present quan apareix la por",
+    "p": "Pràctiques per mantenir-te aquí, amb cura, en el moment difícil."
+   },
+   {
+    "h": "Veure com actua la por en tu",
+    "p": "I aprendre a cuidar-te quan la notes."
+   },
+   {
+    "h": "Notar els patrons de l'angoixa",
+    "p": "I aprendre a acompanyar-los."
+   },
+   {
+    "h": "Cultivar consciència i autocompassió",
+    "p": "Per tractar-te amb més amabilitat."
+   }
+  ]
+ },
+ "lang": "ca",
+ "template": "curs",
+ "published": "2026-12-16",
+ "modified": "2026-12-16",
+ "path": "atencio-plena-por-ansietat"
+}

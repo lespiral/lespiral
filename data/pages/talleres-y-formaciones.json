@@ -522,6 +522,45 @@
    "cols": [
     [
      {
+      "t": "panel",
+      "tone": "light",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Cursos gratuitos de Atención Plena en línea"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Cursos en línea, gratuitos y en catalán, para empezar con la Atención Plena (Mindfulness) a tu ritmo."
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "<span lang=\"ca\">Curs introductori d'Atenció Plena</span>",
+          "href": "/atencio-plena-curs-introductori/"
+         },
+         {
+          "html": "<span lang=\"ca\">Por, ansietat i Atenció Plena</span>",
+          "href": "/atencio-plena-por-ansietat/"
+         },
+         {
+          "html": "<span lang=\"ca\">Transformar el patiment amb Atenció Plena</span>",
+          "href": "/atencio-plena-transformar-patiment/"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
       "t": "h",
       "tag": "h3",
       "html": "Opiniones de Google de Psicólogos L´Espiral.cat"

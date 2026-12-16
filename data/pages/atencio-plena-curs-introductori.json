@@ -1,0 +1,56 @@
+{
+ "n": 1,
+ "title": "Curs introductori d'Atenció Plena",
+ "seo_title": "Curs introductori d'Atenció Plena gratuït | L'Espiral",
+ "description": "Curs gratuït en línia per començar amb l'Atenció Plena (Mindfulness) des de zero: 40 sessions en català, al teu ritme. Inscripció gratuïta.",
+ "lead": "Un primer pas per conèixer l'Atenció Plena (Mindfulness) des de zero, amb pràctiques senzilles i al teu ritme.",
+ "topic": {
+  "h": "Per començar des de zero",
+  "tbc": true,
+  "lead": "Pots començar des de zero: no cal cap experiència prèvia.",
+  "paras": [
+   "L'Atenció Plena és una manera de portar l'atenció al que passa ara, amb curiositat i amabilitat. Aquest curs te la presenta amb pràctiques senzilles."
+  ]
+ },
+ "about": {
+  "paras": [
+   "El curs introductori és el primer dels quatre cursos d'Atenció Plena de L'Espiral. Hi trobaràs pràctiques senzilles: fer una pausa, relaxar el cos, tornar als sentits i la respiració.",
+   "Si et va bé, les pots anar provant a poc a poc, al teu ritme."
+  ],
+  "useful_h": "Et pot ser útil si…",
+  "useful": [
+   "No n'has fet mai i vols començar des de zero.",
+   "Ja la practiques i vols seguir un ordre.",
+   "Prefereixes anar a poc a poc: pots parar quan ho necessitis i tornar-hi quan et vagi bé."
+  ]
+ },
+ "step3": "Les sessions són en vídeo i les pots fer quan et vagi bé. Pots parar quan ho necessitis i tornar-hi més endavant.",
+ "practice": {
+  "h": "Què hi pots practicar",
+  "tbc": true,
+  "kind": "tiles",
+  "items": [
+   {
+    "h": "Fer una pausa",
+    "p": "Parar un moment, enmig del dia, i tornar al present."
+   },
+   {
+    "h": "Relaxar el cos",
+    "p": "Notar el cos i donar-li espai per afluixar."
+   },
+   {
+    "h": "Tornar als sentits",
+    "p": "Portar l'atenció al que veus, sents i toques."
+   },
+   {
+    "h": "La respiració",
+    "p": "Fer-la servir com un lloc on tornar quan la ment se'n va."
+   }
+  ]
+ },
+ "lang": "ca",
+ "template": "curs",
+ "published": "2026-12-16",
+ "modified": "2026-12-16",
+ "path": "atencio-plena-curs-introductori"
+}

@@ -206,6 +206,22 @@ def internal_targets():
 
 # ---------------------------------------------------------------- dades estructurades (com Rank Math)
 
+def json_ld_curs(path, title, crumb, description, lang, published, modified):
+    """Pàgines dels cursos d'Atenció Plena: només WebPage i BreadcrumbList (cap tipus Course ni mèdic; criteri 13, bloc 9A)."""
+    url = canonical(path)
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": description or None,
+         "inLanguage": lang, "datePublished": published, "dateModified": modified or published,
+         "breadcrumb": {"@id": url + "#breadcrumb"}},
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE_URL},
+            {"@type": "ListItem", "position": 2, "name": "Talleres y formaciones", "item": canonical("talleres-y-formaciones")},
+            {"@type": "ListItem", "position": 3, "name": crumb, "item": url}]},
+    ]
+    return Markup(json.dumps({"@context": "https://schema.org", "@graph": [{k: v for k, v in g.items() if v} for g in graph]},
+                             ensure_ascii=False).replace("</", "<\\/"))
+
+
 def json_ld(kind, path, title, description, lang, published, modified, image=None, keyword=None, headline=None):
     url = canonical(path)
     org_id, place_id, site_id = SITE_URL + "#organization", SITE_URL + "#place", SITE_URL + "#website"
@@ -333,7 +349,7 @@ def simple_autop(t):
 
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html", "xml"]), trim_blocks=True, lstrip_blocks=True)
 env.filters.update(u=u, fix=fix_html, plain=plain, fecha=fecha, row_kind=row_kind, group_buttons=group_buttons, wpautop=simple_autop)
-env.globals.update(icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
+env.globals.update(cursos_ap=load_json(DATA / "cursos-atencio-plena.json"), icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
                    articles=articles, by_path=by_path, Markup=Markup)
 
 REVIEWS_MARK = "<div data-ressenyes></div>"
@@ -393,6 +409,13 @@ for p in pages:
     if not want(p["path"]):
         continue
     lang = p.get("lang", "es")
+    if p.get("template") == "curs":
+        # Pàgines dels cursos d'Atenció Plena (curs.html): només WebPage + BreadcrumbList, en català
+        out = render("curs.html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
+                     description=p.get("description"), og_type="website", og_image=None,
+                     ld=json_ld_curs(p["path"], p.get("seo_title") or p["title"], p["title"], p.get("description"), lang, p.get("published"), p.get("modified")))
+        pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+        continue
     tpl = "home.html" if p["path"] == "" else "page.html"
     head = first_section_is_head(p)
     out = render(tpl, p["path"], page=p, lang=lang, head=head, paged=None, page_title=p.get("seo_title") or p["title"],

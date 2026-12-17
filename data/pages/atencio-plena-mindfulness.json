@@ -71,14 +71,9 @@
         "href": "#cursos"
        },
        {
-        "title": "Vull practicar en grup",
-        "text": "Grups i tallers",
-        "href": "#grups"
-       },
-       {
         "title": "Vull acompanyament individual",
-        "text": "Sessions individuals",
-        "href": "#individuals"
+        "text": "Sessions individuals en línia, sensibles al trauma",
+        "href": "#trauma"
        }
       ]
      }
@@ -151,114 +146,6 @@
         "label": "Inscripció gratuïta"
        }
       ]
-     }
-    ]
-   ]
-  },
-  {
-   "band": "white",
-   "id": "grups",
-   "head": [
-    {
-     "t": "h",
-     "tag": "h2",
-     "html": "Grups i tallers"
-    }
-   ],
-   "cols": [
-    [
-     {
-      "t": "tcards",
-      "variant": "text",
-      "items": [
-       {
-        "title": "Grup regular de Mindfulness",
-        "text": "Un grup obert a qui vol començar a practicar mindfulness i a qui ja el practica habitualment. Practiquem el mindfulness formal i l'informal, i dinàmiques experiencials.",
-        "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/",
-        "label": "Més informació"
-       },
-       {
-        "title": "La presència encarnada",
-        "text": "Pràctiques de mindfulness per prendre consciència del cos. El cos serà una guia per afrontar emocions difícils, amb una presència atenta i amable.",
-        "href": "/curso-mindfulness-la-presencia-encarnada/",
-        "label": "Més informació"
-       },
-       {
-        "title": "Tècniques de mindfulness per al dolor i l'ansietat",
-        "text": "Un taller pràctic per aprendre a baixar l'activació quan el cos entra en alarma i a travessar els moments difícils amb més estabilitat.",
-        "href": "/tecnicas-de-mindfulness-para-aliviar-el-dolor-y-la-ansiedad/",
-        "label": "Més informació"
-       },
-       {
-        "title": "Mindfulness, ioga i psique",
-        "text": "Sessions en grup de ioga, mindfulness i creixement personal.",
-        "href": "/sesiones-grupo-yoga-el-prat-llobregat/",
-        "label": "Més informació"
-       }
-      ]
-     }
-    ]
-   ]
-  },
-  {
-   "band": "soft",
-   "id": "individuals",
-   "head": [
-    {
-     "t": "h",
-     "tag": "h2",
-     "html": "Sessions individuals"
-    }
-   ],
-   "cols": [
-    [
-     {
-      "t": "img",
-      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1-1.jpg",
-      "alt": "Mindfulness terapèutic",
-      "href": "/psicoterapias/mindfulness-terapeutico/"
-     },
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "Mindfulness terapèutic",
-      "href": "/psicoterapias/mindfulness-terapeutico/"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Un espai per trobar solucions creatives als problemes i a les preocupacions quan apareixen, amb un acompanyament personalitzat en un viatge d'autoconeixement.",
-      "href": "/psicoterapias/mindfulness-terapeutico/"
-     },
-     {
-      "t": "btn",
-      "text": "Més informació",
-      "href": "/psicoterapias/mindfulness-terapeutico/"
-     }
-    ],
-    [
-     {
-      "t": "img",
-      "src": "2023/05/sesiones-autoestima-empatia-1536x1024-1.jpg",
-      "alt": "Sessions d'autoestima, compassió i empatia amb mindfulness",
-      "href": "/sesiones-autoestima-compasion-empatia/"
-     },
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "Sessions d'autoestima, compassió i empatia amb mindfulness",
-      "href": "/sesiones-autoestima-compasion-empatia/"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Pràctiques formals i informals de mindfulness per cultivar una actitud amorosa i de compassió cap a un mateix i cap als altres.",
-      "href": "/sesiones-autoestima-compasion-empatia/"
-     },
-     {
-      "t": "btn",
-      "text": "Més informació",
-      "href": "/sesiones-autoestima-compasion-empatia/"
      }
     ]
    ]

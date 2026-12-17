@@ -1321,3 +1321,4 @@ main{padding-top:var(--topbar)}
   .page-atencio-plena-mindfulness #individuals .cards .card:has(.more) .card__body>p.b-p:not(.course-tag){display:block;overflow:visible;-webkit-line-clamp:unset}
 }
 .split__text .morelink{text-align:left}
+@media (min-width:1001px){.tc--doors:has(.tc__i:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}}

@@ -23,7 +23,9 @@
       "t": "articles",
       "n": 9,
       "paginated": true,
-      "excerpt": 13
+      "excerpt": 13,
+      "intro": "Artículos, traducciones y apuntes sobre mindfulness, gestalt y psicoterapia.",
+      "cta": true
      }
     ]
    ]

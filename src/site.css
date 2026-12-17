@@ -1072,3 +1072,116 @@ main{padding-top:var(--topbar)}
 }
 /* Contacto: logo más pequeño (solo estilo; la imagen es la misma) */
 @media (min-width:769px){.page-contacto-3 .b-img img{max-width:250px;height:auto}}
+
+/* ====== Auditoría de diseño (17/12/2026) · cuerpo de la página, solo CSS ====== */
+.eyebrow{font:600 14px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--c200);margin:0 0 14px;text-align:center}
+.brand__sub-b{display:inline}
+/* Banda de aviso bajo el hero (sustituye el solape del panel de ayuda) */
+.band--strip{padding:0;background:var(--c50);border-bottom:1px solid var(--line)}
+.strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 22px;padding:14px 0;text-align:center}
+.strip__t{font:600 16px/1.4 var(--sans);color:var(--ink)}
+.strip__a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 16px/1.3 var(--sans);color:var(--c800);text-decoration:underline;text-underline-offset:3px}
+.strip__a:hover{color:var(--c900)}
+.strip__a .i{width:16px;height:16px}
+.hero:has(+ .band--strip){padding-bottom:70px}
+.hero:has(+ .band--strip) + .band--strip + .band--help{margin-top:28px}
+.note-down{max-width:720px;margin:26px auto 22px;text-align:center;font:italic 400 19px/1.5 var(--serif);color:var(--c800)}
+.note-down::after{content:"";display:block;width:10px;height:10px;margin:12px auto 0;border-right:2px solid var(--c600);border-bottom:2px solid var(--c600);transform:rotate(45deg)}
+.morelink{margin:22px 0 0;text-align:center}
+.morelink--m{display:none}
+.posts__intro{max-width:760px;margin:0 0 26px;font-size:18px;line-height:1.55;color:var(--muted)}
+.talk{margin:44px auto 0;max-width:760px;text-align:center;background:var(--c50);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px 24px}
+.talk__t{margin:0 0 16px;font:500 22px/1.35 var(--serif);color:var(--ink)}
+.talk__b{margin:0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.talk__b .btn{min-height:48px}
+.posts--row:focus-visible{outline:3px solid var(--c700);outline-offset:3px}
+
+@media (max-width:640px){
+  .eyebrow{font-size:14px;letter-spacing:.14em;margin-bottom:10px}
+  .brand__sub-b{display:none}
+  .brand__sub{display:block;letter-spacing:.1em}
+  .strip{flex-direction:column;gap:0;padding:10px 0 4px}
+  .strip__t{font-size:15px}
+  .hero:has(+ .band--strip),.hero--photo:has(+ .band--strip),.hero.pagehead:has(+ .band--strip){padding-bottom:64px}
+  .hero:has(+ .band--strip) + .band--strip + .band--help{margin-top:18px}
+  .note-down{font-size:17px;margin:20px auto 16px}
+  .morelink--m{display:block}
+  .talk{margin-top:32px;padding:22px 16px}
+  .talk__t{font-size:20px}
+  .talk__b .btn{flex:1 1 100%}
+
+  /* Cursos y Esperanza Activa: tarjetas compactas (foto a la izquierda) */
+  main .cards:not(.maps) .card:has(img[src*="/2026/09/"]){grid-template-columns:132px minmax(0,1fr)}
+  main .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media{aspect-ratio:auto;min-height:0}
+  main .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media img{object-position:12% 50%}
+
+  /* Artículos de la portada: fila deslizable (solo CSS) */
+  .posts--row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:2px 2px 10px;margin:0 -2px;-webkit-overflow-scrolling:touch;scroll-padding-inline:2px}
+  .posts--row>.post{flex:0 0 82%;scroll-snap-align:start;min-width:0}
+  .posts--row .post__link{height:100%}
+}
+
+@media (max-width:640px){
+  /* Cursos (bandas con «Leer más»): foto estrecha, texto de 2 líneas y botón en frase */
+  main .band--clamp .cards:not(.maps) .card,
+  main .band--clamp .cards:not(.maps) .card:has(img[src*="/2026/09/"]){grid-template-columns:104px minmax(0,1fr)}
+  main .band--clamp .cards:not(.maps) .card__body{padding:14px 14px 6px;gap:4px}
+  main .band--clamp .cards:not(.maps) .card__body>p.b-p:not(.course-tag){-webkit-line-clamp:2!important}
+  main .band--clamp .cards:not(.maps) .card__title{font-size:18px;line-height:1.25;margin:2px 0 0}
+  main .band--clamp .cards:not(.maps) .card__body .more{white-space:normal;text-transform:none;letter-spacing:0;font-size:15px;line-height:1.25;min-height:44px;margin-top:2px}
+  main .band--clamp .cards:not(.maps) .card__media img{object-position:30% 50%}
+  main .band--clamp .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media img{object-position:6% 50%}
+  main .band--clamp .cards{gap:10px}
+  .band--clamp .course-tag{font-size:14px;padding:6px 10px}
+}
+
+@media (max-width:640px){
+  .band--clamp .promo{padding:20px 18px;gap:16px}
+  .band--clamp .promo__steps{padding-top:16px;margin-top:0}
+  .band--clamp .promo__step{padding:14px 16px 16px;gap:6px}
+  .band--clamp .promo__fig{max-width:96px}
+  main .band--clamp .cards:not(.maps) .card,
+  main .band--clamp .cards:not(.maps) .card:has(img[src*="/2026/09/"]){grid-template-columns:92px minmax(0,1fr)}
+  .centres .rv__list{align-items:flex-start}
+}
+
+@media (max-width:640px){
+  /* Aviso de consentimiento más compacto (el texto no cambia) */
+  .consent{padding:10px 12px;gap:8px;left:8px;right:8px;border-radius:12px}
+  .consent p{flex:1 1 100%;font-size:14px;line-height:1.38}
+  .consent__btns{gap:8px}
+  .consent__btn{min-height:44px;padding:.5em 1em}
+  body:has(.mbar) .consent{bottom:calc(56px + 8px + env(safe-area-inset-bottom,0px))}
+}
+
+/* Accesibilidad de las páginas de curso y de grupo: texto ≥14 px y zonas táctiles ≥44 px (móvil) */
+.curs .tile__l{font-size:14px;letter-spacing:.1em}
+@media (max-width:640px){
+  .curs-crumb a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  .curs-crumb ol{gap:0 4px}
+  .curs .more{display:inline-flex;align-items:center;min-height:44px}
+  .curs .xlinks a,.curs .cta a.plain{display:inline-flex;align-items:center;min-height:44px}
+  .curs .note a[href^="tel:"]{display:inline-block;padding:12px 2px;margin:-12px -2px}
+}
+
+/* Botones anterior/siguiente de la fila de artículos: solo CSS, en navegadores que los admiten (Chrome/Edge 135+).
+   En el resto se desliza con el dedo, con las flechas del teclado (la fila admite foco) o con el Tabulador. */
+@media (max-width:640px){
+  @supports selector(::scroll-button(inline-start)){
+    .posts--row{anchor-name:--artrow;scroll-behavior:smooth;margin-bottom:0}
+    .posts--row::scroll-button(inline-start),.posts--row::scroll-button(inline-end){
+      position:fixed;position-anchor:--artrow;width:44px;height:44px;border:1px solid var(--c700);border-radius:50%;background:#fff;color:var(--c800);
+      font:600 22px/1 var(--sans);display:grid;place-items:center;cursor:pointer;z-index:3;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+    .posts--row::scroll-button(inline-start){content:"‹" / "Artículos anteriores";position-area:inline-start center;translate:50% -50%}
+    .posts--row::scroll-button(inline-end){content:"›" / "Artículos siguientes";position-area:inline-end center;translate:-50% -50%}
+    .posts--row::scroll-button(*):disabled{opacity:.35;cursor:default}
+    .posts--row::scroll-button(*):focus-visible{outline:3px solid var(--c700);outline-offset:2px}
+  }
+}
+@media (prefers-reduced-motion:reduce){.posts--row{scroll-behavior:auto}}
+
+@media (max-width:640px){
+  /* Esperanza Activa: las imágenes son carteles con texto y recortadas en 92 px no se leen; en móvil solo texto (el título y el botón se mantienen) */
+  main .band--clamp .cards:not(.maps) .card:has(img[src*="/2026/09/"]){grid-template-columns:1fr}
+  main .band--clamp .cards:not(.maps) .card:has(img[src*="/2026/09/"]) .card__media{display:none}
+}

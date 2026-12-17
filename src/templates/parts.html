@@ -164,11 +164,23 @@
 {% endif %}
 {%- endmacro %}
 
+{% macro talk_cta() -%}
+<div class="talk">
+  <p class="talk__t">¿Quieres hablar de lo que te pasa? Cuéntanos y te orientamos.</p>
+  <p class="talk__b"><a class="btn btn--primary" href="{{ '/contacto-3/'|u }}">Pedir una cita</a> <a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}Escribir por WhatsApp</a></p>
+</div>
+{%- endmacro %}
+
 {% macro articles_block(b, page, paged) -%}
 {% if b.paginated %}
   {% set n = b.n %}{% set k = paged or 1 %}{% set total = ((articles|length) / n)|round(0, 'ceil')|int %}
+  {% if b.intro and k == 1 %}<p class="posts__intro">{{ b.intro }}</p>{% endif %}
   <ul class="posts">{% for a in articles[(k - 1) * n:k * n] %}{{ post_card(a, b.excerpt) }}{% endfor %}</ul>
   {{ pagination(page.path, k, total) }}
+  {% if b.cta %}{{ talk_cta() }}{% endif %}
+{% elif b.row %}
+  <ul class="posts posts--row" tabindex="0" aria-label="Últimos artículos (se desliza hacia los lados)">{% for a in articles[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>
+  {% if b.all %}<p class="morelink morelink--m"><a class="btn btn--outline" href="{{ b.all.href|u }}">{{ b.all.text }} {{ icon('arrow') }}</a></p>{% endif %}
 {% else %}
   <ul class="posts">{% for a in articles[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>
 {% endif %}
@@ -205,6 +217,11 @@
   {% elif b.t == 'promo' %}
     <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>
     {% if b.steps %}<ol class="promo__steps" tabindex="0" aria-label="Los tres pasos">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol><p class="promo__dots" aria-hidden="true">{% for st in b.steps %}<span></span>{% endfor %}</p>{% endif %}</div>
+  {% elif b.t == 'eyebrow' %}<div class="eyebrow">{{ b.text }}</div>
+  {% elif b.t == 'strip' %}<div class="strip"><span class="strip__t">{{ b.text }}</span><a class="strip__a" href="{{ b.href|u }}">{{ b.label }} {{ icon('arrow') }}</a></div>
+  {% elif b.t == 'note' %}<p class="note-down">{{ b.text }}</p>
+  {% elif b.t == 'morelink' %}<p class="morelink{% if b.mobile %} morelink--m{% endif %}"><a class="btn btn--outline" href="{{ b.href|u }}">{{ b.text }} {{ icon('arrow') }}</a></p>
+  {% elif b.t == 'talk' %}{{ talk_cta() }}
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}
@@ -247,6 +264,7 @@
     {% if s.head %}<div class="band__head reveal">{{ blocks(s.head, page, paged, false, s._band in ('dark', 'photo')) }}</div>{% endif %}
     {% if s.top %}{{ blocks(s.top, page, paged) }}{% endif %}
     {{ row(s.cols, page, paged, s._band in ('dark', 'photo')) }}
+    {% if s.bottom %}{{ blocks(s.bottom, page, paged) }}{% endif %}
   </div>
 </section>
 {% endif %}

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import post_card, image with context %}
+{% from "parts.html" import post_card, image, talk_cta with context %}
 {% block content %}
 {# Un article (entrada del WordPress) de data/articles/: títol (h1), imatge destacada, text i navegació #}
 {% set ca = article.lang == 'ca' %}
@@ -15,6 +15,7 @@
     <div class="wrap wrap--narrow">
       <div class="entry">{{ article.html|fix|with_reviews }}</div>
       {% if article.tags %}<p class="entry__tags">{% for t in article.tags %}{% if site.archives.tags[t] %}<a class="tag" href="{{ ('/tag/' ~ t ~ '/')|u }}">{{ site.archives.tags[t] }}</a>{% endif %}{% endfor %}</p>{% endif %}
+      {{ talk_cta() }}
       <nav class="postnav" aria-label="{{ 'Altres articles' if ca else 'Otros artículos' }}">
         {% if older %}<a class="postnav__prev" href="{{ older.url|u }}"><span>« {{ 'Anterior' }}</span>{{ older.title }}</a>{% else %}<span></span>{% endif %}
         {% if newer %}<a class="postnav__next" href="{{ newer.url|u }}"><span>{{ 'Següent' if ca else 'Siguiente' }} »</span>{{ newer.title }}</a>{% endif %}

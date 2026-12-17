@@ -16,6 +16,10 @@
    "cols": [
     [
      {
+      "t": "eyebrow",
+      "text": "EN EL PRAT DE LLOBREGAT Y ONLINE"
+     },
+     {
       "t": "h",
       "tag": "p",
       "html": "Transforma tus"
@@ -53,6 +57,19 @@
     ]
    ],
    "bg": "2023/05/lespiral-1.png"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "strip",
+      "text": "Cursos gratuitos de Atención Plena (en catalán) · desde el 1 de enero",
+      "label": "Ver el grupo de enero",
+      "href": "/atencio-plena-grup-gener-2027/"
+     }
+    ]
+   ],
+   "band": "strip"
   },
   {
    "cols": [
@@ -497,7 +514,12 @@
      },
      {
       "t": "articles",
-      "n": 3
+      "n": 3,
+      "row": true,
+      "all": {
+       "text": "Ver todos los artículos",
+       "href": "/articulos/"
+      }
      }
     ]
    ],
@@ -663,7 +685,7 @@
      },
      {
       "t": "btn",
-      "text": "inscripción gratuita",
+      "text": "Ver el curso y apuntarme",
       "href": "/atencio-plena-curs-introductori/"
      }
     ],
@@ -693,7 +715,7 @@
      },
      {
       "t": "btn",
-      "text": "inscripción gratuita",
+      "text": "Ver el curso y apuntarme",
       "href": "/atencio-plena-por-ansietat/"
      }
     ],
@@ -723,7 +745,7 @@
      },
      {
       "t": "btn",
-      "text": "inscripción gratuita",
+      "text": "Ver el curso y apuntarme",
       "href": "/atencio-plena-creences-patrons/"
      }
     ],
@@ -753,7 +775,7 @@
      },
      {
       "t": "btn",
-      "text": "inscripción gratuita",
+      "text": "Ver el curso y apuntarme",
       "href": "/atencio-plena-transformar-patiment/"
      }
     ]
@@ -794,6 +816,10 @@
        "text": "Y no vas solo: el grupo de enero sigue el mismo calendario, con otras personas practicando los mismos días."
       }
      ]
+    },
+    {
+     "t": "note",
+     "text": "¿Prefieres empezar ya o hacer solo un curso? No hace falta apuntarse al grupo de enero. Aquí tienes los cuatro cursos por separado: elige el que te interese."
     }
    ],
    "band": "white",
@@ -936,7 +962,15 @@
     }
    ],
    "band": "stone",
-   "clamp": true
+   "clamp": true,
+   "bottom": [
+    {
+     "t": "morelink",
+     "text": "Ver todos los cursos",
+     "href": "/talleres-y-formaciones/",
+     "mobile": true
+    }
+   ]
   },
   {
    "cols": [

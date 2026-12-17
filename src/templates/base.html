@@ -41,7 +41,7 @@
     <div class="wrap topbar__in">
       <a class="brand" href="{{ '/'|u }}" aria-label="{{ site.name }}, inicio">
         <img class="brand__logo" src="{{ '/assets/img/logo-espiral.png'|u }}" alt="" width="52" height="52">
-        <span class="brand__text"><span class="brand__name">{{ site.name }}</span><span class="brand__sub">{{ site.tagline }}</span></span>
+        <span class="brand__text"><span class="brand__name">{{ site.name }}</span><span class="brand__sub">{% set tg = site.tagline.split(' · ') %}<span class="brand__sub-a">{{ tg[0] }}</span>{% if tg|length > 1 %}<span class="brand__sub-b"> · {{ tg[1] }}</span>{% endif %}</span></span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú">
         <span class="menu-btn__open">{{ icon('menu') }}</span><span class="menu-btn__close">{{ icon('close') }}</span>

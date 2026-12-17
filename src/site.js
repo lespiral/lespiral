@@ -130,3 +130,19 @@
   window.addEventListener('resize', req);
   upd();
 })();
+
+(function () {
+  // Cursos de la portada: si la descripció és llarga es plega i apareix «Leer más» (el text continua sencer al codi)
+  if (!(window.matchMedia && window.matchMedia('(min-width:641px)').matches)) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.band--clamp .card__body p.b-p'), function (p) {
+    if (p.scrollHeight <= p.clientHeight + 2) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'clamp-btn'; b.setAttribute('aria-expanded', 'false'); b.textContent = 'Leer más';
+    b.addEventListener('click', function () {
+      var open = p.classList.toggle('is-open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? 'Leer menos' : 'Leer más';
+    });
+    p.parentNode.insertBefore(b, p.nextSibling);
+  });
+})();

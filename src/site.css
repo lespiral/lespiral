@@ -1034,3 +1034,41 @@ main{padding-top:var(--topbar)}
 .curs .app__shots{width:100%}
 .curs .app__shots li{max-width:280px}
 @media (max-width:640px){.curs .app__shots{gap:16px}.curs .app__shots li{max-width:170px}}
+
+/* ---- Semblança amb espiralosona.com (17/12/2026): només disseny, botons i mòbil ---- */
+/* Botó verd de WhatsApp a la targeta blava d'ajuda */
+.b-list li.b-list__wa::before{display:none}
+.b-list li.b-list__wa{padding-left:0;margin-top:8px}
+.b-list__wa .btn{padding:.8em 1.5em;font-size:15px}
+/* en el móvil ya está la barra fija de abajo con WhatsApp: no se repite en la tarjeta */
+@media (max-width:768px){.b-list li.b-list__wa{display:none}}
+/* Portada: foto de la capçalera una mica més clara i línia H1 una mica més llegible (només estil) */
+.hero.pagehead--photo::before{background:linear-gradient(rgba(16,42,79,.6),rgba(16,42,79,.42))}
+.hero .b-h1{font-size:clamp(17px,1.9vw,21px);text-shadow:0 1px 14px rgba(0,0,0,.28)}
+/* Franja fosca de la llista de beneficis (la targeta interior queda en blau una mica més clar) */
+.band--dark .panel--dark{background:var(--c800);border:1px solid rgba(255,255,255,.12)}
+.band--stone .card{background:var(--paper)}
+/* Cursos (ordinador): la descripció llarga es plega i apareix «Leer más» (el text continua complet al codi; sense JS es veu sencer). Al mòbil ja es veu plegada com abans. */
+.clamp-btn{display:block;text-align:left;margin:2px 0 6px;padding:8px 0;background:none;border:0;font:600 14px/1.3 var(--sans);color:var(--c700);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.clamp-btn:hover{color:var(--c900)}
+.clamp-btn:focus-visible{outline:3px solid var(--c700);outline-offset:2px}
+@media (min-width:641px){.js .band--clamp .card__body p.b-p:not(.is-open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:9;line-clamp:9;overflow:hidden}}
+/* Portada (ordinador): franges una mica menys altes, com espiralosona.com */
+@media (min-width:901px){.page-home .band:not(.band--photo-img){padding-top:68px;padding-bottom:68px}}
+/* Tres centres: targetes i opinions alineades entre si (ordinador) i nom de qui opina en una sola línia */
+.rv__who{font-size:14.5px}
+.rv__card{flex-basis:296px;min-width:296px}
+@media (min-width:901px){
+  @supports (grid-template-rows:subgrid){
+    .maps{grid-template-rows:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .maps .card--map,.maps .card--map .rv,.maps .card--map .rv__scroll{min-width:0}
+    .maps .card--map{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+    .maps .card--map .map{aspect-ratio:auto;height:270px}
+    .maps .card--map .card__body{min-height:0}
+    .maps .card--map .rv{display:flex;flex-direction:column;min-height:0}
+    .maps .card--map .rv__scroll{flex:1 1 auto}
+    .maps .card--map .rv__list{height:100%}
+  }
+}
+/* Contacto: logo más pequeño (solo estilo; la imagen es la misma) */
+@media (min-width:769px){.page-contacto-3 .b-img img{max-width:250px;height:auto}}

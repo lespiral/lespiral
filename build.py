@@ -338,6 +338,9 @@ def assign_bands(p):
             s["_band"] = "photo"
         elif s.get("tone") == "dark":
             s["_band"] = "dark"
+        elif s.get("band") in ("white", "soft", "stone", "dark"):
+            # Color de franja triat a mà (només disseny; data/pages/index.json): ritme com el d'espiralosona.com
+            s["_band"] = s["band"]
         else:
             s["_band"] = "soft" if alt % 2 else "white"
             alt += 1

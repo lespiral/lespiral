@@ -189,6 +189,7 @@
     <ul class="b-list">
       {% for it in b["items"] %}
         {% if it.icon == 'phone' %}<li class="b-list__phone"><a class="phone-big" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}{{ it.html|fix }}</a></li>
+          {% if not (page and page.path == 'contacto-3') %}<li class="b-list__wa"><a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}WhatsApp</a></li>{% endif %}
         {% elif it.href %}<li><a href="{{ it.href|u }}">{{ it.html|fix }}</a></li>
         {% else %}<li>{{ it.html|fix }}</li>{% endif %}
       {% endfor %}
@@ -241,7 +242,7 @@
   <div class="wrap pagehead__in reveal">{{ row(s.cols, page, paged, true) }}</div>
 </section>
 {% else %}
-<section class="band band--{{ s._band }}{% if bgi %} band--photo-img{% endif %}"{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
+<section class="band band--{{ s._band }}{% if bgi %} band--photo-img{% endif %}{% if s.clamp %} band--clamp{% endif %}"{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
   <div class="wrap">
     {% if s.head %}<div class="band__head reveal">{{ blocks(s.head, page, paged, false, s._band in ('dark', 'photo')) }}</div>{% endif %}
     {% if s.top %}{{ blocks(s.top, page, paged) }}{% endif %}

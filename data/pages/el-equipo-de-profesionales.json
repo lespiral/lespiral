@@ -4,12 +4,14 @@
  "title": "El Equipo de Profesionales",
  "published": "2023-05-21",
  "modified": "2026-09-11",
- "seo_title": "Nuestro equipo - L'Espiral",
- "description": "Descubre el Equipo que conformamos l'Espiral.cat",
+ "seo_title": "Nuestro equipo de profesionales - L'Espiral",
+ "ld_title": "Nuestro equipo - L'Espiral",
+ "description": "Conoce al equipo de psicólogos y terapeutas de L'Espiral: la formación y la experiencia de cada profesional en El Prat de Llobregat.",
+ "ld_description": "Descubre el Equipo que conformamos l'Espiral.cat",
  "lang": "es",
  "keyword": "equipo",
  "h1_inventari": "EL EQUIPO DE PROFESIONALES",
- "og_title": "Nuestro equipo - L'Espiral",
+ "og_title": "Nuestro equipo de profesionales - L'Espiral",
  "og_image": "/wp-content/uploads/2023/05/Aleix-Boronat.jpg",
  "sections": [
   {

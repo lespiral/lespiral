@@ -137,10 +137,10 @@
 {%- endmacro %}
 
 {# Tarja d'article (llistats i portada) #}
-{% macro post_card(a, excerpt=none) -%}
+{% macro post_card(a, excerpt=none, alt=false) -%}
 <li class="post reveal">
   <a class="post__link" href="{{ a.url|u }}">
-    {% if a.image %}<span class="post__img">{{ image(a.image, '', '(max-width: 700px) 100vw, 400px') }}</span>{% endif %}
+    {% if a.image %}<span class="post__img">{{ image(a.image, a.title if alt else '', '(max-width: 700px) 100vw, 400px') }}</span>{% endif %}
     <span class="post__body">
       <time class="post__date" datetime="{{ a.published }}">{{ a.date_text }}</time>
       <span class="post__title">{{ a.title }}</span>
@@ -175,11 +175,11 @@
 {% if b.paginated %}
   {% set n = b.n %}{% set k = paged or 1 %}{% set total = ((articles|length) / n)|round(0, 'ceil')|int %}
   {% if b.intro and k == 1 %}<p class="posts__intro">{{ b.intro }}</p>{% endif %}
-  <ul class="posts">{% for a in articles[(k - 1) * n:k * n] %}{{ post_card(a, b.excerpt) }}{% endfor %}</ul>
+  <ul class="posts">{% for a in articles[(k - 1) * n:k * n] %}{{ post_card(a, b.excerpt, b.alt and k == 1) }}{% endfor %}</ul>
   {{ pagination(page.path, k, total) }}
   {% if b.cta %}{{ talk_cta() }}{% endif %}
 {% elif b.row %}
-  <ul class="posts posts--row" tabindex="0" aria-label="Últimos artículos (se desliza hacia los lados)">{% for a in articles[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>
+  <ul class="posts posts--row" tabindex="0" aria-label="Últimos artículos (se desliza hacia los lados)">{% for a in articles[:b.n] %}{{ post_card(a, none, b.alt) }}{% endfor %}</ul>
   {% if b.all %}<p class="morelink morelink--m"><a class="btn btn--outline" href="{{ b.all.href|u }}">{{ b.all.text }} {{ icon('arrow') }}</a></p>{% endif %}
 {% else %}
   <ul class="posts">{% for a in articles[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>

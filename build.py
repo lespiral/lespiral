@@ -324,6 +324,13 @@ def split_head(p):
         secs.insert(1, rest)
 
 
+def ld_titol(p):
+    """Títol i descripció de les dades estructurades: congelats fins a finals de gener de 2027 (ld_title / ld_description, si existeixen)."""
+    t = p.get("ld_title") or p.get("seo_title") or p["title"]
+    d = p["ld_description"] if "ld_description" in p else p.get("description")
+    return t, d
+
+
 def assign_bands(p):
     """Color de cada franja: capçalera, foto de fons, fosca, o blanc i blau clar alternats."""
     split_head(p)
@@ -416,14 +423,14 @@ for p in pages:
         # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
                      description=p.get("description"), og_type="website", og_image=None,
-                     ld=json_ld_curs(p["path"], p.get("seo_title") or p["title"], p.get("crumb") or p["title"], p.get("description"), lang, p.get("published"), p.get("modified")))
+                     ld=json_ld_curs(p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
         pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue
     tpl = "home.html" if p["path"] == "" else "page.html"
     head = first_section_is_head(p)
     out = render(tpl, p["path"], page=p, lang=lang, head=head, paged=None, page_title=p.get("seo_title") or p["title"],
                  description=p.get("description"), og_type="website" if p["path"] == "" else "article",
-                 og_image=p.get("og_image"), ld=json_ld("page", p["path"], p.get("seo_title") or p["title"], p.get("description"), lang,
+                 og_image=p.get("og_image"), ld=json_ld("page", p["path"], ld_titol(p)[0], ld_titol(p)[1], lang,
                  p.get("published"), p.get("modified"), p.get("image"), p.get("keyword"), p.get("title")))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
     # /articulos/: el llistat té paginació (/articulos/page/2/...), 9 per pàgina, com ara
@@ -435,7 +442,7 @@ for p in pages:
                 for k in range(2, total + 1):
                     render("page.html", f"{p['path']}/page/{k}", page=p, lang=lang, head=head, page_title=p.get("seo_title") or p["title"],
                            description=p.get("description"), og_type="article", og_image=p.get("og_image"), paged=k,
-                           ld=json_ld("page", f"{p['path']}/page/{k}", p.get("seo_title") or p["title"], p.get("description"), lang,
+                           ld=json_ld("page", f"{p['path']}/page/{k}", ld_titol(p)[0], ld_titol(p)[1], lang,
                                       p.get("published"), p.get("modified"), p.get("image")))
 
 for i, a in enumerate(articles):
@@ -446,7 +453,7 @@ for i, a in enumerate(articles):
     older = articles[i + 1] if i + 1 < len(articles) else None
     out = render("article.html", a["path"], article=a, lang=lang, page_title=a.get("seo_title") or a["title"],
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=newer, older=older,
-                 ld=json_ld("article", a["path"], a.get("seo_title") or a["title"], a.get("description"), lang,
+                 ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], lang,
                             a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 

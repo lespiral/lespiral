@@ -422,7 +422,7 @@ for p in pages:
     if p.get("template") in ("curs", "anunci", "guia"):
         # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
-                     description=p.get("description"), og_type="website", og_image=None,
+                     description=p.get("description"), og_type="website", og_image=p.get("og_image"),
                      ld=json_ld_curs(p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
         pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue

@@ -17,6 +17,10 @@
  "whatsapp_name": "L'Espiral - Atenció Plena 01/27",
  "other": {"text": "Prefereixes començar quan et vagi bé?", "href": "/atencio-plena-ritme-personal/"},
  "lang": "ca",
+ "og_image": "/assets/img/lespiral-atencio-plena-gener-2027-A-1200x630.png",
+ "og_image_width": 1200,
+ "og_image_height": 630,
+ "og_image_alt": "Quatre cursos d'Atenció Plena gratuïts i en línia. Comencen l'1 de gener de 2027. L'Espiral",
  "template": "anunci",
  "published": "2026-12-16",
  "modified": "2026-12-16"

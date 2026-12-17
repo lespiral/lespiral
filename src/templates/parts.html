@@ -186,6 +186,32 @@
 {% endif %}
 {%- endmacro %}
 
+{# Pàgina «Atenció Plena (mindfulness)» (lot D): targetes amb o sense foto, portes d'entrada, targetes fosques i equip amb formació desplegable.
+   variant: doors | packs | course | text | dark | team. Cada targeta: title, text, who, tag, href, label, btn (botó en lloc d'enllaç), src (foto existent), bio (HTML). #}
+{% macro tcards(b) -%}
+<ul class="tc tc--{{ b.variant }}">
+{% for it in b["items"] %}
+<li class="tc__i reveal{% if it.src %} tc__i--img{% endif %}">
+  {% if it.src and it.href %}<a class="tc__media" href="{{ it.href|u }}" tabindex="-1" aria-hidden="true">{{ image(it.src, '', '(max-width: 700px) 120px, 180px') }}</a>{% endif %}
+  <div class="tc__body">
+    {% if it.tag %}<p class="course-tag">{{ it.tag }}</p>{% endif %}
+    <h3 class="tc__t">{% if it.href %}<a href="{{ it.href|u }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}</h3>
+    {% if it.text %}<p class="tc__p">{{ it.text }}</p>{% endif %}
+    {% if it.who %}<p class="tc__who">{{ it.who }}</p>{% endif %}
+    {% if it.bio %}<details class="bio bio--fold"><summary class="bio__btn"><span class="bio__more">Veure la formació completa</span><span class="bio__less">Amagar la formació</span></summary><div class="bio__full">{{ it.bio|fix }}</div></details>{% endif %}
+    {% if it.href and it.label %}{% if it.btn %}<a class="btn btn--primary tc__btn" href="{{ it.href|u }}">{{ it.label }}</a>{% else %}<a class="more" href="{{ it.href|u }}">{{ it.label }} {{ icon('arrow') }}</a>{% endif %}{% endif %}
+  </div>
+</li>
+{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro tsteps(b) -%}
+<ol class="tsteps">
+{% for st in b["items"] %}<li class="tsteps__i reveal"><span class="tsteps__n" aria-hidden="true">{{ loop.index }}</span><p>{{ st }}</p></li>{% endfor %}
+</ol>
+{%- endmacro %}
+
 {# Una llista de blocs. Els botons seguits van junts. «card»: dins d'una targeta (els botons són enllaços «més»). #}
 {% macro blocks(list, page=none, paged=none, card=false, dark=false, bio=false) -%}
 {% for b in list|group_buttons %}
@@ -222,6 +248,8 @@
   {% elif b.t == 'note' %}<p class="note-down">{{ b.text }}</p>
   {% elif b.t == 'morelink' %}<p class="morelink{% if b.mobile %} morelink--m{% endif %}"><a class="btn btn--outline" href="{{ b.href|u }}">{{ b.text }} {{ icon('arrow') }}</a></p>
   {% elif b.t == 'talk' %}{{ talk_cta() }}
+  {% elif b.t == 'tcards' %}{{ tcards(b) }}
+  {% elif b.t == 'tsteps' %}{{ tsteps(b) }}
   {% elif b.t == 'tag' %}<p class="course-tag"{% if b.lang %} lang="{{ b.lang }}"{% endif %}>{{ b.text }}</p>
   {% endif %}
 {% endfor %}
@@ -259,7 +287,7 @@
   <div class="wrap pagehead__in reveal">{{ row(s.cols, page, paged, true) }}</div>
 </section>
 {% else %}
-<section class="band band--{{ s._band }}{% if bgi %} band--photo-img{% endif %}{% if s.clamp %} band--clamp{% endif %}"{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
+<section class="band band--{{ s._band }}{% if bgi %} band--photo-img{% endif %}{% if s.clamp %} band--clamp{% endif %}"{% if s.id %} id="{{ s.id }}"{% endif %}{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
   <div class="wrap">
     {% if s.head %}<div class="band__head reveal">{{ blocks(s.head, page, paged, false, s._band in ('dark', 'photo')) }}</div>{% endif %}
     {% if s.top %}{{ blocks(s.top, page, paged) }}{% endif %}

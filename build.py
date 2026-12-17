@@ -222,6 +222,21 @@ def json_ld_curs(path, title, crumb, description, lang, published, modified):
                              ensure_ascii=False).replace("</", "<\\/"))
 
 
+def json_ld_simple(path, title, crumb, description, lang, published, modified):
+    """Pàgina nova «Atenció Plena (mindfulness)»: només WebPage i BreadcrumbList (criteri 13, bloc 9A): cap tipus mèdic, cap preu, cap valoració pròpia."""
+    url = canonical(path)
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": description or None,
+         "inLanguage": lang, "datePublished": published, "dateModified": modified or published,
+         "breadcrumb": {"@id": url + "#breadcrumb"}},
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE_URL},
+            {"@type": "ListItem", "position": 2, "name": crumb, "item": url}]},
+    ]
+    return Markup(json.dumps({"@context": "https://schema.org", "@graph": [{k: v for k, v in g.items() if v} for g in graph]},
+                             ensure_ascii=False).replace("</", "<\\/"))
+
+
 def json_ld(kind, path, title, description, lang, published, modified, image=None, keyword=None, headline=None):
     url = canonical(path)
     org_id, place_id, site_id = SITE_URL + "#organization", SITE_URL + "#place", SITE_URL + "#website"
@@ -424,6 +439,13 @@ for p in pages:
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
                      description=p.get("description"), og_type="website", og_image=p.get("og_image"),
                      ld=json_ld_curs(p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
+        pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+        continue
+    if p.get("ld_simple"):
+        # Pàgina feta amb els blocs de les pàgines (page.html) però amb només WebPage + BreadcrumbList (data/pages/atencio-plena-mindfulness.json)
+        out = render("page.html", p["path"], page=p, lang=lang, head=first_section_is_head(p), paged=None, page_title=p.get("seo_title") or p["title"],
+                     description=p.get("description"), og_type="website", og_image=p.get("og_image"),
+                     ld=json_ld_simple(p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
         pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue
     tpl = "home.html" if p["path"] == "" else "page.html"

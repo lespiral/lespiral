@@ -362,7 +362,14 @@
      }
     ]
    ],
-   "band": "white"
+   "band": "white",
+   "bottom": [
+    {
+     "t": "morelink",
+     "href": "/atencio-plena-mindfulness/",
+     "text": "Todas las propuestas de mindfulness (en catalán)"
+    }
+   ]
   },
   {
    "cols": [

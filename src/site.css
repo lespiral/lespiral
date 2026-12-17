@@ -1231,3 +1231,93 @@ main{padding-top:var(--topbar)}
   .band--clamp .promo__title{font-size:22px;margin-bottom:6px}
   .page-home .band--clamp .band__head p.b-p{font-size:15px;line-height:1.5}
 }
+
+/* ---- Pàgina «Atenció Plena (mindfulness)» (lot D): targetes de text, portes d'entrada, targetes fosques, passos i equip ---- */
+.band[id]{scroll-margin-top:calc(var(--topbar) + 8px)}
+.tc{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.tc__i{position:relative;display:flex;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .3s,transform .3s,border-color .3s}
+.tc__i:hover{box-shadow:var(--shadow-hover);border-color:var(--c200)}
+.band--soft .tc__i{border-color:#e9e7e4}
+.tc__body{display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1;min-width:0;padding:22px 24px}
+.tc__t{font:500 clamp(19px,2vw,22px)/1.25 var(--serif);color:var(--ink);margin:0}
+.tc__t a{color:inherit;text-decoration:none}
+.tc__t a::after{content:"";position:absolute;inset:0;z-index:1}
+.tc__p{margin:0;font-size:16px}
+.tc__who{margin:0;font-size:15px;font-weight:600;color:var(--c700)}
+.tc .more,.tc .tc__btn,.tc .bio{position:relative;z-index:2}
+.tc .more{margin-top:auto;padding-top:0;min-height:44px}
+.tc .course-tag{margin:0}
+.tc__media{flex:none;display:block;width:168px;background:var(--c100)}
+.tc__media img{width:100%;height:100%;object-fit:cover;border-radius:0;display:block}
+.tc--doors{grid-template-columns:repeat(3,1fr)}
+.tc--doors .tc__body{padding:22px 24px 24px}
+.tc--doors .tc__i{border-top:3px solid var(--c400)}
+.tc--doors .tc__p{color:var(--muted)}
+.tc--packs{grid-template-columns:repeat(2,1fr);margin-bottom:34px}
+.tc--packs .tc__body{padding:26px 28px 28px;gap:12px}
+.tc--packs .tc__btn{margin-top:auto}
+.tc--course,.tc--text{grid-template-columns:repeat(2,1fr)}
+.tc--course .tc__i--img{min-height:112px}
+.tc--course .tc__body{justify-content:center;padding:16px 20px}
+.tc--text .tc__body{padding:22px 26px 24px}
+.tc--dark{grid-template-columns:repeat(3,1fr)}
+.tc--dark .tc__i{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.26)}
+.tc--dark .tc__i:hover{box-shadow:none;border-color:rgba(255,255,255,.5)}
+.tc--dark .tc__t{color:#fff}
+.tc--dark .tc__p{color:var(--c100)}
+.tc--dark .tc__who{color:var(--c200)}
+.tc--team{grid-template-columns:repeat(2,1fr)}
+.tc--team .tc__i:hover{box-shadow:none;border-color:var(--line)}
+.tc--team .tc__body{padding:24px 28px 26px}
+.tc--team .tc__t::after{display:none}
+.band--dark .tc__more{margin-top:20px;text-align:center;color:var(--c200)}
+.band--dark .tc__more a{display:inline-block;padding:12px 4px;text-decoration:underline;text-underline-offset:3px}
+.page-atencio-plena-mindfulness .band .b-p+.tc,.page-atencio-plena-mindfulness .band .tc+.b-p{margin-top:0}
+.page-atencio-plena-mindfulness #cursos .col>.b-p,.page-atencio-plena-mindfulness #cursos .single>.b-p{max-width:62ch;margin:0 auto 22px;text-align:center;font-size:17px}
+.page-atencio-plena-mindfulness #individuals .cards{margin-top:0}
+.page-atencio-plena-mindfulness #trauma .actions{justify-content:center;margin-top:26px}
+.page-atencio-plena-mindfulness #parlem .single{max-width:620px;margin:0 auto;text-align:center}
+.page-atencio-plena-mindfulness #parlem .actions,.page-atencio-plena-mindfulness #parlem .b-list{justify-content:center}
+.page-atencio-plena-mindfulness #parlem .b-list li{justify-content:center}
+.page-atencio-plena-mindfulness #parlem .parlem-note{margin-top:26px;font-size:14px;line-height:1.55;color:var(--c200);max-width:54ch;margin-left:auto;margin-right:auto}
+.page-atencio-plena-mindfulness #com-comencar .single>.b-p{max-width:62ch;margin:28px auto 0;text-align:center}
+.page-atencio-plena-mindfulness #equip .morelink{margin-top:28px}
+/* Passos numerats */
+.tsteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tsteps__i{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:26px 22px;background:var(--c50);border:1px solid var(--c100);border-radius:var(--radius-lg)}
+.tsteps__n{width:40px;height:40px;border-radius:50%;background:var(--c800);color:#fff;font:700 17px/40px var(--sans);text-align:center}
+.tsteps__i p{margin:0;font:400 clamp(18px,1.9vw,21px)/1.35 var(--serif);color:var(--c900);max-width:26ch}
+/* Formació desplegable (sempre plegada, a escriptori i a mòbil) */
+.bio--fold{width:100%;margin-top:6px;border-top:1px solid var(--line-soft)}
+.bio--fold .bio__btn{display:flex;order:0;align-items:center;min-height:44px;cursor:pointer;list-style:none;color:var(--c700);font:600 14px/1.2 var(--sans)}
+.bio--fold .bio__btn::-webkit-details-marker{display:none}
+.bio--fold .bio__btn::marker{content:""}
+.bio--fold .bio__btn::after{content:"";width:8px;height:8px;margin-left:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.bio--fold[open] .bio__btn::after{transform:rotate(-135deg)}
+.bio--fold:not([open])::details-content{content-visibility:hidden}
+.bio--fold .bio__full{padding:4px 0 6px;font-size:15px}
+.bio--fold .bio__full>*+*{margin-top:10px}
+.bio--fold .bio__full h4{font:600 14px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c700);margin-top:16px}
+.bio--fold .bio__full ul{padding-left:1.2em}
+.bio--fold .bio__full li+li{margin-top:6px}
+.bio--fold .bio__full a{color:var(--c700);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:1000px){.tc--dark,.tc--doors{grid-template-columns:1fr}.tc--course,.tc--text,.tc--packs,.tc--team{grid-template-columns:1fr}.tsteps{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .tc{gap:12px}
+  .tc__body{padding:16px 18px;gap:6px}
+  .tc--packs .tc__body,.tc--team .tc__body{padding:20px 20px 22px}
+  .tc__media{width:104px}
+  .tc--course .tc__i--img{min-height:96px}
+  .tc--doors .tc__body{padding:16px 18px 18px}
+  .tc--packs{margin-bottom:22px}
+  .tsteps{gap:10px}
+  .tsteps__i{flex-direction:row;text-align:left;gap:14px;padding:14px 16px}
+  .tsteps__n{flex:none;width:34px;height:34px;font-size:15px;line-height:34px}
+  .tsteps__i p{max-width:none;font-size:18px}
+  .page-atencio-plena-mindfulness .band{padding:48px 0}
+  .page-atencio-plena-mindfulness #cursos .col>.b-p,.page-atencio-plena-mindfulness #cursos .single>.b-p{text-align:left;margin-bottom:16px}
+}
+@media (max-width:640px){
+  .page-atencio-plena-mindfulness #individuals .cards .card:has(.more) .card__body>p.b-p:not(.course-tag){display:block;overflow:visible;-webkit-line-clamp:unset}
+}
+.split__text .morelink{text-align:left}

@@ -1,0 +1,36 @@
+{
+ "path": "ca/articles",
+ "wp_id": 20,
+ "title": "Articles",
+ "published": "2023-05-21",
+ "modified": "2023-08-02",
+ "seo_title": "Articles - Blog de l'Espiral.cat",
+ "description": "Articles sobre psicologia, mindfulness i molt més al blog de l'Espiral.cat",
+ "lang": "ca",
+ "keyword": "Articles - Blog de l'Espiral",
+ "h1_inventari": "Artículos",
+ "og_title": "Articles - Blog de l'Espiral.cat",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Articles"
+     },
+     {
+      "t": "articles",
+      "n": 9,
+      "paginated": true,
+      "excerpt": 13,
+      "intro": "Articles i apunts sobre mindfulness, gestalt i psicoteràpia.",
+      "cta": true,
+      "alt": true
+     }
+    ]
+   ]
+  }
+ ],
+ "es": "articulos"
+}

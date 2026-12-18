@@ -42,8 +42,14 @@ for fn in sys.argv[1:]:
     orig = load("index" if es_slug == "" else es_slug)
     page = json.loads(json.dumps(orig))
     miss = []
+    mm = memo()
     for p, v in strings(orig):
+        if (p not in items or not items[p].strip()) and v in mm:
+            items[p] = mm[v]  # text idèntic ja traduït en una altra pàgina
         if p not in items or not items[p].strip():
+            if len(v) < 40 and not re.search(r"[áéíóúñ¿¡]", v, re.I):  # nom propi o text curt igual en els dos idiomes: es queda
+                print("  (es queda igual)", p, repr(v))
+                continue
             miss.append(p)
         else:
             setp(page, p, items[p])

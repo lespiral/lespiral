@@ -1,0 +1,293 @@
+{
+ "path": "ca/ansietat",
+ "wp_id": 326,
+ "title": "Ansietat",
+ "published": "2023-05-23",
+ "modified": "2026-10-21",
+ "seo_title": "Psicòleg Ansietat al Prat de Llobregat - Terapeuta Ansietat",
+ "description": "Psicòlegs i Terapeutes especialitzats en Ansietat al Prat de Llobregat. Serveis en línia i a la nostra clínica.",
+ "lang": "ca",
+ "keyword": "psicòleg ansietat el Prat de Llobregat",
+ "h1_inventari": "ANSIEDAD",
+ "og_title": "Psicòleg Ansietat al Prat de Llobregat - Terapeuta Ansietat",
+ "og_image": "/wp-content/uploads/2023/05/Terapia-individual-1.png",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i terapeutes gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "ANSIETAT"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/ansiedad-psicologo-en-el-prat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "h2",
+           "html": "Ansietat? Som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Ansietat: truca'ns o envia'ns un WhatsApp"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-individual-1.png",
+      "alt": "Teràpia individual 1",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia individual",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Treballem per ajudar-te a trobar solucions als teus problemes de parella, família, feina,",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-4-psicologo-en-el-prat.jpg",
+      "alt": "ansietat-4-psicoleg-al-prat",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller de gestió de l'ansietat",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller de 10 sessions on aprendràs què és l'ansietat, noves maneres de gestionar-la i el suport necessari per superar-la.",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-3-psicologo-en-el-prat.jpg",
+      "alt": "ansietat-3-psicoleg-al-prat",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Recursos corporals",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Per sanar l'ansietat, centrar l'atenció en el cos permet una regulació conscient de les necessitats fisiològiques i ens ancora en el present, l'únic lloc on podem començar a canviar la nostra vida.",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/ansiedad-recursos-corporales/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mindfulness",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Som especialistes en Atenció Plena [Mindfulness] per al creixement personal.",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/03/miedo-ansiedad-mindfulness-taller.jpg",
+      "alt": "Por, Ansietat Mindfulness",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Por, ansietat i Mindfulness",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller gratuït, en línia i al teu ritme. Per aprendre a gestionar la por i l'ansietat amb Mindfulness.",
+      "href": "/talleres-y-formaciones/taller-miedo-ansiedad-mindfulness/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h2",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "ansiedad"
+}

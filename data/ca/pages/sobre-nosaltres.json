@@ -1,0 +1,190 @@
+{
+ "path": "ca/sobre-nosaltres",
+ "wp_id": 68,
+ "title": "Sobre nosaltres",
+ "published": "2023-05-23",
+ "modified": "2026-04-24",
+ "seo_title": "Sobre nosaltres: psicòlegs i terapeutes Gestalt - L'Espiral",
+ "ld_title": "Sobre nosaltres - L'Espiral",
+ "description": "Els psicòlegs i terapeutes Gestalt de L'Espiral treballem des de la Psicologia Humanista, amb centres al Prat de Llobregat, Osona i Barcelona.",
+ "ld_description": "L´espiral",
+ "lang": "ca",
+ "keyword": "sobre nosaltres",
+ "h1_inventari": "SOBRE NOSOTROS",
+ "og_title": "Sobre nosaltres: psicòlegs i terapeutes Gestalt - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/LESPIRAL-10-1024x683.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L´espiral"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "SOBRE NOSALTRES"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     }
+    ]
+   ],
+   "bg": "2023/05/LESPIRAL-9.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Si necessites ajuda som al teu costat."
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L´espiral"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Els psicòlegs i terapeutes Gestalt que treballem a l'Espiral estem adscrits a la corrent de la Psicologia Humanista. El nostre objectiu principal és promoure el benestar de les persones, els grups i la societat en general dins de la relació terapèutica."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Ho fem a través de les actituds, els principis i les tècniques que són pròpies de la nostra manera de treballar. Amb elles, t'ajudem a ampliar la consciència de les teves dificultats i dels teus recursos. Perquè tu mateix puguis arribar a proposar-te les teves pròpies metes i a donar resposta lliure, creativa i responsable als teus conflictes amb tu mateix i amb l'entorn."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Els nostres psicòlegs i Terapeutes Gestalt t'atendran al nostre centre de psicoteràpia del Prat de Llobregat."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/LESPIRAL-10-scaled.jpg",
+      "alt": "LESPIRAL 10"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "sobre-nosotros"
+}

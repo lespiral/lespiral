@@ -25,7 +25,7 @@ def setp(o, path, val):
 for fn in sys.argv[1:]:
     raw = Path(fn).read_text(encoding="utf-8")
     head, _, rest = raw.partition("\n===")
-    meta = dict(re.findall(r"^(\w+):\s*(.*)$", head, re.M))
+    meta = dict(re.findall(r"^(\w+):[ \t]*(.*)$", head, re.M))
     es_slug = meta["es"]
     slug = meta["slug"].strip()
     if not (slug == "ca" or re.fullmatch(r"ca(/[a-z0-9·-]+)+", slug)):

@@ -1,0 +1,349 @@
+{
+ "path": "ca/contraperitatges-i-informes-pericials-psicologics",
+ "wp_id": 2899,
+ "title": "Contraperitatges i informes pericials psicològics",
+ "published": "2024-11-12",
+ "modified": "2026-04-24",
+ "seo_title": "Contraperitatges i informes pericials psicològics - L'Espiral",
+ "description": "Elaboració de contraperitatges i informes pericials psicològics, judicials i extrajudicials (civil, penal, laboral i familiar), al Prat de Llobregat.",
+ "ld_description": "Si necessites ajuda som al teu costat.",
+ "lang": "ca",
+ "h1_inventari": "Elaboración de contrapericiales e informes periciales psicológicos judiciales y extrajudiciales",
+ "og_title": "Contraperitatges i informes pericials psicològics - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Elaboració de contraperitatges i informes pericials psicològics judicials i extrajudicials"
+     },
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "CIVIL, PENAL, LABORAL I FAMILIAR."
+     },
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/el-equipo-de-profesionales/"
+     }
+    ]
+   ],
+   "bg": "2024/11/informes-psicologicos-psicologo-en-el-prat-de-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Elaboració d'informes"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Informes psicològics"
+     },
+     {
+      "t": "text",
+      "html": "<pre>Els informes pericials psicològics són eines fonamentals en diferents procediments judicials i extrajudicials.<br /><br />Aquests informes tenen com a objectiu oferir una anàlisi rigorosa i objectiva de l'estat psicològic i emocional d'una persona, aportant proves i arguments clars i detallats que poden ser decisius en els casos judicials.<br /><br />El procés pericial es duu a terme amb un enfocament centrat en el benestar emocional del pacient, fent que l'experiència sigui el més còmoda i amena possible.<br /><br />Això inclou una entrevista cognitiva forense i l'aplicació de proves psicològiques específiques en una única jornada, per optimitzar el temps i minimitzar l'impacte emocional.<br /><br />L'objectiu final és assegurar que els informes siguin complets, rigorosos i adaptats a les necessitats del procediment, a fi de proporcionar conclusions clares i útils per a cada cas.</pre>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2024/11/informes-psicologicos-psicologo-el-prat.jpg",
+      "alt": "informes psicologics psicoleg el prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "CASOS CIVILS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Informes psicològics"
+     },
+     {
+      "t": "text",
+      "html": "<pre><span style=\"text-decoration: underline;\"><strong>Incapacitats o invalidesa</strong></span>: S'avalua l'estat psicològic per determinar si la persona té les capacitats necessàries per desenvolupar activitats quotidianes o laborals. Aquest tipus d'informe pot ser clau en processos judicials que busquen reconèixer drets com pensions o prestacions.<br /><br /><span style=\"text-decoration: underline;\"><strong>Capacitat testamentària o impugnació de testaments</strong></span>: Es fa una avaluació de l'estat cognitiu i emocional d'una persona en el moment de redactar un testament, per verificar si era capaç de prendre decisions autònomes i informades.<br /><br /><span style=\"text-decoration: underline;\"><strong>Processos i idoneïtat de tutel·les</strong></span>: Es valoren les capacitats psicològiques d'una persona per exercir com a tutor legal o si requereix un tutor per manca de competència psicològica.<br /><br /><span style=\"text-decoration: underline;\"><strong>Valoració d'internaments</strong></span>: Es determina si un internament en un centre psiquiàtric o de salut mental és adequat o necessari per al benestar del pacient, sempre vetllant pels seus drets.</pre>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "CASOS PENALS"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Informes psicològics"
+       },
+       {
+        "t": "text",
+        "html": "<pre class=\"elementor-image-box-description\"><strong><span style=\"text-decoration: underline;\">Valoració de l'estat psicològic i emocional en processos de</span> violència</strong>: S'avaluen les conseqüències psicològiques de situacions com la violència de gènere, abusos sexuals o agressions físiques tant en adults com en menors.<br /><br /><span style=\"text-decoration: underline;\"><strong>Avaluació de seqüeles psicològiques</strong></span>: Es detecten i es descriuen les possibles<br />seqüeles o impactes emocionals que hagi pogut deixar un trauma en les víctimes, ajudant a quantificar el dany psicològic.<br /><br /><span style=\"text-decoration: underline;\"><strong>Imputabilitat</strong></span>: Es fa un estudi psicològic per determinar si una persona era conscient de les seves accions i podia controlar-les en el moment de cometre un delicte.<br /><br /><span style=\"text-decoration: underline;\"><strong>Credibilitat del testimoni</strong></span>: En casos d'abusos sexuals o altres delictes, s'avalua la fiabilitat dels testimonis, tant en menors com en adults, mitjançant tècniques especialitzades que minimitzen la influència de records falsos.</pre>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/terapia-pareja-el-prat.jpg",
+      "alt": "terapia-parella-el-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/09/Grup-de-crianca-a-El-Melic-El-Prat-de-Llobregat-1024x683-1.jpg",
+      "alt": "Grup-de-criança-a-El-Melic-El-Prat-de-Llobregat-1024x683"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "CASOS DE FAMÍLIA"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Informes psicològics"
+     },
+     {
+      "t": "text",
+      "html": "<pre><span style=\"text-decoration: underline;\"><strong>Valoració de l'estat psicològic i emocional</strong></span>: Es realitzen estudis tant en adults com en menors per entendre la dinàmica familiar i les necessitats emocionals de cada membre.<br /><br /><span style=\"text-decoration: underline;\"><strong>Capacitats i idoneïtat parental</strong></span>: S'avaluen les competències psicològiques dels progenitors per garantir el benestar dels fills, especialment en casos de separacions conflictives o lluita per la custòdia.<br /><br /><span style=\"text-decoration: underline;\"><strong>Informe per a processos d'adopció</strong></span>: Es fan valoracions per determinar la idoneïtat psicològica de les persones o famílies que volen adoptar, assegurant que poden proporcionar un entorn segur i afectuós.</pre>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "CASOS LABORALS"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Informes psicològics"
+       },
+       {
+        "t": "text",
+        "html": "<pre><span style=\"text-decoration: underline;\"><strong>Avaluació d'assetjament laboral</strong></span>: Es determina l'impacte psicològic de situacions d'assetjament o mobbing en l'àmbit laboral, aportant proves en processos judicials o administratius.<br /><br /><span style=\"text-decoration: underline;\"><strong>Incapacitats laborals per motius psicològics</strong></span>: Es valora si una persona es troba incapacitada psicològicament per desenvolupar la seva feina de manera adequada.<br /><br /><span style=\"text-decoration: underline;\"><strong>Seqüeles psicològiques per accidents laborals</strong></span>: S'analitzen les conseqüències emocionals i psicològiques derivades d'accidents laborals que poden afectar la qualitat de vida i el rendiment laboral.<br /><br /><span style=\"text-decoration: underline;\"><strong>Detecció de simulació</strong></span>: En casos de demandes injustificades, es fan proves per identificar possibles intents de simular trastorns psicològics.</pre>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/11/informes-psicologicos-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "informes psicologics psicoleg el prat de llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "Informes elaborats per la nostra psicòloga Jurídico-Forense<br>"
+     },
+     {
+      "t": "text",
+      "html": "<pre>Tots els informes s'elaboren amb la màxima professionalitat, utilitzant eines científiques validades i adaptades a cada cas.<br /><br />Així mateix, s'assegura un tracte empàtic i respectuós amb el pacient durant tot el procés.</pre>"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "text",
+      "html": "<pre>El temps necessari per completar l'informe i el preu poden variar en funció de la complexitat del cas.<br /><br />El temps de la primera (i única visita) és d'unes hores depenent del cas, generalment un matí o una tarda.<br /><br />Aquest enfocament estructurat assegura que l'informe sigui professional, rigorós i útil per al propòsit amb el qual es requereix, alhora que es prioritza el benestar emocional de la persona avaluada.</pre>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/el-equipo-de-profesionales/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h4",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h5"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "contrapericiales-e-informes-periciales-psicologicos"
+}

@@ -1,0 +1,343 @@
+{
+ "path": "ca/curs-mindfulness-la-presencia-encarnada",
+ "wp_id": 852,
+ "title": "Curs La presència encarnada",
+ "published": "2023-05-25",
+ "modified": "2024-07-16",
+ "seo_title": "Curs \"La Presència Encarnada\" - Curs a L'Espiral",
+ "description": "Pren consciència del teu cos amb el nostre curs de Mindfulness LA PRESÈNCIA ENCARNADA. Augmenta la teva seguretat, acceptació i autoconfiança.",
+ "lang": "ca",
+ "keyword": "presència encarnada",
+ "h1_inventari": "LA PRESENCIA ENCARNADA",
+ "og_title": "Curs \"La Presència Encarnada\" - Curs a L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/curso-la-presencia-encarnada.jpeg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Curs a L'Espiral"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "LA PRESÈNCIA ENCARNADA"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/curso-la-presencia-encarnada.jpeg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "La presència encarnada"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Quan perdem la presència encarnada, perdem el contacte amb el nostre cos, amb la nostra ment sàvia."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Les pràctiques de Mindfulness que faràs en aquest curs t'ajudaran a prendre consciència del teu cos."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El cos serà una guia per afrontar emocions difícils, amb la cura d'una presència atenta i amable."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aquest curs és una oportunitat per fer-nos un regal: experimentar tot el nostre potencial de vitalitat, claredat i amor."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/curso-la-presencia-encarnada.jpeg",
+      "alt": "La presència encarnada"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/curso-presencia-encarnada.jpg",
+      "alt": "curs-presencia-encarnada"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el curs?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Curs la presència encarnada"
+     },
+     {
+      "t": "text",
+      "html": "<p>En aquest curs aprendràs com és el teu dia a dia quan funciones en pilot automàtic. Desconnectat de la presència dels senyals que el teu cos t'envia.</p>\n<p>Aprendràs com pots <strong>recuperar una presència més vital</strong>: per a tu, per als teus éssers estimats, per a la comunitat i el món que tant ho necessita.</p>\n<p>Descobriràs com pots utilitzar la teva ment pensadora com un «bon servent» per al teu benestar, en lloc d'un jutge crític, exigent i sabotejador.</p>\n<p>Es faran exercicis vivencials que t'ajudaran a posar en pràctica les idees compartides durant les classes.</p>\n<p>Aquests exercicis són essencialment meditacions guiades que t'ajudaran a integrar més plenament les lliçons a la teva vida real, encarnada i relacional.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del curs"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Curs la presència encarnada"
+       },
+       {
+        "t": "text",
+        "html": "<ul>\n<li>Tornaràs a ser amic del teu cos.</li>\n<li>Estaràs més present amb el que t'està passant, tant dins teu com al teu voltant.</li>\n<li>Identificaràs i aprofitaràs millor els teus recursos per fer front a emocions intenses.</li>\n<li>Milloraràs la sensació de pertinença.</li>\n<li>Augmentaràs la teva seguretat, acceptació i autoconfiança.</li>\n<li>Et descobriràs a tu mateix a través del moviment i l'atenció al cos.</li>\n<li>Milloraràs les capacitats de relació, expressió i creativitat.</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/la-presencia-encarnada.jpg",
+      "alt": "la-presencia-encarnada"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Qualsevol persona que vulgui recuperar la vida que creia haver perdut. Qualsevol persona que se senti desconnectada de la vida i de l'amor. Qualsevol persona que vulgui cultivar un cor més tendre i compassiu."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Índex del curs"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>\n<p>Mòdul 1. Introducció</p>\n<ol>\n<li>La consciència encarnada.</li>\n</ol>\n<p>Mòdul 2. El trànsit. La vida no viscuda.</p>\n<ol>\n<li>Els nostres moments més preciosos són encarnats</li>\n<li>Estar a la natura</li>\n<li>La vida no viscuda: què és realment?</li>\n<li>Reconeixement dels senyals del trànsit: excés de velocitat, jutjar…</li>\n<li>El trànsit s'origina i torna a aparèixer en les relacions</li>\n<li>Els nostres sentits cinestèsics</li>\n</ol>\n</p>\n<p>Mòdul 3. Entrar al desert.</p>\n<ol>\n<li>Signes i símptomes de la vida no viscuda</li>\n<li>La pràctica alliberadora</li>\n<li>L'experiència d'una persona</li>\n<li>Practicar el cos</li>\n</ol>\n</p>\n<p>Mòdul 4. Fer front als programes que ens limiten</p>\n<ol>\n<li>El cos és la «porta d'entrada» a la realitat</li>\n<li>La nostra programació neurològica i cultural</li>\n<li>Els alts costos de la desconnexió</li>\n<li>Reencarnant-se</li>\n<li>Aprofundir la presència encarnada</li>\n</ol>\n</p>\n<p>Mòdul 5. El camí de tornar a casa</p>\n<ol>\n<li>El cos presentarà el seu projecte</li>\n<li>Aconseguir recursos quan la por és intensa</li>\n<li>Primer fruit de la reencarnació: viure més plenament</li>\n<li>Segon fruit: Obrint-nos al nostre cor bondadós</li>\n<li>Tercer fruit: Realització de la llibertat</li>\n<li>Tastar els fruits de la presència encarnada</li>\n</ol>\n</li>\n</ul>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Com funciona?"
+     },
+     {
+      "t": "text",
+      "html": "<p>Per a cada secció del mòdul rebràs un àudio amb una explicació teòrica del contingut (22 en total).</p>\n<p>També <strong>inclourà una pràctica de Mindfulness per a cada secció</strong> dels mòduls (22 en total).</p>\n<p>Així mateix rebràs un full de treball perquè puguis reflexionar sobre el que has escoltat i observat durant cadascuna de les pràctiques de Mindfulness (22 en total)</p>\n<p>I finalment una<strong> sessió individual o en grup per a cada mòdul</strong>. (5 sessions en total)</p>"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, Durada, Horaris…"
+     },
+     {
+      "t": "text",
+      "html": "<p>Aquest curs té una longitud de <strong>5 mòduls</strong>.  Es poden fer setmanalment o quinzenalment.</p>\n<p>Tindrà una durada de 10 setmanes si es fa un mòdul cada 2 setmanes o de 5 setmanes si es fa un mòdul per setmana.</p>\n<p>Es pot fer individualment o en grup.</p>\n<ul>\n<li><strong>En grup</strong>: Són sessions setmanals, de 2,5 hores de durada, amb un grup de màxim 12 persones.</li>\n</ul>\n<ul>\n<li><strong>Individualment:</strong> Són sessions setmanals o quinzenals, d'1,5 hores de durada.</li>\n</ul>\n<h3>Horaris</h3>\n<ul>\n<li>En grup: Són 5 sessions setmanals, de 2,5 hores de durada cada sessió.</li>\n</ul>\n<p>Consulta'ns per saber el proper curs.</p>\n<ul>\n<li>Individualment: Són sessions setmanals o quinzenals, d'1,5 hores de durada. <strong>Els dies i les hores s'acorden amb el professor abans de començar el curs</strong>.</li>\n</ul>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Curs impartit per"
+     },
+     {
+      "t": "text",
+      "html": "<p><b>Aleix Boronat Monfort</b> Director i cofundador de l'Espiral. <a href=\"/\">Terapeuta Gestalt</a>, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica).</p>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "curso-mindfulness-la-presencia-encarnada"
+}

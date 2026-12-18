@@ -1,0 +1,365 @@
+{
+ "path": "ca/serveis-mindfulness-el-prat",
+ "wp_id": 336,
+ "title": "Mindfulness",
+ "published": "2023-05-23",
+ "modified": "2026-09-10",
+ "seo_title": "Serveis i Tècniques Mindfulness al Prat - L'Espiral",
+ "description": "Serveis de Mindfulness al Prat de Llobregat. Sessions, tallers, ioga... grup regular per a tècniques Mindfulness a l'Espiral.",
+ "lang": "ca",
+ "keyword": "mindfulness",
+ "h1_inventari": "MINDFULNESS",
+ "og_title": "Serveis i Tècniques Mindfulness al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/mindfulness-el-prat-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i terapeutes gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "MINDFULNESS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/mindfulness-el-prat-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Hem creat un espai on podràs trobar tot allò relacionat amb les tècniques Mindfulness."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "T'oferim recursos psicològics, físics i emocionals amb els quals podràs viure una vida més sana i equilibrada."
+     },
+     {
+      "t": "morelink",
+      "href": "/atencio-plena-mindfulness/",
+      "text": "Veure totes les propostes de mindfulness"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mindfulness-el-prat-llobregat.jpg",
+      "alt": "mindfulness-el-prat-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/10/casos-ansiedad-historias.jpg",
+      "alt": "Casos Ansietat",
+      "href": "/atencio-plena-curs-introductori/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mindfulness, curs introductori de 40 sessions",
+      "href": "/atencio-plena-curs-introductori/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Una entrada clara i progressiva al mindfulness <br><br> Començaràs per pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits i observar la respiració) i aniràs avançant pas a pas cap a una presència més estable i amable. <br><br>",
+      "href": "/atencio-plena-curs-introductori/"
+     },
+     {
+      "t": "btn",
+      "text": "inscripció gratuïta",
+      "href": "/atencio-plena-curs-introductori/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/08/miedo-ansiedad-mindfulness-taller.jpg",
+      "alt": "por-ansietat-mindfulness-taller.jpg",
+      "href": "/atencio-plena-por-ansietat/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Por, ansietat i Mindfulness",
+      "href": "/atencio-plena-por-ansietat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un curs per desenvolupar recursos interns de seguretat, força i connexió. <br><br>Per mantenir-nos presents quan sorgeixen la por i l'angoixa. I poder afrontar la situació amb valentia, saviesa, interès i cura. <br><br> Aprendrem a respondre, en lloc de reaccionar.<br><br>",
+      "href": "/atencio-plena-por-ansietat/"
+     },
+     {
+      "t": "btn",
+      "text": "inscripció gratuïta",
+      "href": "/atencio-plena-por-ansietat/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/08/sanar-la-ansiedad.jpg",
+      "alt": "sanar-la-ansietat.jpg",
+      "href": "/atencio-plena-creences-patrons/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Deslliurar-se de creences i patrons de pensaments negatius",
+      "href": "/atencio-plena-creences-patrons/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Amb aquest curs podràs fer front a les creences i els pensaments que et fan patir.<br> <br>Aquest curs mostra com pots observar i adonar-te de quines són aquestes creences limitants i permet assaborir la llibertat que és possible quan deixes anar aquestes creences.<br><br>",
+      "href": "/atencio-plena-creences-patrons/"
+     },
+     {
+      "t": "btn",
+      "text": "inscripció gratuïta",
+      "href": "/atencio-plena-creences-patrons/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/08/grupo-terapeutico-psicologo-en-el-prat-1.jpg",
+      "alt": "grup-terapeutic-psicoleg-al-prat-1.jpg",
+      "href": "/atencio-plena-transformar-patiment/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Transformar el sofriment amb Mindfulness",
+      "href": "/atencio-plena-transformar-patiment/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Amb aquest curs tindràs l'oportunitat d'aprendre a gestionar les situacions difícils amb Mindfulness. <br><br> Aprofundirem en una de les tècniques més completes de Mindfulness i més efectives per transitar les dificultats de la vida: la meditació R.A.I.N. <br><br>",
+      "href": "/atencio-plena-transformar-patiment/"
+     },
+     {
+      "t": "btn",
+      "text": "inscripció gratuïta",
+      "href": "/atencio-plena-transformar-patiment/"
+     }
+    ]
+   ],
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Tallers de Mindfulness gratuïts i en línia"
+    }
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mindfulness Terapèutic",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai on podem trobar solucions creatives per als problemes i les preocupacions tan aviat com apareguin. T'oferim un acompanyament personalitzat en aquest viatge d'autoconeixement. Ja sigui per abordar l'ansietat, la depressió, problemes de parella, d'autoestima, etc.",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sesiones-autoestima-empatia-1536x1024-1.jpg",
+      "alt": "sessions-autoestima-empatia-1536x1024",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Sessions d'autoestima, compassió i empatia amb Mindfulness",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant pràctiques formals i informals de Mindfulness afavorim el cultiu d'una actitud amorosa i de compassió cap a un mateix i cap als altres. Des de l'estudi i l'observació de les pròpies experiències, els participants aprofundiran i interioritzaran el coneixement i la comprensió de l'actitud meditativa i l'empatia.",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     }
+    ]
+   ],
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Tallers i sessions individuals"
+    }
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "servicios-mindfulness-el-prat"
+}

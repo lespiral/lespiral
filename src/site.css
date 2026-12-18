@@ -1331,3 +1331,6 @@ main{padding-top:var(--topbar)}
 }
 .split__text .morelink{text-align:left}
 @media (min-width:1001px){.tc--doors:has(.tc__i:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}}
+
+/* Català: paraules llargues (p. ex. «cognitivoconductual») no han de desbordar en pantalles estretes */
+html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}

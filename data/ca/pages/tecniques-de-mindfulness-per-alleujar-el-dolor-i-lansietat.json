@@ -1,0 +1,333 @@
+{
+ "path": "ca/tecniques-de-mindfulness-per-alleujar-el-dolor-i-lansietat",
+ "wp_id": 3252,
+ "title": "Tècniques de mindfulness per alleujar el dolor i l'ansietat",
+ "published": "2026-03-19",
+ "modified": "2026-03-19",
+ "seo_title": "Mindfulness per al dolor i l'ansietat - L'Espiral",
+ "ld_title": "Tècniques de mindfulness per alleujar el dolor i l'ansietat - L'Espiral",
+ "description": "Taller pràctic de mindfulness per al dolor i l'ansietat: regulació, tornar al cos amb respecte i recursos per als moments difícils. A L'Espiral.",
+ "ld_description": "Curs a L'Espiral",
+ "lang": "ca",
+ "h1_inventari": "TÉCNICAS DE MINDFULNESS PARA ALIVIAR EL DOLOR Y LA ANSIEDAD",
+ "og_title": "Mindfulness per al dolor i l'ansietat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/10/historias-ansiedad-imperfeccion.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Curs a L'Espiral<br><br>"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "TÈCNIQUES DE MINDFULNESS PER ALLEUJAR EL DOLOR I L'ANSIETAT"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació i inscripcions",
+      "href": "https://docs.google.com/forms/d/1JPyrjd4YvT0GYLWQrZTv-K5ekRkJ88w1nTxiNAjJakQ/"
+     },
+     {
+      "t": "btn",
+      "text": "Contacte",
+      "href": "/contacto-3/"
+     }
+    ]
+   ],
+   "bg": "2023/10/habito-ansiedad.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si convius amb dolor o ansietat, potser et passa:"
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "El cos està en tensió constant"
+            },
+            {
+             "html": "La ment no para"
+            },
+            {
+             "html": "Els símptomes apareixen quan menys ho necessites"
+            },
+            {
+             "html": "Intentes controlar-ho… i això ho empitjora"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Aquí no intentarem eliminar el que et passa. <br><br> Treballarem perquè deixi de dominar-te."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Què és aquest taller"
+     },
+     {
+      "t": "text",
+      "html": "<p data-start=\"1017\" data-end=\"1074\">Aquest taller és un entrenament pràctic per aprendre a:</p>\n<ul data-start=\"1076\" data-end=\"1282\">\n<li data-section-id=\"1dqew4w\" data-start=\"1076\" data-end=\"1132\">\n<p data-start=\"1078\" data-end=\"1132\">Baixar l'activació quan el cos entra en alarma</p>\n</li>\n<li data-section-id=\"16k8jii\" data-start=\"1133\" data-end=\"1186\">\n<p data-start=\"1135\" data-end=\"1186\">No quedar atrapat en el dolor o els pensaments</p>\n</li>\n<li data-section-id=\"11hv9qu\" data-start=\"1187\" data-end=\"1239\">\n<p data-start=\"1189\" data-end=\"1239\">Travessar moments difícils amb més estabilitat</p>\n</li>\n<li data-section-id=\"1yaqoo3\" data-start=\"1240\" data-end=\"1282\">\n<p data-start=\"1242\" data-end=\"1282\">Recuperar la sensació de control intern</p>\n</li>\n</ul>\n<p data-start=\"1284\" data-end=\"1332\">No és teòric.<br data-start=\"1298\" data-end=\"1301\" />No és relaxació superficial.</p>\n<p data-start=\"1334\" data-end=\"1424\">És un treball progressiu perquè <strong data-start=\"1368\" data-end=\"1424\">el que aprens ho puguis fer servir fora de les sessions.</strong></p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/10/historias-ansiedad-imperfeccion.jpg",
+      "alt": "Històries Ansietat Imperfecció"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El programa segueix un recorregut estructurat:"
+     },
+     {
+      "t": "text",
+      "html": "<h3 data-section-id=\"1bi3jhd\" data-start=\"1511\" data-end=\"1546\"><strong data-start=\"1515\" data-end=\"1544\">1. Regulació i seguretat</strong></h3>\n<p data-start=\"1547\" data-end=\"1627\">Aprendràs a reduir l'alarma interna i a sentir més estabilitat des de l'inici.</p>\n<h3 data-section-id=\"twunzp\" data-start=\"1629\" data-end=\"1670\"><strong data-start=\"1633\" data-end=\"1668\">2. Tornar al cos amb respecte</strong></h3>\n<p data-start=\"1671\" data-end=\"1713\">Sense forçar-te ni evitar-ho: una tercera via.</p>\n<h3 data-section-id=\"1wtrpoz\" data-start=\"1715\" data-end=\"1755\"><strong data-start=\"1719\" data-end=\"1753\">3. Gestionar pics d'ansietat</strong></h3>\n<p data-start=\"1756\" data-end=\"1811\">Eines concretes per a quan tot s'intensifica.</p>\n<h3 data-section-id=\"lebejj\" data-start=\"1813\" data-end=\"1849\"><strong data-start=\"1817\" data-end=\"1847\">4. Integració i autonomia</strong></h3>\n<p data-start=\"1850\" data-end=\"1913\">Perquè no depenguis del taller, sinó que te'l portis amb tu.</p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/08/Mindfulness-psicologo-en-el-prat-2-2.jpg",
+      "alt": "Mindfulness psicòleg"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Què t'enduràs"
+       },
+       {
+        "t": "text",
+        "html": "<ul>\n<li data-section-id=\"gxx5qk\" data-start=\"1944\" data-end=\"2001\">\n<p data-start=\"1946\" data-end=\"2001\">Saber què fer quan apareix el dolor o l'ansietat</p>\n</li>\n<li data-section-id=\"15crqqf\" data-start=\"2002\" data-end=\"2061\">\n<p data-start=\"2004\" data-end=\"2061\">Tenir un «punt de suport» intern en moments difícils</p>\n</li>\n<li data-section-id=\"cqe2mz\" data-start=\"2062\" data-end=\"2104\">\n<p data-start=\"2064\" data-end=\"2104\">Reduir la sensació de desbordament</p>\n</li>\n<li data-section-id=\"fobxwu\" data-start=\"2105\" data-end=\"2161\">\n<p data-start=\"2107\" data-end=\"2161\">Sentir més espai entre el que passa i la teva reacció</p>\n</li>\n<li data-section-id=\"9tf9ww\" data-start=\"2162\" data-end=\"2212\">\n<p data-start=\"2164\" data-end=\"2212\">Deixar de lluitar constantment amb tu mateix/a</p>\n</li>\n<li data-section-id=\"c5u9ak\" data-start=\"2213\" data-end=\"2252\">\n<p data-start=\"2215\" data-end=\"2252\">Recuperar una mica de calma i direcció</p>\n</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/03/la-realizacion-de-lo-que-somos.jpg",
+      "alt": "La realització del que som"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Practicarem"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li data-section-id=\"12kop8g\" data-start=\"2281\" data-end=\"2312\">\n<p data-start=\"2283\" data-end=\"2312\">Ancoratges corporals senzills</p>\n</li>\n<li data-section-id=\"7xvyxy\" data-start=\"2313\" data-end=\"2352\">\n<p data-start=\"2315\" data-end=\"2352\">Respiració reguladora (sense forçar)</p>\n</li>\n<li data-section-id=\"1jgoibc\" data-start=\"2353\" data-end=\"2384\">\n<p data-start=\"2355\" data-end=\"2384\">Escàner corporal respectuós</p>\n</li>\n<li data-section-id=\"tq6o7z\" data-start=\"2385\" data-end=\"2424\">\n<p data-start=\"2387\" data-end=\"2424\">Diferenciar sensació i pensament</p>\n</li>\n<li data-section-id=\"xcpqk3\" data-start=\"2425\" data-end=\"2459\">\n<p data-start=\"2427\" data-end=\"2459\">Travessar l'ansietat sense fugir</p>\n</li>\n<li data-section-id=\"to3cfo\" data-start=\"2460\" data-end=\"2501\">\n<p data-start=\"2462\" data-end=\"2501\">Reduir la tensió interna automàtica</p>\n</li>\n<li data-section-id=\"1k8l1k3\" data-start=\"2502\" data-end=\"2528\">\n<p data-start=\"2504\" data-end=\"2528\">Autocompassió aplicada</p>\n</li>\n</ul>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/trabajo-psicoterapeutico-con-suenos.jpg",
+      "alt": "treball-psicoterapeutic-amb-somnis"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Beneficis del taller"
+     },
+     {
+      "t": "text",
+      "html": "<p data-start=\"2565\" data-end=\"2611\">Amb la pràctica, moltes persones experimenten:</p>\n<ul data-start=\"2613\" data-end=\"2793\">\n<li data-section-id=\"ih3mch\" data-start=\"2613\" data-end=\"2655\">\n<p data-start=\"2615\" data-end=\"2655\">Menor intensitat en moments difícils</p>\n</li>\n<li data-section-id=\"1eex5t2\" data-start=\"2656\" data-end=\"2689\">\n<p data-start=\"2658\" data-end=\"2689\">Més capacitat de regulació</p>\n</li>\n<li data-section-id=\"1avqz94\" data-start=\"2690\" data-end=\"2716\">\n<p data-start=\"2692\" data-end=\"2716\">Menys rumiació mental</p>\n</li>\n<li data-section-id=\"6xl46a\" data-start=\"2717\" data-end=\"2755\">\n<p data-start=\"2719\" data-end=\"2755\">Més claredat per prendre decisions</p>\n</li>\n<li data-section-id=\"1nuyjuu\" data-start=\"2756\" data-end=\"2793\">\n<p data-start=\"2758\" data-end=\"2793\">Més confiança en el propi cos</p>\n</li>\n</ul>"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit"
+     },
+     {
+      "t": "text",
+      "html": "<p data-start=\"2828\" data-end=\"2854\">Aquest taller és per a tu si:</p>\n<ul data-start=\"2856\" data-end=\"3119\">\n<li data-section-id=\"31l8bv\" data-start=\"2856\" data-end=\"2904\">\n<p data-start=\"2858\" data-end=\"2904\">Tens dolor crònic o molèsties recurrents</p>\n</li>\n<li data-section-id=\"zzhmvw\" data-start=\"2905\" data-end=\"2954\">\n<p data-start=\"2907\" data-end=\"2954\">Et sents en tensió o alerta amb freqüència</p>\n</li>\n<li data-section-id=\"y2kva7\" data-start=\"2955\" data-end=\"3008\">\n<p data-start=\"2957\" data-end=\"3008\">Tens ansietat o pensaments difícils d'aturar</p>\n</li>\n<li data-section-id=\"163ldl3\" data-start=\"3009\" data-end=\"3065\">\n<p data-start=\"3011\" data-end=\"3065\">Sents que el teu cos o la teva ment «van per lliure»</p>\n</li>\n<li data-section-id=\"1aksiq8\" data-start=\"3066\" data-end=\"3119\">\n<p data-start=\"3068\" data-end=\"3119\">Busques eines pràctiques, no només entendre't</p>\n</li>\n</ul>\n<p data-start=\"3121\" data-end=\"3171\">No cal tenir experiència prèvia en mindfulness.</p>"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Durada i horaris"
+     },
+     {
+      "t": "text",
+      "html": "<ul data-start=\"3215\" data-end=\"3292\">\n<li data-section-id=\"1afi3b3\" data-start=\"3215\" data-end=\"3245\">\n<p data-start=\"3217\" data-end=\"3245\">Programa de <strong data-start=\"3229\" data-end=\"3243\">8 setmanes</strong></p>\n</li>\n<li data-section-id=\"ghmxlo\" data-start=\"3246\" data-end=\"3268\">\n<p data-start=\"3248\" data-end=\"3268\">8 sessions d'1,5 hores.</p>\n</li>\n<li data-section-id=\"1vurezg\" data-start=\"3269\" data-end=\"3292\">\n<p data-start=\"3271\" data-end=\"3292\">Els dilluns, de 19 h a 20:30 h</p>\n</li>\n<li data-section-id=\"1vurezg\" data-start=\"3269\" data-end=\"3292\"><b>27 d'abril, 4, 11, 18 i 25 de maig i 1, 8 i 15 de juny.<br /></b></li>\n</ul>"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "h6",
+      "html": "Montse Molina."
+     },
+     {
+      "t": "text",
+      "html": "<p data-start=\"0\" data-end=\"165\">Psicopedagoga especialitzada en intervenció sociocomunitària i psicologia infantojuvenil. Orientadora educativa amb àmplia experiència en meditació i mindfulness.</p>\n<p data-start=\"167\" data-end=\"464\">Formada en Teràpia Gestalt i Corporal Integrativa; Teràpia Sistèmica-Relacional, Familiar i de parella; Psicoteràpia Transpersonal Integrativa i Psicologia dels Eneatipus; Hipnosi ericksoniana conversacional i altres abordatges del trauma. Especialista en conductes addictives, TCA i codependència.</p>\n<p data-start=\"466\" data-end=\"603\" data-is-last-node=\"\" data-is-only-node=\"\">Creadora del Programa d'Educació Emocional per a Persones Grans «Emociona't» (implementat als Casals de Viladecans el 2015-2016).</p>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Més informació i inscripcions",
+      "href": "https://docs.google.com/forms/d/1JPyrjd4YvT0GYLWQrZTv-K5ekRkJ88w1nTxiNAjJakQ/"
+     },
+     {
+      "t": "btn",
+      "text": "Contacte",
+      "href": "/contacto-3/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "tecnicas-de-mindfulness-para-aliviar-el-dolor-y-la-ansiedad"
+}

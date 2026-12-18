@@ -1,0 +1,287 @@
+{
+ "path": "ca/terapia-cognitivoconductual",
+ "wp_id": 2867,
+ "title": "Psicoteràpia – Teràpia Cognitivoconductual",
+ "published": "2024-09-16",
+ "modified": "2024-09-16",
+ "seo_title": "Teràpia Cognitivoconductual (TCC) al Prat - L'Espiral",
+ "ld_title": "Teràpia Cognitivoconductual",
+ "description": "Teràpia Cognitivoconductual (TCC) al Prat de Llobregat: un enfocament que treballa la relació entre pensaments, emocions i conducta. Psicòlegs de L'Espiral.",
+ "ld_description": "Teràpia Cognitivoconductual - Psicòleg al Prat de Llobregat.",
+ "lang": "ca",
+ "keyword": "Teràpia Cognitivoconductual",
+ "h1_inventari": "TERAPIA COGNITIVO-CONDUCTUAL",
+ "og_title": "Teràpia Cognitivoconductual (TCC) al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/ansiedad-psicologo-en-el-prat.png",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs per a teràpia cognitivoconductual"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "TERÀPIA COGNITIVOCONDUCTUAL"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs Teràpia Cognitivoconductual (TCC)"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/06/Terapia-Individual-El-Melic-El-Prat-de-Llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Teràpia Cognitivoconductual"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La Teràpia Cognitivoconductual (TCC) és un enfocament psicològic basat en la idea que els nostres pensaments, emocions i comportaments estan interconnectats.<br><br> Els patrons de pensament negatius poden contribuir a problemes emocionals, i la TCC se centra a identificar i modificar aquests patrons per promoure el benestar.<br><br> Aquesta forma de teràpia és altament estructurada i col·laborativa, cosa que permet als pacients adquirir habilitats pràctiques per manejar els seus problemes i millorar la seva qualitat de vida. <br><br>Al llarg del procés, es treballa conjuntament per establir metes clares i desenvolupar estratègies efectives per afrontar les dificultats.<br><br> Els nostres psicòlegs especialitzats en Teràpia Cognitivoconductual treballen amb tu per crear un pla de tractament personalitzat. <br><br> Creiem en la importància de la col·laboració i la participació activa del pacient en el procés terapèutic. <br><br> Mitjançant tècniques basades en l'evidència, com la reestructuració cognitiva, l'exposició gradual i l'entrenament en habilitats d'afrontament, t'ajudem a desenvolupar una comprensió més profunda dels teus patrons de pensament i comportaments. <br><br> L'objectiu és empoderar-te perquè adquireixis eines pràctiques que t'ajudin a afrontar els reptes de la vida de manera més efectiva i assolir les teves metes personals."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-psicologo-en-el-prat.png",
+      "alt": "ansietat-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/06/Terapia-en-adultos.png",
+      "alt": "Teràpia-en-adults"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què et pot ajudar la Teràpia Cognitivoconductual?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La TCC ha demostrat ser efectiva per a una àmplia gamma de problemes, tant emocionals com conductuals. Algunes de les àrees en què pot ser especialment útil inclouen: <ul> <li><strong>Depressió:</strong> Ajuda a trencar els cicles de pensaments negatius i conductes que mantenen la depressió, proporcionant eines per desenvolupar una perspectiva més positiva.</li> <li><strong>Ansietat:</strong> Ensenya tècniques per identificar i desafiar els pensaments ansiosos, reduint la resposta de por i el malestar associat.</li> <li><strong>Estrès:</strong> Desenvolupa habilitats per manejar situacions estressants i millorar la capacitat d'afrontament.</li> <li><strong>Trastorns de pànic:</strong> Proporciona estratègies per afrontar i reduir els atacs de pànic, promovent una major sensació de control.</li> <li><strong>Fòbies:</strong> Inclou tècniques com l'exposició gradual per reduir la por irracional i evitar que les fòbies limitin la vida diària.</li> <li><strong>Trastorns alimentaris:</strong> Treballa en canviar patrons de pensament i comportaments poc saludables relacionats amb l'alimentació.</li> <li><strong>Problemes d'autoestima:</strong> Ajuda a identificar i desafiar creences negatives sobre un mateix, fomentant una autoestima més saludable.</li> <li><strong>Estrès postraumàtic:</strong> Ofereix un enfocament estructurat per abordar els pensaments i records traumàtics, facilitant la recuperació.</li> </ul>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Com funciona la Teràpia Cognitivoconductual?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "La TCC es desenvolupa a través d'un procés estructurat i orientat a objectius, que generalment inclou els passos següents: <ul> <li><strong>Avaluació inicial:</strong> Durant les primeres sessions, es fa una avaluació exhaustiva per entendre la teva situació, les teves preocupacions i els teus objectius. S'estableix una relació de confiança amb el terapeuta, cosa que facilita un ambient segur i obert per explorar els teus pensaments i emocions.</li> <li><strong>Intervenció:</strong> A mesura que avancem, treballem a identificar pensaments automàtics negatius i distorsions cognitives que influeixen en el teu comportament i estat d'ànim. S'introdueixen tècniques com la reestructuració cognitiva, que t'ajuda a desafiar i modificar aquests pensaments de manera realista i equilibrada.</li> <li><strong>Pràctiques i exercicis:</strong> La TCC inclou tasques entre sessions per aplicar el que s'ha après a la vida diària. Això pot incloure exercicis de respiració, exposició a situacions temudes, o la pràctica d'habilitats socials. Aquests exercicis són essencials per reforçar les noves maneres de pensar i comportar-se.</li> <li><strong>Seguiment i manteniment:</strong> Un cop assolides les metes terapèutiques, es desenvolupa un pla de manteniment per prevenir recaigudes. Això inclou estratègies d'afrontament a llarg termini i recursos per ajudar-te a continuar el teu progrés més enllà de la teràpia.</li> </ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Beneficios-de-la-terapia-en-adultos.png",
+      "alt": "Beneficis de la teràpia en adults"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A tots els adults que senten que un suport professional pot portar canvis a les seves vides."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La durada, la freqüència, els horaris i el preu de les sessions s'acorden amb el terapeuta a l'inici de la teràpia. <br><br>Posa't en contacte amb nosaltres per saber quins terapeutes et poden acompanyar i les seves condicions de treball."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preguntes freqüents"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Quant dura una teràpia TCC?  La durada de la teràpia varia segons les necessitats individuals i els objectius establerts. En general, la TCC és una teràpia a curt o mitjà termini, amb una durada mitjana de 10 a 20 sessions. Tanmateix, alguns problemes poden requerir un tractament més prolongat.  És efectiva la TCC per a problemes greus?  Sí, la TCC ha demostrat ser eficaç tant per a problemes lleus com greus, inclosos trastorns de llarga durada com la depressió major i el trastorn d'estrès postraumàtic. Els terapeutes adapten les tècniques de la TCC a la gravetat i la complexitat del problema de cada persona.  He d'estar en crisi per iniciar una teràpia TCC?  No necessàriament. La TCC és útil per a una varietat de situacions, tant si estàs experimentant una crisi com si simplement vols millorar el teu benestar general i desenvolupar eines per afrontar millor les situacions quotidianes."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "terapia-congnitivo-conductual"
+}

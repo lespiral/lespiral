@@ -1,0 +1,416 @@
+{
+ "path": "ca/lequip-de-professionals",
+ "wp_id": 14,
+ "title": "L'Equip de Professionals",
+ "published": "2023-05-21",
+ "modified": "2026-09-11",
+ "seo_title": "El nostre equip de professionals - L'Espiral",
+ "ld_title": "El nostre equip - L'Espiral",
+ "description": "Coneix l'equip de psicòlegs i terapeutes de L'Espiral: la formació i l'experiència de cada professional al Prat de Llobregat.",
+ "ld_description": "Descobreix l'Equip que formem l'Espiral.cat",
+ "lang": "ca",
+ "keyword": "equip",
+ "h1_inventari": "EL EQUIPO DE PROFESIONALES",
+ "og_title": "El nostre equip de professionals - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Aleix-Boronat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "L'EQUIP DE PROFESSIONALS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/09/introduccion-terapia-gestalt-psicologo-en-el-prat-2.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Aleix-Boronat.jpg",
+      "alt": "Aleix Boronat"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Aleix Boronat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Director L’Espiral.<br><br> Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Moviment Autèntic, Shiatsu i Moviment, Ioga, Bioenergètica). <br><br><br>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/06/Elvira-psicologa-lespiral-el-prat-de-llobregat-2.jpg",
+      "alt": "Elvira psicòloga lespiral el prat de llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Elvira Abad Mondelo"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga Sanitària Col. 13460, Terapeuta Gestalt, Màster en Psicogerontologia i Neurociències Aplicades. Coordinadora Grup de Treball Gent Gran al COPC Àrea Intervenció Social. Docent Atenció a la Dependència SAD. Formada en Practitioner P.N.L., Risoteràpia, Constel·lacions Familiars, Acompanyament a la Mort i Moviment Espontani SEITAI. En Formació Psicologia Integrativa Transpersonal i Programa SAT Eneagrama de Claudio Naranjo."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/chiara-leoni-psicologo-en-el-prat.jpg",
+      "alt": "chiara-leoni-psicoleg-al-prat"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Chiara Leoni"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga gestaltista infantil, familiar i perinatal. Formada en Teràpia Gestalt (Escola del Taller de Gestalt, Barcelona), Psicoteràpia Humanista Integradora Infantil (Centre Besa, Barcelona) i Psicologia Perinatal i de la criança. Mediadora familiar sistèmica. Graduada en Treball Social. Instructora d'ioga perinatal. Formada en meditació amb Xavier Puigdevall Oliver."
+     }
+    ]
+   ],
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "El nostre equip"
+    }
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/09/montse-molina.jpg",
+      "alt": "montse-molina"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Montse Molina Villanueva"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicopedagoga. Màster en Psicologia Infantojuvenil. Formada en Teràpia Gestalt aplicada a la Infància i Adolescència i en Teràpia Sistèmica Relacional. Terapeuta Gestalt i Terapeuta Corporal Integrativa. Especialista en Addiccions: Màster en Conductes Addictives. Formada en Psicoteràpia Integrativa: Programa SAT. Formadora en l'àmbit de l'educació humanista."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Psicologo-El-Prat-lEspiral.jpg",
+      "alt": "Psicoleg-El-Prat-lEspiral",
+      "href": "https://www.johntula.com/",
+      "new_tab": true
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "John Tula Vidal",
+      "href": "https://www.johntula.com/",
+      "new_tab": true
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòleg i Terapeuta Gestalt. Format en Teràpia Sistèmica i Psicoteràpia Integrativa. Practicant de diverses disciplines corporals (moviment autèntic, moviment correctiu, meditació). Especialitzat en acompanyament a adolescents, adults i famílies."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/anna-vinas-psicologo-en-el-prat.jpg",
+      "alt": "anna-viñas-psicoleg-al-prat"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Anna Viñas"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Terapeuta Gestalt. Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Formada en psicologia i psicopatologia del postpart. Formada en Ioga i Meditació per a l'Embaràs i el Postpart amb Happy Yoga. Formada en Educació Viva. Llicenciada en Humanitats i Periodisme."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Anna-Ortiz-psicologo-el-prat.jpg",
+      "alt": "Anna-Ortiz-psicoleg-el-prat"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Anna Ortiz Termes"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga. Terapeuta Gestalt. Formadora en diversos tallers en relació amb les competències personals i la gestió emocional. Acompanyant i tallerista en addicció a les pantalles en adolescents i les seves famílies. Formada en Practitioner P.N.L i Coaching per a terapeutes Gestalt. Professora de Kundalini Ioga. <br><br><br>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/06/Cecilia-Cristaldi.jpeg",
+      "alt": "Cecilia Cristaldi"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Cecilia Cristaldi"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga formada en teràpia sistèmica, Gestalt i Coaching. El meu enfocament actual combina la psicologia i el coaching, tant en abordatges individuals com grupals. Acompanyo els meus pacients perquè puguin reconèixer el seu potencial i anar cap a la recerca dels seus objectius."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/psicologo-el-prat-de-llobregat-equipo-768x1024-1.jpg",
+      "alt": "psicoleg-el-prat-de-llobregat-equip-768x1024"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Núria Martí"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga col·legiada 23418. Especialista en adolescents, adults i perinatal. Acompanyament en embaràs, part, postpart i criança respectuosa. Màster Oficial en Psicopedagogia. Educadora de Portatge i Assessora de lactància materna. Formació en Teràpia Corporal Integrativa i Dansa Moviment Teràpia. Practitioner en Programació Neurolingüística. Ballarina titulada."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2024/11/Mireia-Rodriguez-Monge.png",
+      "alt": "Mireia Rodríguez Monge"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mireia Rodríguez Monge"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga Jurídico-Forense Col·legiada COPC núm. 30.977. Llicenciada en el Grau de Psicologia a la Universitat Abat Oliba. Màster jurídico-forense a l'Instituto Superior de Estudios Psicológicos (ISEP). Tècnica Superior Anatomia Patològica i Citodiagnòstic."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/06/Sol-Gomez.jpg",
+      "alt": "Sol Gomez"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Sol Gómez"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòloga (llicenciada a l'Argentina) i terapeuta Gestalt (AETG). Formada en Teràpia Gestalt aplicada a la infància i Adolescència (Oaklander Institute), Teatre i Gestalt (Institut Integratiu) i CFT -teràpia centrada en la compassió. Certificada en disciplina positiva. Actualment formant-me en Somatic experiencing (tractament del trauma a través del cos) ."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/07/carol.jpg",
+      "alt": "carol"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Carol Sanchez"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Terapeuta Gestalt. Membre adherent de l'AETG. Certificada en Life Coaching per la CEFOC. Pratitioner PNL amb Vicens Oliver a l'Institut Gestalt. Formada com a Terapeuta Corporal Correctiu amb Agata Asensi i transformada per l'espiritualitat. En formació de Psicoteràpia integradora del Trauma pel mètode ALECEIA i acompanyament en el dol i les pèrdues per l'Associació AVES. Creadora de cercles de dones. Formadora en Habilitats psicosocials per a PIMES. Col·laboradora del Màster de Final de Vida de la Fundació Àmbit. Voluntària en acompanyament de pal·liatius a la Fundació Paliaclínics. Practicant de meditació i Atenció Plena."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-en-adultos.png",
+      "alt": "Terapia en adultos"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La nostra manera de fer Teràpia"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<p>Els psicòlegs i terapeutes que treballem a l'Espiral tenim com a objectiu principal promoure el benestar de les persones, els grups i la societat en general dins de la relació terapèutica.</p>\n<p>Ho fem a través de les actituds, els principis i les tècniques que són pròpies de la nostra manera de treballar. Amb elles, t'ajudem a ampliar la consciència de les teves dificultats i dels teus recursos.</p>\n<p>Perquè tu mateix puguis arribar a proposar-te les teves pròpies metes i a donar lliure, creativa i responsablement resposta als teus conflictes amb tu mateix i amb l'entorn.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "el-equipo-de-profesionales"
+}

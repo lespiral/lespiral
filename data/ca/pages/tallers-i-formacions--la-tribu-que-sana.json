@@ -1,0 +1,300 @@
+{
+ "path": "ca/tallers-i-formacions/la-tribu-que-sana",
+ "wp_id": 597,
+ "title": "La Tribu que Sana",
+ "published": "2023-05-24",
+ "modified": "2024-07-16",
+ "seo_title": "La Tribu que Sana: grup terapèutic al Prat - L'Espiral",
+ "ld_title": "La Tribu que Sana - L'Espiral",
+ "description": "La Tribu que Sana és un grup terapèutic al Prat de Llobregat: un espai on el treball de cada participant enriqueix el procés de creixement de tots.",
+ "ld_description": "Psicòlegs i Terapeutes Gestalt al Prat",
+ "lang": "ca",
+ "h1_inventari": "LA TRIBU QUE SANA",
+ "og_title": "La Tribu que Sana: grup terapèutic al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/introduccion-terapia-gestalt-psicologo-en-el-prat-1.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "LA TRIBU QUE SANA"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/introduccion-terapia-gestalt-psicologo-en-el-prat-1.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "La Tribu que Sana"
+     },
+     {
+      "t": "text",
+      "html": "<p>El grup, la tribu, es constitueix com un <strong>espai terapèutic que enriqueix el propi procés de creixement personal</strong> i sanació.</p>\n<p>El treball realitzat pels altres participants <strong>ajuda a actualitzar temes o problemes propis que no havíem atès</strong>, però que s'activen davant la presència del grup.</p>\n<p>El treball en grup és <strong>la més potent de les teràpies</strong>.</p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/introduccion-terapia-gestalt-psicologo-en-el-prat-1.jpg",
+      "alt": "introduccio-terapia-gestalt-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/articulo-el-proceso-de-sanacion-psicologo-en-el-prat.jpg",
+      "alt": "article-el-proces-de-sanacio-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Què és? Per a què formar part d'una tribu?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<p>L'ésser humà està en constant procés d'evolució. Mai deixem d'aprendre, de necessitar <b>mantenir la ment i el cor oberts per adaptar-nos al que està succeint</b>, aquí i ara.</p>\n<p>Però per a la majoria de nosaltres aquest flux constant, on res no és permanent, és una font d'ansietat i d'insatisfacció.</p>\n<p>Davant d'un futur incert, no veiem oportunitats, veiem amenaces, i <b>arribem a l'edat adulta amb una idea molt distorsionada del que som i amb molta confusió sobre quines són les nostres necessitats i què ens fa feliços</b>.</p>\n<p>En aquest context, la teràpia grupal ajuda els seus participants a <b>prendre les regnes de les seves vides</b>.</p>\n<p>La teràpia grupal és un lloc on s'aborden els problemes de cada participant i on el terapeuta acompanya i atén les necessitats de cada participant i del grup, perquè es pugui <b>prendre consciència de qui es és i què es necessita</b>.</p>\n<p>La resta dels membres del grup són testimonis del procés de la persona que està exposant el seu cas i, alhora, <b>el grup esdevé un suport per a cadascun dels seus membres</b>.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Com?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+       },
+       {
+        "t": "text",
+        "html": "<p>El tipus d'acompanyament que es fa s'emmarca dins de les <b>Psicoteràpies Humanistes i Existencials</b> que van néixer com a alternativa al psicoanàlisi d'una banda, i als corrents conductuals de l'altra.</p>\n<p>En aquest moviment humanista-existencial ha estat considerat la <b>«Tercera força de la Psicologia»</b>. En aquesta tendència, la nostra mirada és la de la Teràpia Gestalt.</p>\n<p>Entenem la teràpia com una <b>trobada existencial entre persones</b>, on com a terapeutes posem la nostra experiència i el nostre estar presents al servei del grup.</p>\n<p>El nostre paper és acompanyar els membres del Grup en el procés de <b>descobrir maneres més òptimes de viure la seva vida</b>.</p>\n<p><b></b></p>\n<ul>\n<li><b>Perquè es pugui viure a l'aquí i ara</b>: viure i sentir el present i la realitat, actuant d'acord amb ella, en lloc de guiar-se a través de pensaments, pors o suposicions.<br /><b></b></li>\n<li><b>Per fer-se conscient</b>: per adonar-te del que estàs vivint; ser conscient de com et sents, del que estàs fent, del que necessites; per canviar (si vols) el que tries, el que fas.</li>\n<li>I també que pots <b>acceptar el que ets</b>: ser responsable dels teus propis actes, perquè puguis decidir sobre la teva pròpia vida.</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-2-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-2-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A tots els adults que senten que un suport professional i d'un grup compromès amb el creixement personal pot portar canvis a les seves vides."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort: Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica)."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "talleres-y-formaciones/la-tribu-que-sana"
+}

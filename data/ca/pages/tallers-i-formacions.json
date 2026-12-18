@@ -1,0 +1,615 @@
+{
+ "path": "ca/tallers-i-formacions",
+ "wp_id": 18,
+ "title": "Tallers i formacions",
+ "published": "2023-05-21",
+ "modified": "2024-07-16",
+ "seo_title": "Tallers i formacions de psicologia al Prat - L'Espiral",
+ "ld_title": "Tallers i Formacions psicologia",
+ "description": "Tallers i formacions de mindfulness, Gestalt i treball corporal al Prat de Llobregat: grup regular, presència, ansietat, autoconeixement i més.",
+ "ld_description": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat",
+ "lang": "ca",
+ "keyword": "tallers",
+ "h1_inventari": "TALLERES Y FORMACIONES",
+ "og_title": "Tallers i formacions de psicologia al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/08/Mindfulness-psicologo-en-el-prat-2-2.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "TALLERS I FORMACIONS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/psicoterapia-psicologo-en-el-prat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/08/Mindfulness-psicologo-en-el-prat-2-2.jpg",
+      "alt": "Mindfulness psicòleg",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mindfulness, Ioga & Psique",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Les nostres sessions en grup d'Ioga, mindfulness i creixement personal t'ajudaran a controlar l'estrès i l'ansietat, a concentrar-te i relaxar-te i també a desenvolupar l'empatia.",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/la-presencia-encarnada.jpg",
+      "alt": "la-presencia-encarnada",
+      "href": "/curso-mindfulness-la-presencia-encarnada/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "La presència encarnada",
+      "href": "/curso-mindfulness-la-presencia-encarnada/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Quan perdem la presència encarnada, perdem el contacte amb el nostre cos, amb la nostra ment sàvia. Les pràctiques de Mindfulness que faràs en aquest curs t'ajudaran a prendre consciència del teu cos.",
+      "href": "/curso-mindfulness-la-presencia-encarnada/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/curso-mindfulness-la-presencia-encarnada/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/Grupo-regular-de-mindfulness.jpg",
+      "alt": "Grup-regular-de-mindfulness",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Grup regular de Mindfulness",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La meditació es pot veure des de diferents angles. Alguns l'abordaran com una pràctica mil·lenària que permet dominar la ment i alhora assolir un estat de consciència plena. Per a d'altres, serà vista com una tècnica que redueix l'estrès i augmenta el benestar general.",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/11/gestion-de-la-ansiedad.jpg",
+      "alt": "gestio-de-lansietat",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Gestió de l'Ansietat",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller on aprendre a identificar clarament què ens passa quan ens posem ansiosos. 10 sessions per poder trobar alternatives més saludables en el nostre dia a dia.",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/ansiedad/gestion-de-la-ansiedad-3/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/soltar-lo-viejo-y-abrazar-lo-nuevo.jpg",
+      "alt": "deixar-anar-el-vell-i-abracar-el-nou",
+      "href": "/taller-soltar-viejo-abrazar-nuevo/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Deixar anar el vell i abraçar el nou",
+      "href": "/taller-soltar-viejo-abrazar-nuevo/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "«Deixar anar el vell i abraçar el nou» és un taller pràctic i vivencial que utilitza les tècniques terapèutiques gestàltiques i corporals integratives per fer un treball d'autoconeixement en interacció grupal.",
+      "href": "/taller-soltar-viejo-abrazar-nuevo/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/taller-soltar-viejo-abrazar-nuevo/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/gestion-de-la-ansiedad.jpg",
+      "alt": "gestio-de-lansietat",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Recursos Corporals per a l'Ansietat",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller de 8 hores on aprendrem a manejar l'ansietat a través de pràctiques com el Ioga, el Katsugen o el Moviment Espontani, així com dels últims descobriments en la gestió de les emocions: els ‘Patrons Respiratoris Emocionals‘",
+      "href": "/ansiedad-recursos-corporales/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/ansiedad-recursos-corporales/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/11/Los-4-elementos-cuerpo-y-conciencia.jpg",
+      "alt": "Els-4-elements-cos-i-consciencia",
+      "href": "/taller-4-elementos-gestalt-kundalini-yoga/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Els 4 elements: cos i consciència",
+      "href": "/taller-4-elementos-gestalt-kundalini-yoga/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La presa de contacte amb el cos, amb els sentits, les sensacions, … la presa de consciència de les emocions que ens envaeixen a cada moment, els estats d'ànim, em permeten establir un diàleg permanent amb mi mateix, em permeten escoltar-me i aprendre a reconèixer i a respectar els meus desitjos i necessitats.",
+      "href": "/taller-4-elementos-gestalt-kundalini-yoga/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/taller-4-elementos-gestalt-kundalini-yoga/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/introduccion-a-la-terapia-gestalt.jpg",
+      "alt": "introduccio-a-la-terapia-gestalt",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Introducció a la Teràpia Gestalt",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "En aquest taller t'oferim una aproximació a diferents aspectes i principis de la Teràpia Gestalt. A nivell general, els mòduls seran de tipus vivencial, és a dir, dinàmiques i exercicis pràctics vinculats a cada tema i també hi haurà un breu suport teòric quan sigui adequat i segons quin sigui el tema a tractar.",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/librarse-de-pensamiento-negativos.jpg",
+      "alt": "lliurar-se-de-pensaments-negatius",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Lliurar-se de creences i patrons de pensament negatius",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aquest curs mostra com pots observar i adonar-te de quines són aquestes creences limitants i permet assaborir la llibertat que és possible quan deixes anar aquestes creences. Les teves creences et desconnecten del teu propi ésser i del món. El sofriment que sents és una crida d'atenció. Una crida a investigar.",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/curso-librarse-malos-pensamientos/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/11/entre-la-esencia-y-la-turbulencia.jpg",
+      "alt": "entre-lessencia-i-la-turbulencia",
+      "href": "/taller-entre-esencia-turbulencia/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Entre l'essència i la turbulència",
+      "href": "/taller-entre-esencia-turbulencia/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant eines de la teràpia Gestalt ens endinsem en un taller orientat a potenciar la pròpia essència, l'autoconeixement i el canvi personal.",
+      "href": "/taller-entre-esencia-turbulencia/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/taller-entre-esencia-turbulencia/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/Grupo-regular-de-mindfulness.jpg",
+      "alt": "Grup-regular-de-mindfulness",
+      "href": "/talleres-y-formaciones/la-tribu-que-sana/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "La Tribu que Sana",
+      "href": "/talleres-y-formaciones/la-tribu-que-sana/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El grup, la tribu, es constitueix com un espai terapèutic que enriqueix el propi procés de creixement personal i sanació. El treball realitzat pels altres participants ajuda a actualitzar temes o problemes propis que no havíem atès, però que s'activen davant la presència del grup.",
+      "href": "/talleres-y-formaciones/la-tribu-que-sana/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/la-tribu-que-sana/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/trabajo-psicoterapeutico-con-suenos.jpg",
+      "alt": "treball-psicoterapeutic-amb-somnis",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Treball Psicoterapèutic amb Somnis",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El treball psicoterapèutic vivencial amb somnis és una poderosa eina per a l'autoconeixement que permet accedir a pistes sobre com abordar qüestions vivencials de la vida quotidiana.",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/11/sesiones-de-autoestima-compasion-y-empatia.jpg",
+      "alt": "sessions-dautoestima-compassio-i-empatia",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Sessions d'autoestima, compassió i empatia.",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'autocompassió és el començament de tota sanació emocional, mental i espiritual. Poder sentir compassió envers totes i cadascuna de les nostres experiències internes fa que augmenti la nostra autoestima i l'empatia cap als altres.",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/como-me-olvido-de-mi.jpg",
+      "alt": "com-moblido-de-mi",
+      "href": "/como-me-olvido-de-mi/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Com m'oblido de mi?",
+      "href": "/como-me-olvido-de-mi/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller pràctic i vivencial que utilitza les tècniques terapèutiques gestàltiques i corporals integratives per fer un treball d'autoconeixement en interacció grupal.",
+      "href": "/como-me-olvido-de-mi/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/como-me-olvido-de-mi/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/11/comunicacion-conmigo-y-con-los-demas.jpg",
+      "alt": "comunicacio-amb-mi-i-amb-els-altres",
+      "href": "/comunicacion-conmigo-y-con-los-demas/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Comunicació amb mi i amb els altres",
+      "href": "/comunicacion-conmigo-y-con-los-demas/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'objectiu d'aquest taller és reconèixer les fantasies sobre mi que he creat i m'he cregut, així com els conflictes interns que creen una barrera amb el món i condicionen la manera com em comunico i em relaciono amb els altres.",
+      "href": "/comunicacion-conmigo-y-con-los-demas/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/comunicacion-conmigo-y-con-los-demas/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "light",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Cursos gratuïts d'Atenció Plena en línia"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Cursos en línia, gratuïts i en català, per començar amb l'Atenció Plena (Mindfulness) al teu ritme."
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "<span lang=\"ca\">Curs introductori d'Atenció Plena</span>",
+          "href": "/atencio-plena-curs-introductori/"
+         },
+         {
+          "html": "<span lang=\"ca\">Deslliurar-se de creences i patrons de pensament negatius</span>",
+          "href": "/atencio-plena-creences-patrons/"
+         },
+         {
+          "html": "<span lang=\"ca\">Por, ansietat i Atenció Plena</span>",
+          "href": "/atencio-plena-por-ansietat/"
+         },
+         {
+          "html": "<span lang=\"ca\">Transformar el patiment amb Atenció Plena</span>",
+          "href": "/atencio-plena-transformar-patiment/"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Quatre cursos gratuïts i en línia, en català. Pots fer-los amb el grup de gener de 2027 (una sessió nova cada dia des de l'1 de gener) o al teu ritme."
+       },
+       {
+        "t": "btn",
+        "text": "Veure el grup de gener",
+        "href": "/atencio-plena-grup-gener-2027/"
+       },
+       {
+        "t": "btn",
+        "text": "Veure la versió al teu ritme",
+        "href": "/atencio-plena-ritme-personal/"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "talleres-y-formaciones"
+}

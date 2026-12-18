@@ -1,0 +1,293 @@
+{
+ "path": "ca/tallers-i-formacions/introduccio-a-la-terapia-gestalt",
+ "wp_id": 341,
+ "title": "Introducció a la Teràpia Gestalt",
+ "published": "2023-05-23",
+ "modified": "2024-07-16",
+ "seo_title": "Introducció a la teràpia Gestalt a l'Espiral.cat",
+ "description": "Vols descobrir la teràpia Gestalt? A L'Espiral t'oferim un taller d'introducció a la teràpia Gestalt. Consulta al nostre web.",
+ "lang": "ca",
+ "keyword": "introducció teràpia gestalt",
+ "h1_inventari": "INTRODUCCIÓN A LA TERAPIA GESTALT",
+ "og_title": "Introducció a la teràpia Gestalt a l'Espiral.cat",
+ "og_image": "/wp-content/uploads/2023/05/introduccion-terapia-gestalt-2-psicologo-en-el-prat-1.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "INTRODUCCIÓ A LA TERÀPIA GESTALT"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/introduccion-terapia-gestalt-2-psicologo-en-el-prat-1.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Introducció a la Teràpia Gestalt"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "En aquest taller t'oferim una aproximació a diferents aspectes i principis de la Teràpia Gestalt."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A nivell general, els mòduls seran de tipus vivencial, és a dir, dinàmiques i exercicis pràctics vinculats a cada tema i també hi haurà un breu suport teòric quan sigui adequat i segons quin sigui el tema a tractar."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/introduccion-terapia-gestalt-2-psicologo-en-el-prat-1.jpg",
+      "alt": "introduccio-terapia-gestalt-2-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-3-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix aquest taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<p>Al llarg dels mòduls que integren el taller, arribaràs a <b>conèixer els beneficis que aporta la gestalt a través de diferents dinàmiques</b>, vivint des de la pròpia experiència alguns dels conceptes bàsics de la Teràpia Gestalt.</p>\n<p>Podràs, a través de dinàmiques de relaxació i visualització que s'utilitzaran al llarg del taller, fer <b>exercicis d'introspecció</b> amb tu mateix, <b>clarificar i actualitzar els teus valors i prioritats</b>.</p>\n<p>I ho podràs fer <b>en un espai de respecte i confiança, dedicat a tu</b>, donant-te la possibilitat de ser i poder ser amb el que hi hagi, sense judicis ni pretensions.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "A qui va dirigit?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+       },
+       {
+        "t": "text",
+        "html": "<p>A persones amb <b>ganes de conèixer la Teràpia Gestalt</b> i els seus principis bàsics.</p>\n<p>A persones amb ganes de connectar amb si mateixes, interessades a <b>viure en el present</b>, a l'aquí i ara, a <b>prendre consciència del seu cos</b>, de les seves <b>emocions</b> i dels seus <b>pensaments</b> i amb ganes d'<b>aprendre i gaudir</b> de les tècniques de relaxació que utilitzarem.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-2-psicologo-en-el-prat-1.jpg",
+      "alt": "ansietat-2-psicoleg-al-prat (1)"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Imma Reig: Diplomada en Ciències Empresarials per la Universitat Rovira i Virgili de Tarragona, titulada en EFA (European Financial Adviser), en Teràpia Gestalt per l'Institut Gestalt de Barcelona i membre de l'Associació Espanyola de Teràpia Gestalt."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "talleres-y-formaciones/introduccion-a-la-terapia-gestalt"
+}

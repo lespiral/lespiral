@@ -1,0 +1,296 @@
+{
+ "path": "ca/tallers-i-formacions/por-ansietat-i-mindfulness",
+ "wp_id": 2565,
+ "title": "Por, ansietat i Mindfulness",
+ "published": "2024-03-11",
+ "modified": "2024-03-15",
+ "seo_title": "Por, ansietat i Mindfulness - L'Espiral",
+ "description": "Un taller gratuït, en línia i al teu ritme. Per aprendre a gestionar la por i l'ansietat amb Mindfulness.",
+ "lang": "ca",
+ "h1_inventari": "MIEDO, ANSIEDAD Y MINDFULNESS",
+ "og_title": "Por, ansietat i Mindfulness - L'Espiral",
+ "og_image": "/wp-content/uploads/2024/03/miedo-ansiedad-mindfulness-taller.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "POR, ANSIETAT I MINDFULNESS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller gratuït, en línia i al teu ritme. Per aprendre a gestionar la por i l'ansietat amb Mindfulness."
+     },
+     {
+      "t": "btn",
+      "text": "Inscripció",
+      "href": "https://docs.google.com/forms/d/1Uh_gxscmrkjXSy_e1WvTqoWXiPQsVY-FE5a8oOxmPGQ/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2024/03/miedo-ansiedad-mindfulness.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "POR, ANSIETAT I MINDFULNESS"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "De què tenim por?, què ens angoixa?"
+     },
+     {
+      "t": "text",
+      "html": "<p>Si hi prestem prou atenció, tots i totes podríem observar un corrent de por que recorre la nostra vida diària.</p>\n<p>Ens podem preocupar per perdre la feina, la salut o el que més estimem.</p>\n<p>En aquest tràngol de por, la nostra ment pot endinsar-se en històries sense fi sobre les coses horribles que poden ocórrer, i passar hores i hores buscant i rebuscant com evitar-les.</p>\n<p>Sovint intentem aconseguir aquest control assenyalant amb un dit acusador els altres o a nosaltres mateixos o mateixes.</p>\n<p>Això ens priva de viure plenament, i de relacionar-nos amb els altres amb espontaneïtat i compassió.</p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/03/miedo-ansiedad-mindfulness-taller.jpg",
+      "alt": "Por, Ansietat Mindfulness"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2024/03/taller-miedo-ansiedad-mindfulness.jpg",
+      "alt": "Taller Por, Ansietat Mindfulness"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix aquest curs?"
+     },
+     {
+      "t": "text",
+      "html": "<p>Aquest curs ajuda a trobar recursos interns de seguretat i connexió, per mantenir-nos presents quan sorgeix la por.</p>\n<p>Per poder afrontar la situació amb valentia, saviesa, interès i cura. Aprendrem a respondre, en lloc de reaccionar.</p>\n<p>Cultivarem la presa de consciència i fomentarem l'autocompassió. No només per afrontar la por, sinó per transformar tota la nostra experiència.</p>\n<p>Amb la pràctica del Mindfulness, ens despertem del tràngol de la por i podem arribar a la pau.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Com funciona?"
+       },
+       {
+        "t": "text",
+        "html": "<p>Mitjançant l'aplicació de missatgeria Telegram, cada dia, durant 22 dies, t'enviarem una sessió teoricopràctica per aprendre a abordar la por i l'ansietat amb Mindfulness.</p>\n<p>Cada dia, durant 22 dies, rebràs directament al mòbil.</p>\n<ul>\n<li>1  sessió teoricopràctica per treballar amb la por i l'ansietat.</li>\n<li>1  full de treball per aprofundir en la pràctica.</li>\n</ul>\n<p>A més, també t'enviarem un curs complet d'Introducció al Mindfulness, que consta de 22 sessions teòriques i pràctiques, acompanyades dels respectius fulls de treball que t'ajudaran, si no la tens ja, a establir una pràctica bàsica de Mindfulness en el teu dia a dia.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2024/03/curso-miedo-ansiedad-mindfulness.jpg",
+      "alt": "Curs Por, Ansietat Mindfulness"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2024/03/beneficios-taller-miedo-ansiedad-mindfulness.jpg",
+      "alt": "Beneficis Taller Por, Ansietat Mindfulness"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Beneficis del curs"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>Claredat mental i emocional.</li>\n<li>Reducció dels nivells d'ansietat, angoixa i malestar.</li>\n<li>Descobrir com opera la por en nosaltres i tenir l'oportunitat de nodrir-nos i sentir-nos més segurs i tranquils.</li>\n<li>Més consciència dels patrons que generen angoixa i ansietat i com gestionar-ho.</li>\n<li>Més capacitat d'autoexploració i de valoració dels propis recursos.</li>\n</ul>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Quan comença el curs?"
+     },
+     {
+      "t": "text",
+      "html": "<p>El curs començarà l'1 d'abril de 2024.</p>\n<p>Tens temps d'inscriure't fins al 25 de març.</p>\n<p>Un cop apuntada, un cop apuntat, ens posarem en contacte amb tu.</p>\n<p>Idioma del curs: Català</p>"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "text",
+      "html": "<p><strong>Aleix Boronat</strong></p>\n<p>Director i cofundador de L’espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica).</p>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Inscripció",
+      "href": "https://docs.google.com/forms/d/1Uh_gxscmrkjXSy_e1WvTqoWXiPQsVY-FE5a8oOxmPGQ/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "talleres-y-formaciones/taller-miedo-ansiedad-mindfulness"
+}

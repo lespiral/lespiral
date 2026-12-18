@@ -1,0 +1,305 @@
+{
+ "path": "ca/tallers-i-formacions/grup-regular-de-mindfulness",
+ "wp_id": 865,
+ "title": "Grup regular de Mindfulness",
+ "published": "2023-05-25",
+ "modified": "2024-07-16",
+ "seo_title": "Grup de Mindfulness al Prat de Llobregat - Grup regular",
+ "description": "Uneix-te al nostre grup de Mindfulness al Prat de Llobregat. Grup regular de Mindfulness a l'Espiral.cat",
+ "lang": "ca",
+ "keyword": "grup mindfulness",
+ "h1_inventari": "Grupo regular de mindfulness",
+ "og_title": "Grup de Mindfulness al Prat de Llobregat - Grup regular",
+ "og_image": "/wp-content/uploads/2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Grup regular de mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Grup regular de mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La meditació es pot veure des de diferents angles. Alguns l'abordaran com una pràctica mil·lenària que permet dominar la ment i alhora assolir un estat de consciència plena. Per a d'altres, serà vista com una tècnica que redueix l'estrès i augmenta el benestar general."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "En qualsevol cas, amb la seva pràctica s'aconseguirà tenir la capacitat d'estar en el moment present, d'adonar-nos de què notem, què sentim i què pensem i ser capaç d'observar-ho sense judicis ni deixar-se guiar sense consciència per aquests estímuls."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-3-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix? Grup regular de mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<p>Aquest és un <b>grup obert</b> a aquelles persones que volen començar en la pràctica del Mindfulness, així com a aquelles persones que ja el practiquen habitualment.</p>\n<p><b>Un espai per parar i mirar la teva vida</b> i conèixer-te.</p>\n<p>Practicarem el <b>mindfulness formal i l'informal així com dinàmiques vivencials</b> que t'ajudaran a conèixer-te millor.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+       },
+       {
+        "t": "text",
+        "html": "<p>- Aprendre a <b>controlar l'estrès i l'ansietat</b></p>\n<p>- Aprendre a <b>calmar i silenciar la ment</b></p>\n<p>- <b>Estar present</b> a l'aquí i ara</p>\n<p>- Millorar la <b>concentració</b></p>\n<p>- <b>Desenvolupar la compassió</b> cap a un mateix i cap als altres, sense judicis</p>\n<p>- Reduir la reacció mental automàtica i <b>augmentar els nivells conscients de resposta</b></p>\n<p>- Millora l'<b>estabilitat emocional</b></p>\n<p>- <b>Relaxa la tensió</b> muscular</p>\n<p>- <b>Aprendre tècniques</b> de relaxació</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-2-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-2-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Qualsevol persona interessada a apropar-se o aprofundir en la meditació."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus de la propera trobada."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort: Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica)."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "talleres-y-formaciones/grupo-regular-de-mindfulness"
+}

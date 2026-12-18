@@ -103,7 +103,7 @@ for ca, es in pairs.items():
             fail(f"/{es}/: l'original en castellà ha quedat amb noindex ({r2})")
         if es in ES_PAGES:
             if 'class="langtab"' in h2:
-                notes.append(f"/{es or ''}/: té la pestanya d'idioma (es pot, però l'Aleix encara no ho ha aprovat per a les pàgines en castellà)")
+                notes.append(f"/{es or ''}/: té la pestanya d'idioma (aprovat per l'Aleix el 18/12/2026)")
         elif f'href="/{ca}/"' not in h2 and f'href="{ca}/"' not in h2:
             fail(f"/{es}/: no porta cap botó d'idioma cap a /{ca}/")
         if f"{root}/{es}/" not in sitemap_urls and es:

@@ -574,7 +574,7 @@ PAGES_DONE = []
 
 
 # La pestanya ES | CA a les pàgines en castellà que no són articles no es posa fins que l'Aleix ho aprovi (encara hi surt només a la banda catalana)
-ES_PAGE_TAB = False
+ES_PAGE_TAB = True
 ES_ARTICLE_PATHS = {a["path"] for a in articles}
 
 

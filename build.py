@@ -328,6 +328,14 @@ if sessions_ca and {s["n"] for s in sessions_ca} != {s["n"] for s in sessions_es
     errors.append("sessions: el català i el castellà no tenen les mateixes sessions")
 for s in sessions_ca:
     s["html"] = ca_links(s["html"])
+# Botó de WhatsApp de cada sessió: l'adreça i el missatge són els de la PRÒPIA pàgina i del seu idioma (també sense JavaScript).
+# L'HTML aprovat porta l'enllaç de la versió castellana a totes dues; aquí es refà per a cada pàgina (el script de sessio.html fa el mateix en viu).
+def _wa_href(sess):
+    return "https://wa.me/?text=" + quote(sess["wa_msg"] + SITE_URL + sess["path"] + "/", safe="!~*'()")
+for s in sessions_es + sessions_ca:
+    s["html"], _n = re.subn(r'(<a\b[^>]*\bid="share-wa"[^>]*\bhref=")[^"]*(")', lambda m: m.group(1) + html.escape(_wa_href(s), quote=True) + m.group(2), s["html"], count=1)
+    if _n != 1:
+        errors.append(f"{s['_file']}: no trobo el botó de WhatsApp (id=\"share-wa\")")
 _sess_es_by_n = {s["n"]: s["path"] for s in sessions_es}
 _sess_ca_by_n = {s["n"]: s["path"] for s in sessions_ca}
 

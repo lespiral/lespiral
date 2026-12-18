@@ -94,12 +94,23 @@ for lang, lst in (("es", es), ("ca", ca)):
         if prop(h, "og:url") != BASE + url:
             fail(f"{tag}: og:url {prop(h, 'og:url')!r}")
         img = prop(h, "og:image") or ""
-        if not img.startswith(BASE + "/assets/img/og-sesion-"):
+        if not img.startswith(BASE + ("/assets/img/og-sessio-" if lang == "ca" else "/assets/img/og-sesion-")):
             fail(f"{tag}: og:image {img!r}")
         else:
             stc, data = get(img[len(BASE):], binary=True)
             if stc != 200 or len(data) < 5000:
                 fail(f"{tag}: la miniatura no es pot llegir ({stc})")
+        wa = re.search(r'id="share-wa"[^>]*href="([^"]*)"', h)
+        if not wa:
+            fail(f"{tag}: no hi ha el botó de WhatsApp")
+        else:
+            import html as _h, urllib.parse as _u
+            _q = _u.parse_qs(_u.urlparse(_h.unescape(wa.group(1))).query).get("text", [""])[0]
+            if not _q.rstrip().endswith(BASE + url):
+                fail(f"{tag}: el botó de WhatsApp (sense JavaScript) no porta l'adreça de la pàgina: {_q[-90:]!r}")
+            _es_text = ("Mira esta" in _q or "Mira la sesión" in _q)
+            if (lang == "ca") == _es_text:
+                fail(f"{tag}: el missatge de WhatsApp no és en l'idioma de la pàgina: {_q[:60]!r}")
         if re.search(r'hreflang', h):
             fail(f"{tag}: porta hreflang")
         hrefs = re.findall(r'href="([^"]*)"', h)

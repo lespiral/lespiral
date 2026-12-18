@@ -5,7 +5,7 @@
  "description": "Quatre cursos d'Atenció Plena gratuïts i en línia, per a tot Catalunya. Comencen l'1 de gener de 2027, amb una sessió nova cada dia. L'Espiral.",
  "crumb": "Atenció Plena en línia · Grup de gener 2027",
  "kicker": "Cursos gratuïts · Grup de gener 2027",
- "lead": "Quatre cursos d'Atenció Plena de L'Espiral, en línia i per a tot Catalunya. Comencen l'1 de gener de 2027, amb una sessió nova cada dia. Són gratuïts i, si et va bé, t'hi pots apuntar.",
+ "lead": "Quatre cursos d'Atenció Plena de L'Espiral, en línia i per a tot Catalunya. Comencen l'1 de gener de 2027, amb una sessió nova cada dia. Són gratuïts i t'hi pots apuntar.",
  "version": "Aquesta és la versió en línia de L'Espiral, oberta a tot Catalunya.",
  "variant": "grup",
  "enroll": "3982220",
@@ -21,6 +21,13 @@
  "og_image_width": 1200,
  "og_image_height": 630,
  "og_image_alt": "Foto de l'Aleix Boronat. Quatre cursos d'Atenció Plena [Mindfulness] gratuïts i en línia. Comencem l'1 de gener de 2027, amb l'Aleix Boronat. L'Espiral",
+ "cursos_text": {
+  "1": "Pots començar des de zero. Hi ha pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració) que pots anar provant a poc a poc.",
+  "2": "Pots explorar les creences i els patrons de pensament que et sonen i practicar observar-los amb curiositat.",
+  "3": "Pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme.",
+  "4": "Pots conèixer i practicar R.A.I.N. (Reconèixer, Acceptar, Investigar i Nodrir), una manera de mirar les situacions difícils."
+ },
+ "banda_h": "Apunta-t'hi",
  "template": "anunci",
  "published": "2026-12-16",
  "modified": "2026-12-16"

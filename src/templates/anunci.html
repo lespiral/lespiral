@@ -59,7 +59,7 @@
         <span class="badge">{{ c.sessions_anunci or c.sessions }} sessions{% if page.dates %} · {{ page.dates[loop.index0] }}{% endif %}</span>
         {% if page.dates and page.dates_tbc[loop.index0] %}<span class="tbc">[PER CONFIRMAR]</span>{% endif %}
         <h3>{{ c.title }}</h3>
-        <p>{{ a.cursos[c.n|string] }}</p>
+        <p>{{ (page.cursos_text or {}).get(c.n|string) or a.cursos[c.n|string] }}</p>
         {% if c.built %}<a class="more" href="{{ ('/' ~ c.path ~ '/')|u }}">Veure el curs <span class="sr-only">«{{ c.title }}»</span><span aria-hidden="true">→</span></a>{% endif %}
       </div>
     </li>
@@ -121,7 +121,7 @@
 </div></section>
 
 <section class="band band--dark"><div class="wrap"><div class="cta">
-  <h2>{{ a.banda.h }}</h2>
+  <h2>{{ page.banda_h or a.banda.h }}</h2>
   <p>{{ a.banda.p }}</p>
   <p class="actions"><a class="btn btn--light" href="{{ enroll }}" rel="noopener">{{ a.hero.btn_main }}</a></p>
   <p class="cta__direct">{{ a.banda.directe }} <a class="plain" href="{{ enroll }}" rel="noopener">{{ enroll|replace('https://', '') }}</a></p>

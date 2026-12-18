@@ -1,0 +1,295 @@
+{
+ "path": "ca/psicoterapies/psicoterapia-adults",
+ "wp_id": 274,
+ "title": "Psicoteràpia Adults – Teràpia per a Adults al Prat",
+ "published": "2023-05-23",
+ "modified": "2023-06-19",
+ "seo_title": "Psicoteràpia Adults - Teràpia per a Adults al Prat",
+ "description": "Psicoteràpia per a adults al Prat de Llobregat. Teràpia per a adults per trobar-te i trobar la solució als teus problemes. Canvia't per canviar la teva vida.",
+ "lang": "ca",
+ "keyword": "psicoteràpia adults",
+ "h1_inventari": "PSICOTERAPIA ADULTOS",
+ "og_title": "Psicoteràpia Adults - Teràpia per a Adults al Prat",
+ "og_image": "/wp-content/uploads/2023/05/ansiedad-psicologo-en-el-prat.png",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes per a teràpies individuals"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "PSICOTERÀPIA ADULTS"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/06/Terapia-Individual-El-Melic-El-Prat-de-Llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "La Psicoteràpia"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La psicoteràpia és un espai on trobar solucions als teus problemes de parella, família, feina, emocionals, de relació, d'autovaloració, dols, angoixa, fills… És un espai íntim i segur on pots descobrir noves maneres de relacionar-te amb tu mateix i amb els qui t'envolten."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-psicologo-en-el-prat.png",
+      "alt": "ansietat-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/06/Terapia-en-adultos.png",
+      "alt": "Teràpia-en-adults"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia en adults Què és?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La nostra manera de fer la teràpia en adults forma part de les psicoteràpies humanistes i existencials que van néixer com una alternativa al psicoanàlisi d'una banda i als corrents conductuals de l'altra. Aquest moviment humanista-existencial ha estat considerat la «Tercera força de la psicologia«. <br><br> En aquesta tendència, la nostra mirada és la de la Teràpia Gestalt. <br><br> Entenem la teràpia per a adults com una trobada existencial entre dues persones, on com a terapeutes posem la nostra experiència i hi som presents al teu servei. <br><br> El nostre paper és acompanyar-te en el procés de descobrir les maneres més òptimes de viure la teva vida. Perquè puguis viure a l'aquí i ara: viure i sentir el present i la realitat, actuant d'acord amb ella, en lloc de guiar-te per pensaments, pors o suposicions. Per fer-te conscient: per adonar-te del que estàs vivint; has de ser conscient de com et sents, del que estàs fent, del que necessites; per canviar (si vols) el que tries, el que fas. <br> I també que pots acceptar el que ets: ser responsable dels teus propis actes, perquè puguis decidir sobre la teva pròpia vida."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis de la teràpia en adults"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "La Teràpia Gestalt és una psicoteràpia basada en la presa de consciència del que passa en el teu present i promou el prendre'n consciència i la responsabilitat perquè puguis veure i entendre el que està succeint i, d'aquesta manera, integrar-ho en la pròpia experiència de vida."
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Si el teu objectiu de venir a la teràpia és treballar un problema o un objectiu en particular, o iniciar un procés de creixement personal, entendre com et relaciones amb tu i amb el teu entorn produeix una integració de totes les tendències i inclinacions, subpersonalitats i veus internes."
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "En acceptar-los i donar-los l'espai, els integres en una vida ben orientada i valuosa."
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Amb la Teràpia Gestalt et vius més completament, i per tant els resultats obtinguts tendeixen a ser permanents i globals. Afecten tot el teu ésser i totes les àrees de la teva vida."
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Beneficios-de-la-terapia-en-adultos.png",
+      "alt": "Beneficis de la teràpia en adults"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A tots els adults que senten que un suport professional pot portar canvis a les seves vides."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La durada, la freqüència, els horaris i el preu de les sessions s'acorden amb el terapeuta al començament de la teràpia. Posa't en contacte amb nosaltres per saber quins terapeutes et poden acompanyar i les seves condicions de treball."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "psicoterapias/psicoterapia-adultos"
+}

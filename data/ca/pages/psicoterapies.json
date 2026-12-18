@@ -1,0 +1,426 @@
+{
+ "path": "ca/psicoterapies",
+ "wp_id": 16,
+ "title": "Psicoteràpies",
+ "published": "2023-05-21",
+ "modified": "2026-04-24",
+ "seo_title": "Psicoteràpia al Prat de Llobregat - L'Espiral",
+ "description": "Psicoteràpia al Prat de Llobregat. Consulta totes les nostres especialitats.",
+ "lang": "ca",
+ "keyword": "psicoteràpies",
+ "h1_inventari": "PSICOTERAPIAS",
+ "og_title": "Psicoteràpia al Prat de Llobregat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Terapia-individual-1.png",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "PSICOTERÀPIES"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/psicoterapia.png"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-individual-1.png",
+      "alt": "Teràpia individual 1",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia individual",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai individual per treballar dols, angoixa, autovaloració, feina, família, parella, fills…",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/psicoterapia-adultos/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-pareja.png",
+      "alt": "Teràpia de parella",
+      "href": "/psicoterapias/terapia-de-pareja-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia de parella",
+      "href": "/psicoterapias/terapia-de-pareja-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai on les parelles, amb l'ajuda del psicòleg i/o Terapeuta Gestalt, poden explorar els seus patrons de relació",
+      "href": "/psicoterapias/terapia-de-pareja-prat-llobregat/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/terapia-de-pareja-prat-llobregat/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-infantil.png",
+      "alt": "Teràpia infantil",
+      "href": "/psicoterapias/psicoterapia-infanti/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia infantil",
+      "href": "/psicoterapias/psicoterapia-infanti/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La nostra psicòloga infantil crea un espai de relació dirigit a construir un vincle segur amb l'infant per poder esbrinar problemàtiques",
+      "href": "/psicoterapias/psicoterapia-infanti/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/psicoterapia-infanti/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-para-adolescentes.png",
+      "alt": "Teràpia per a adolescents",
+      "href": "/psicoterapias/psicoterapia-adolescentes/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia per a adolescents",
+      "href": "/psicoterapias/psicoterapia-adolescentes/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai de relació i d'experimentació que parteix dels interessos i de la capacitat d'expressió del mateix jove, amb la finalitat de",
+      "href": "/psicoterapias/psicoterapia-adolescentes/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/psicoterapia-adolescentes/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-perinatal.png",
+      "alt": "Teràpia perinatal",
+      "href": "/psicoterapias/psicoterapia-perinatal/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Teràpia perinatal",
+      "href": "/psicoterapias/psicoterapia-perinatal/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La teràpia perinatal respon a l'exigència de trobar un espai de vinculació i contenció emocional tant en quant",
+      "href": "/psicoterapias/psicoterapia-perinatal/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/psicoterapia-perinatal/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-terapeuticos.png",
+      "alt": "Mindfulness terapèutic",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mindfulness terapèutic",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'Atenció o Consciència Plena [Mindfulness] ens permet optar a una millor capacitat de reacció davant els problemes que la vida",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La Psicoteràpia"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "«Conegui totes les teories. Dominï totes les tècniques, però en tocar una ànima humana sigui només una altra ànima humana»"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Carl Gustav Jung"
+     }
+    ]
+   ],
+   "bg": "2023/05/La-Psicoterapia.png"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Ansiedad.png",
+      "alt": "Ansietat",
+      "href": "/ansiedad/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Ansietat",
+      "href": "/ansiedad/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "T'acompanyem perquè l'ansietat no et limiti i puguis tornar a confiar en tu. T'ajudem a desenvolupar recursos psicològics, emocionals i corporals per sanar l'ansietat.",
+      "href": "/ansiedad/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/ansiedad/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-pareja.png",
+      "alt": "Teràpia de parella",
+      "href": "http://www.elmelic.com/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Maternitat i criança",
+      "href": "http://www.elmelic.com/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El Melic és l'espai que hem creat on poder atendre els problemes que durant la gestació i la criança poden aparèixer. Psicologia Infantil, Psicoteràpia Perinatal, etc.",
+      "href": "http://www.elmelic.com/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "http://www.elmelic.com/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-infantil.png",
+      "alt": "Teràpia infantil",
+      "href": "/servicios-mindfulness-el-prat/"
+     },
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Mindfulness",
+      "href": "/servicios-mindfulness-el-prat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Som especialistes en Atenció Plena [Mindfulness] per al creixement personal. Oferim tallers en grup, presencials i en línia, com a acompanyament individualitzat...",
+      "href": "/servicios-mindfulness-el-prat/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/servicios-mindfulness-el-prat/"
+     }
+    ]
+   ],
+   "head": [
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Som especialistes en :"
+    }
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "psicoterapias"
+}

@@ -1,0 +1,294 @@
+{
+ "path": "ca/psicoterapies/mindfulness-terapeutic",
+ "wp_id": 311,
+ "title": "Psicoterapeutes especialistes en Mindfulness al Prat",
+ "published": "2023-05-23",
+ "modified": "2024-01-15",
+ "seo_title": "Psicoterapeutes especialistes en Mindfulness al Prat - L'Espiral",
+ "description": "Psicoterapeutes experts en tècniques MINDFULNESS al Prat de Llobregat (Barcelona). Mindfulness terapèutic per millorar el teu dia a dia.",
+ "lang": "ca",
+ "keyword": "mindfulness terapèutic",
+ "h1_inventari": "MINDFULNESS TERAPÉUTICO",
+ "og_title": "Psicoterapeutes especialistes en Mindfulness al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicoterapeutes mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "MINDFULNESS TERAPÈUTIC"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Mindfulness terapèutic"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Entendre un problema o una preocupació és apropar-s'hi amb calma, amb claredat, i reconèixer com és. <br><br> En no voler afrontar el que ens passa ho convertim en alguna cosa fixa, separada de nosaltres i independent. Ens limita i ens fa patir. <br><br> Mindfulness és la pràctica de l'Atenció Plena i ens permet gestionar els problemes i les preocupacions amb calma i claredat."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-2-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-2-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Com funciona el Mindfulness terapèutic?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicoterapeutes especialistes en Mindfulness al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Practicar Mindfulness és apropar-nos a un espai de calma i claredat. Un espai on podem trobar solucions creatives per als problemes i les preocupacions tan aviat com apareguin. <br><br> Iniciar-se o aprofundir en la pràctica meditativa comporta enfrontar-se a dificultats, pors, monstres amagats a la consciència i la redefinició del nostre propi ésser. I fer-ho sol, de vegades, no és fàcil. <br><br> T'oferim un acompanyament [mentoria] en aquest viatge d'autoconeixement perquè el camí sigui profitós en la teva recerca de benestar. Ja sigui per abordar l'ansietat, la depressió, problemes de parella, d'autoestima, etc."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del Mindfulness"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Tècniques Mindfulness el Prat de Llobregat"
+       },
+       {
+        "t": "text",
+        "html": "<ul>\n<li>Superar els obstacles que la nostra ment ens mostra</li>\n<li>Sentir la companyia i el suport necessari per superar les nostres pors</li>\n<li>Aprofundir en la pràctica meditativa incorporant nous objectes d'Atenció</li>\n<li>Resoldre dubtes</li>\n<li>Consolidar la incorporació de nous coneixements i experiències</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-3-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Les tècniques mindfulness van dirigides a tots els adults que senten que un suport professional i la pràctica de la concentració i l'atenció pot portar canvis a les seves vides."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La durada, la freqüència, els horaris de les tècniques Mindfulness i el preu de les sessions s'acorden amb el terapeuta al començament de la teràpia mindfulness."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Posa't en contacte amb nosaltres per saber quins terapeutes et poden acompanyar i les seves condicions de treball."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "psicoterapias/mindfulness-terapeutico"
+}

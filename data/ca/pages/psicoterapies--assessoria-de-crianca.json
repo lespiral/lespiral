@@ -1,0 +1,255 @@
+{
+ "path": "ca/psicoterapies/assessoria-de-crianca",
+ "wp_id": 813,
+ "title": "Assessoria en Criança de 0 a 6 anys",
+ "published": "2023-05-25",
+ "modified": "2023-06-13",
+ "seo_title": "Assessoria en Criança de 0 a 6 anys - L'Espiral",
+ "description": "Assessoria en criança en nenes i nens de 0 a 6 anys. Assessoria de criança per a famílies amb infants amb problemes de son, alimentació, gelosia, agressivitat...",
+ "lang": "ca",
+ "keyword": "assessoria en criança",
+ "h1_inventari": "ASESORÍA DE CRIANZA",
+ "og_title": "Assessoria en Criança de 0 a 6 anys - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/asesoria-crianza-psicologos.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "De 0 a 6 anys"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "ASSESSORIA DE CRIANÇA"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/asesoria-crianza-psicologos.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Assessoria de Criança"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Els infants fins als 6 anys necessiten un treball conjunt del terapeuta amb els seus pares per descartar problemes de desenvolupament i revisar pautes familiars."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Com que és importantíssim el treball de recollida d'informacions sobre salut, desenvolupament i història infantil i familiar, prèviament a la recomanació de pautes o a alguna sessió d'observació, la primera sessió tindrà una durada d'1 hora i 30 minuts."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Eventuals sessions posteriors de seguiment tindran una durada d'1 hora."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/asesoria-crianza-psicologos.jpg",
+      "alt": "Assessoria Criança"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/asesoria-crianza-0-6.jpg",
+      "alt": "Psicòleg Assessoria Criança"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Què inclou aquest servei?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Assessoria de criança"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>Enviament de bibliografia per treballar pautes a casa.</li>\n<li>Enviament de fulls de registre de conducta per a l'observació de l'infant entre sessions.</li>\n<li>Recollida i estudi de vídeos (eventuals) sobre interaccions familiars diàries que es pot acordar enviar entre sessions.</li>\n<li>Enviament de vídeos amb exercicis que els pares podrien necessitar practicar a casa amb l'infant.</li>\n</ul>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "A qui va dirigida l'assessoria?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Assessoria de criança"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Assessoria de criança per a famílies amb infants amb problemes de son, alimentació, gelosia, agressivitat, regressions infantils, malestar emocional i relacional, adaptació, etc."
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/psicologo-crianza.jpg",
+      "alt": "Psicòleg Assessoria Criança"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "psicoterapias/asesoria-crianza"
+}

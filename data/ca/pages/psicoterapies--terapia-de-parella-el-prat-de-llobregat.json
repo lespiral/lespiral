@@ -1,0 +1,322 @@
+{
+ "path": "ca/psicoterapies/terapia-de-parella-el-prat-de-llobregat",
+ "wp_id": 282,
+ "title": "Teràpia de Parella al Prat de Llobregat",
+ "published": "2023-05-23",
+ "modified": "2024-07-16",
+ "seo_title": "Teràpia de Parella al Prat de Llobregat - L’Espiral",
+ "description": "Teràpia de Parella al Prat de Llobregat (Barcelona) Problemes de Parella? ✓ A L'Espiral som psicòlegs experts en teràpia de parella i teràpia sexual.",
+ "lang": "ca",
+ "keyword": "teràpia de parella",
+ "h1_inventari": "Terapia de pareja en el prat de llobregat",
+ "og_title": "Teràpia de Parella al Prat de Llobregat - L’Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Teràpia de parella al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "TERÀPIA DE PARELLA"
+     },
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/Terapia-de-pareja.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Teràpia de parella"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La teràpia de parella és un espai segur i íntim on les parelles poden explorar els seus patrons de relació i trobar maneres més saludables de gestionar les seves vides."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un dels objectius de la teràpia de parella al Prat de Llobregat és aconseguir que la parella sigui conscient del que fa per identificar i canviar els patrons (o pautes neuròtiques) en què ha caigut la relació."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Terapia-de-Parella-a-El-Melic-El-Prat-de-Llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-b-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Teràpia de parella"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Com funciona la teràpia de parella?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Teràpia de Parella al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A les sessions destacarem que la parella aprengui noves maneres de relacionar-se, comunicar-se, expressar-se i resoldre conflictes. <br><br> L'objectiu final és trobar les maneres adequades i crear les eines necessàries per viure una relació més saludable."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Quan és aconsellable fer teràpia de parella?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes de Parella al Prat"
+       },
+       {
+        "t": "text",
+        "html": "<p class=\"elementor-image-box-description\">Quan s'experimenten <b>una o més</b> de les situacions comunes que dificulten la relació de les parelles:</p>\n<ul>\n<li>Dificultats en la comunicació</li>\n<li>Adquisició d'hàbits que interfereixen amb la relació</li>\n<li>Lluites pel poder i el control, i la tendència a avançar cada membre de la parella en una direcció diferent en lloc de fer-ho conjuntament</li>\n<li>Gelosia</li>\n<li>Infidelitats</li>\n<li>Dificultats en l'expressió de l'afectivitat i la intimitat</li>\n<li>Relacions inapropiades amb les respectives famílies d'origen que no permeten la convivència de la parella</li>\n<li>Dificultat per respectar i acceptar que el fill o la filla s'ha unit a una altra persona formant la seva pròpia família</li>\n<li>Problemes sexuals</li>\n<li>Manca de compromís i vinculació en la relació</li>\n<li>Diferents tipus de violència</li>\n<li>Separacions recurrents</li>\n<li>Separació definitiva</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/terapia-pareja-el-prat.jpg",
+      "alt": "terapia-parella-el-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-b-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Teràpia de parella"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Beneficis de la teràpia de parella"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes de Parella al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>Generar un <b>canvi positiu</b> en la relació de parella</li>\n<li>Descobrir les <b>intervencions adequades</b> perquè la parella s'adoni de com està funcionant</li>\n<li>Descobrir quines opcions té la parella per <b>resoldre conflictes i experimentar experiències noves</b> i saludables en les seves maneres de relacionar-se</li>\n<li>La teràpia de parella permetrà que cada component de la parella es vegi a si mateix tal com realment és, i també veure com és la persona que té al costat, coneixent-la d'una manera <strong>més real i completa</strong></li>\n<li>Establir un tipus de contacte entre els membres de la parella que sigui <b>més saludable</b> per a tots dos</li>\n</ul>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A les parelles que sentin que un suport professional pot portar canvis positius a les seves vides. La teràpia de parella al Prat de Llobregat us ajudarà a sortir d'aquesta situació i a veure la vida en parella d'una altra manera més sana i"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La durada, la freqüència, els horaris i el preu de les sessions de teràpia de parella al Prat de Llobregat s'acorden amb el terapeuta al començament de la teràpia. <br><br> Posa't en contacte amb nosaltres per saber quins terapeutes et poden acompanyar i les seves condicions de treball."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h4",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h4",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h5"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "psicoterapias/terapia-de-pareja-prat-llobregat"
+}

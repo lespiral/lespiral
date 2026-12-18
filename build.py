@@ -290,8 +290,10 @@ for p in ca_pages:
 # ---------------------------------------------------------------- sessions del curs gratuït de 40 dies d'Atenció Plena
 # data/sessions/es/*.json (castellà, indexables) i data/sessions/ca/*.json (català, «noindex, nofollow»). Decidit el 18/12/2026:
 # cap enllaç visible des del web ni entre sessions; fora del mapa principal; mapa a part només amb les 40 adreces en castellà
-# (sitemap-atencion-plena-40-dias.xml, que no surt a sitemap_index.xml ni a robots.txt); sense hreflang ni pestanya ES | CA;
-# la correspondència castellà ↔ català es porta a Drive («13 Taula de correspondència ES-CA de les sessions»), no a data/ca/correspondencia.csv.
+# (sitemap-atencion-plena-40-dias.xml, que no surt a sitemap_index.xml ni a robots.txt); sense hreflang.
+# Pestanya ES | CA (decidit per l'Aleix el 18/12/2026 a les 15:21, després de la publicació): cada sessió enllaça la mateixa sessió en l'altre idioma;
+# les catalanes continuen «noindex, nofollow». La correspondència castellà ↔ català es porta a Drive («13 Taula de correspondència ES-CA de les sessions»),
+# no a data/ca/correspondencia.csv.
 SESS_ES_PREFIX, SESS_CA_PREFIX = "atencion-plena-40-dias/", "ca/atencio-plena-40-dies/"
 SESS_ROBOTS_CA = "noindex, nofollow"
 sessions_es, sessions_ca = [], []
@@ -326,6 +328,8 @@ if sessions_ca and {s["n"] for s in sessions_ca} != {s["n"] for s in sessions_es
     errors.append("sessions: el català i el castellà no tenen les mateixes sessions")
 for s in sessions_ca:
     s["html"] = ca_links(s["html"])
+_sess_es_by_n = {s["n"]: s["path"] for s in sessions_es}
+_sess_ca_by_n = {s["n"]: s["path"] for s in sessions_ca}
 
 
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
@@ -708,8 +712,10 @@ for s in sessions_es + sessions_ca:
     if not want(s["path"]):
         continue
     ca = s["lang"] == "ca"
+    # Pestanya ES | CA: només si la sessió té parella (les dues adreces van sempre juntes)
+    alt = {"current": s["lang"], "es": "/" + _sess_es_by_n[s["n"]] + "/", "ca": "/" + _sess_ca_by_n[s["n"]] + "/"} if s["n"] in _sess_es_by_n and s["n"] in _sess_ca_by_n else None
     out = render("sessio.html", s["path"], page=s, lang=s["lang"], page_title=s["title"], description=s["description"], og_type="article",
-                 og_image=s["og_image"], ld=None, **({"robots_meta": SESS_ROBOTS_CA, "chrome": CA_CHROME} if ca else {}))
+                 og_image=s["og_image"], ld=None, **({"alt_lang": alt} if alt else {}), **({"robots_meta": SESS_ROBOTS_CA, "chrome": CA_CHROME} if ca else {}))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara

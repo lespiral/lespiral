@@ -57,6 +57,10 @@ for f in sorted((ROOT / "data" / "ca").rglob("*.json")):
 # Pàgines en castellà que no són articles: la pestanya ES | CA hi surt només quan l'Aleix ho aprovi (build.py, ES_PAGE_TAB)
 ES_NOINDEX_ORIGINAL = {d["path"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "data" / "pages").rglob("*.json")) if "noindex" in (d.get("robots") or "")}  # ja eren noindex abans de la traducció (p. ex. personalitzar galetes); acordat amb l'Aleix 18/12/2026
 ES_PAGES = {json.loads(f.read_text(encoding="utf-8"))["path"] for f in (ROOT / "data" / "pages").rglob("*.json")}
+# Sessions del curs de 40 dies: la parella (pestanya ES | CA, 18/12/2026) es porta a data/sessions/{es,ca}/, per número de sessió
+_se = {json.loads(f.read_text(encoding="utf-8"))["n"]: json.loads(f.read_text(encoding="utf-8"))["path"] for f in (ROOT / "data" / "sessions" / "es").glob("*.json")}
+_sc = {json.loads(f.read_text(encoding="utf-8"))["n"]: json.loads(f.read_text(encoding="utf-8"))["path"] for f in (ROOT / "data" / "sessions" / "ca").glob("*.json")}
+SESS_PAIRS = {_sc[n]: _se[n] for n in _sc if n in _se}
 print(f"Traduccions a data/ca/: {len(pairs)}  ({'web publicada ' + LIVE if LIVE else 'docs/'})")
 
 # Mapes del web
@@ -141,7 +145,7 @@ for pg in pages:
             fail(f"{pg}: el botó {lang.upper()} porta a {href}, que no existeix (codi {c})")
     d = dict((l, h_) for l, h_ in links)
     es_path, ca_path = d.get("es", "").strip("/"), d.get("ca", "").strip("/")
-    if ca_path not in pairs or pairs[ca_path] != es_path:
+    if not ((ca_path in pairs and pairs[ca_path] == es_path) or SESS_PAIRS.get(ca_path) == es_path):
         fail(f"{pg}: la parella {es_path!r} ↔ {ca_path!r} no és a data/ca/")
 # i al revés: tota traducció té la pestanya a les dues pàgines
 for ca, es in pairs.items():

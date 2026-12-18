@@ -7,7 +7,7 @@
 
 Comprova (decisió del 18/12/2026, document 12):
  ES (/atencion-plena-40-dias/sesion-N-…/): existeix, lang="es", SENSE noindex, canònic a si mateixa, 1 H1, og:url/og:image absoluts i la miniatura existeix,
-    cap enllaç a una altra sessió ni a /ca/, botó de WhatsApp i de copiar.
+    cap enllaç a una altra sessió (només la pestanya ES | CA cap a la seva parella), botó de WhatsApp i de copiar.
  CA (/ca/atencio-plena-40-dies/sessio-N-…/): existeix, lang="ca", robots «noindex, nofollow», canònic a si mateixa, 1 H1, sense hreflang,
     cap enllaç a una altra sessió, el botó de cursos gratuïts porta a /atencio-plena-mindfulness/, i la miniatura és la mateixa que en castellà.
  Globals: el mapa a part només té les 40 adreces en castellà; cap sessió (ES ni CA) surt a sitemap_index, page-sitemap, post-sitemap ni robots.txt;
@@ -103,22 +103,31 @@ for lang, lst in (("es", es), ("ca", ca)):
         if re.search(r'hreflang', h):
             fail(f"{tag}: porta hreflang")
         hrefs = re.findall(r'href="([^"]*)"', h)
+        # Pestanya ES | CA (18/12/2026): només pot enllaçar la mateixa sessió en l'altre idioma; cap altra sessió
+        par = {"es": ca_urls[s["n"] - 1] if len(ca_urls) >= s["n"] else None, "ca": es_urls[s["n"] - 1] if len(es_urls) >= s["n"] else None}[lang]
+        ok_here = {url, BASE + url, par, (BASE + par) if par else None}
         for hr in hrefs:
             if "atencion-plena-40-dias/" in hr or "atencio-plena-40-dies/" in hr:
-                if hr.rstrip("/").endswith(s["path"].rstrip("/")) or hr.startswith(BASE + url) or hr == url:
-                    continue  # canònic / og:url / ell mateix
+                if hr in ok_here or hr.rstrip("/").endswith(s["path"].rstrip("/")):
+                    continue  # canònic / og:url / ell mateix / la parella de la pestanya
                 fail(f"{tag}: enllaç a una altra sessió: {hr}")
-        if lang == "es" and any(hr.startswith("/ca/") or "/ca/" in hr.split("lespiral.cat", 1)[-1][:4] for hr in hrefs):
-            fail(f"{tag}: el castellà enllaça una pàgina en català")
+        tab = re.search(r'<div class="langtab"[^>]*>(.*?)</div>', h, re.S)
+        if not tab:
+            fail(f"{tag}: falta la pestanya ES | CA")
+        else:
+            tl = re.findall(r'<a lang="(es|ca)" href="([^"]*)"([^>]*)>', tab.group(1))
+            want_tab = {"es": es_urls[s["n"] - 1], "ca": ca_urls[s["n"] - 1]}
+            if {l: href for l, href, _ in tl} != want_tab:
+                fail(f"{tag}: la pestanya no porta a la parella correcta: {tl}")
+            cur = [l for l, _, rest in tl if 'aria-current="true"' in rest]
+            if cur != [lang]:
+                fail(f"{tag}: idioma actiu de la pestanya incorrecte: {cur}")
         if 'id="share-wa"' not in h or 'id="share-copy"' not in h:
             fail(f"{tag}: falten els botons de compartir")
         if "/atencio-plena-mindfulness/" not in h:
             fail(f"{tag}: falta el botó cap als cursos gratuïts (/atencio-plena-mindfulness/)")
         if lang == "ca":
-            if any("/atencion-plena-40-dias/" in hr for hr in hrefs):
-                fail(f"{tag}: el català enllaça el castellà")
-            if 'class="lang' in h and "altlang" in h:
-                pass
+            pass
 
 # Mapa a part
 st, sm = get("/sitemap-atencion-plena-40-dias.xml")
@@ -169,4 +178,4 @@ if not LIVE:
 if fails:
     print(f"\n{len(fails)} problemes")
     sys.exit(1)
-print("\nTot correcte: 40 sessions en castellà (indexables) i 40 en català (noindex, nofollow); mapa a part amb 40 adreces; cap enllaç ni mapa ni robots.txt.")
+print("\nTot correcte: 40 sessions en castellà (indexables) i 40 en català (noindex, nofollow); pestanya ES | CA a cada parella; mapa a part amb 40 adreces; cap sessió a cap altre mapa ni robots.txt.")

@@ -1,0 +1,305 @@
+{
+ "path": "ca/comunicacio-amb-mi-i-amb-els-altres",
+ "wp_id": 938,
+ "title": "Comunicació amb mi i amb els altres",
+ "published": "2023-05-25",
+ "modified": "2024-07-16",
+ "seo_title": "Taller de Comunicació amb Mi i amb els Altres - L'Espiral",
+ "description": "Aprèn a comunicar-te i a relacionar-te amb els altres d'una manera més autèntica, real i saludable. Taller de comunicació i autoconeixement. Inscriu-t'hi!",
+ "lang": "ca",
+ "keyword": "comunicació,taller",
+ "h1_inventari": "Comunicación conmigo y con los demás",
+ "og_title": "Taller de Comunicació amb Mi i amb els Altres - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/comunicacion-01-psicologos-en-el-prat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Comunicació amb mi i amb els altres"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/comunicacion-01-psicologos-en-el-prat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Comunicació amb mi i amb els altres"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "És un taller pràctic i vivencial que utilitza les tècniques terapèutiques gestàltiques i corporals integratives per fer un treball d'autoconeixement en interacció grupal."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'objectiu d'aquest taller és reconèixer les fantasies sobre mi que he creat i m'he cregut, així com els conflictes interns que creen una barrera amb el món i condicionen la manera com em comunico i em relaciono amb els altres."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/comunicacion-01-psicologos-en-el-prat.jpg",
+      "alt": "comunicacio-01-psicolegs-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/comunicacion-02-psicologos-en-el-prat.jpg",
+      "alt": "comunicacio-02-psicolegs-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller Comunicació amb mi i amb els altres"
+     },
+     {
+      "t": "text",
+      "html": "<p>Hi ha problemes reals al món que puc afrontar només <b>quan tinc clar el que sento i el que vull fer</b>.</p>\n<p>Quan em trobo enmig d'un conflicte, m'identifico, d'una banda, amb els meus propis sentiments i desitjos, i, de l'altra, amb fantasies que entren en conflicte amb aquest \"adonar-me'n\": idees sobre \"com hauria de ser\", expectatives catastròfiques, pel que pensaran i/o faran els altres, etc.</p>\n<p>Aquestes fantasies <b>impedeixen que les meves comunicacions i activitats s'adrecin al món</b>.</p>\n<p>En la mesura que ho faig m'aïllo dels altres. La meva energia es divideix i entra en oposició, de manera que en queda molt poca disponible per afrontar el món real.</p>\n<p>Quan participo en conflictes externs abans d'haver resolt els conflictes amb mi mateix/a, només estic creant més conflictes, tant dins com fora de mi.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Taller Comunicació amb mi i amb els altres​"
+       },
+       {
+        "t": "text",
+        "html": "<p>Ampliar i potenciar les capacitats personals per <b>aprendre a comunicar-me i relacionar-me amb els altres d'una manera més autèntica, real i saludable</b>.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-b-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Teràpia de parella"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El nostre taller va dirigit a totes aquelles persones que vulguin aprofundir en el seu treball de creixement personal i que vulguin experimentar la vida des de les aportacions de la Gestalt i la teràpia corporal integrativa."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Montse Molina Vilaneuva: Llicenciada en Psicopedagogia. Màster en psicologia infantil i juvenil. Terapeuta Gestalt. Terapeuta Corporal Integrativa. Màster en conductes addictives - Model Minessota. Formació permanent de la Generalitat de Catalunya en Educació Emocional, Pedagogia Sistèmica i Ioga per a petits i grans."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "comunicacion-conmigo-y-con-los-demas"
+}

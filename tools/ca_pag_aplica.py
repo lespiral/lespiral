@@ -28,7 +28,7 @@ for fn in sys.argv[1:]:
     meta = dict(re.findall(r"^(\w+):\s*(.*)$", head, re.M))
     es_slug = meta["es"]
     slug = meta["slug"].strip()
-    if not (slug == "ca" or re.fullmatch(r"ca/[a-z0-9·-]+", slug)):
+    if not (slug == "ca" or re.fullmatch(r"ca(/[a-z0-9·-]+)+", slug)):
         sys.exit(f"{fn}: «slug» ha de ser «ca» o «ca/<nom>» (sense accents; {slug!r})")
     items = {}
     for blk in re.split(r"\n(?==== )", "===" + rest):
@@ -63,7 +63,7 @@ for fn in sys.argv[1:]:
     page["lang"] = "ca"
     page["canonical_wp"] = None
     page.pop("canonical_wp", None)
-    out = ROOT / "data" / "ca" / "pages" / (("inici" if slug == "ca" else slug.split("/", 1)[1]) + ".json")
+    out = ROOT / "data" / "ca" / "pages" / (("inici" if slug == "ca" else slug.split("/", 1)[1].replace("/", "--")) + ".json")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(page, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("ok", slug, "←", orig["path"] or "(portada)", f"({len(items)} textos)")

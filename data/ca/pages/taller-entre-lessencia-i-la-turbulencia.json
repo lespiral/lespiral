@@ -1,0 +1,305 @@
+{
+ "path": "ca/taller-entre-lessencia-i-la-turbulencia",
+ "wp_id": 914,
+ "title": "Taller “Entre l'essència i la turbulència”",
+ "published": "2023-05-25",
+ "modified": "2023-08-01",
+ "seo_title": "Taller \"Entre l'essència i la turbulència\" - L'Espiral",
+ "description": "Entre l'essència i la turbulència és un taller per desenvolupar l'autoestima, l'autoconeixement i la teva pròpia essència. Creixement personal al Prat de Llobregat.",
+ "lang": "ca",
+ "keyword": "essència",
+ "h1_inventari": "Entre la esencia y la turbulencia",
+ "og_title": "Taller \"Entre l'essència i la turbulència\" - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/Terapia-de-Parella-El-Melic-El-Prat-de-Llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Entre l'essència i la turbulència"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/Terapia-de-Parella-El-Melic-El-Prat-de-Llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Entre l'essència i la turbulència"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant eines de la teràpia Gestalt ens endinsem en un taller orientat a potenciar la pròpia essència, l'autoconeixement i el canvi personal."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Terapia-de-Parella-El-Melic-El-Prat-de-Llobregat.jpg",
+      "alt": "Terapia-de-Parella-El-Melic-El-Prat-de-Llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/introduccion-terapia-gestalt-2-psicologo-en-el-prat-1-1.jpg",
+      "alt": "introduccio-terapia-gestalt-2-psicoleg-al-prat-1"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Entre l'essència i la turbulència​"
+     },
+     {
+      "t": "text",
+      "html": "<p>Les bases de la Gestalt són l'aquí i l'ara, l'obvi i la presa de consciència, <b>adonar-nos del que fem realment a les nostres vides, com ho fem i què és el que volem o necessitem i com ho podem aconseguir</b>.</p>\n<p>Així mateix ens introduirem de manera pràctica i participativa en un procés de Coaching per identificar les nostres motivacions i millorar la nostra situació personal.</p>\n<p>Aprofitant l'energia i la sinergia que es crea en un grup de treball que comparteix coneixements i experiències que ens fan créixer.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Entre l'essència i la turbulència​"
+       },
+       {
+        "t": "text",
+        "html": "<p>Millora de l'<b>autoestima i l'acceptació personal</b>, passant per un procés d'autoconeixement i adquirint eines i recursos personals per desenvolupar les pròpies habilitats, talents i capacitats i posar-les en pràctica d'una manera més conscient.</p>\n<p>Recerca de la pròpia motivació, <b>força, seguretat i confiança per encarar un procés de canvi</b> a partir de l'elaboració d'objectius tant personals com professionals que propiciïn aquest canvi.<br />Ruptura dels possibles bloquejos que impedeixen el propi desenvolupament vital per trobar camins alternatius que aportin més llum i benestar; <b>adaptació amb èxit a la situació d'incertesa pròpia de la societat i del món laboral actuals</b>.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/soltar-03-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "deixar-anar-03-psicoleg-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El taller \"Entre l'essència i la turbulència\" va dirigit a persones interessades en el creixement personal que vulguin aprendre a afrontar processos d'autoconeixement, millorar la seva autoestima i gestionar el seu propi canvi."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Persones en situació de bloqueig o en un moment de desorientació personal o professional o en un procés de canvi o impàs."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Anna Ortiz Termes: Psicòloga. Terapeuta Gestalt. Formadora en diversos tallers en relació amb les competències personals i la gestió emocional. Acompanyant i tallerista en addicció a les pantalles en adolescents i les seves famílies. Formada en Practitioner P.N.L i Coaching per a terapeutes Gestalt. Professora de Kundalini Ioga."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "taller-entre-esencia-turbulencia"
+}

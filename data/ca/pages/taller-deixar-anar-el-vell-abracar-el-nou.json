@@ -1,0 +1,299 @@
+{
+ "path": "ca/taller-deixar-anar-el-vell-abracar-el-nou",
+ "wp_id": 874,
+ "title": "Taller Deixar anar el vell i abraçar el nou",
+ "published": "2023-05-25",
+ "modified": "2024-07-16",
+ "seo_title": "Taller Deixar anar el vell i abraçar el nou - L'Espiral",
+ "description": "Taller pràctic i vivencial «Deixar anar el vell i abraçar el nou» al Prat de Llobregat: autoconeixement en grup amb tècniques gestàltiques i corporals.",
+ "ld_description": "Taller al Prat de Llobregat",
+ "lang": "ca",
+ "h1_inventari": "Soltar lo viejo y abrazar lo nuevo",
+ "og_title": "Taller Deixar anar el vell i abraçar el nou - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/soltar-03-psicologo-el-prat-de-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Deixar anar el vell i abraçar el nou"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/soltar-03-psicologo-el-prat-de-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Deixar anar el vell i abraçar el nou"
+     },
+     {
+      "t": "text",
+      "html": "<p><span class=\"tlid-translation translation\" lang=\"ca\">«<strong>Deixar anar el vell i abraçar el nou</strong>» és un taller pràctic i vivencial que utilitza les tècniques terapèutiques gestàltiques i corporals integratives per fer un treball d'autoconeixement en interacció grupal.</span></p>\n<p><span class=\"tlid-translation translation\" lang=\"ca\">L'objectiu d'aquest taller és <strong>reconèixer les nostres vinculacions</strong> amb persones, llocs i coses que ens distancien de nosaltres, així com les nostres resistències per <strong>endinsar-nos en llocs desconeguts i segurament més saludables</strong>.</span></p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/soltar-03-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "deixar-anar-03-psicoleg-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/soltar-01-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "deixar-anar-01-psicoleg-el-prat-de-llobregat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller \"Deixar Anar El Vell i Abraçar El Nou\""
+     },
+     {
+      "t": "text",
+      "html": "<p>L'ésser humà es lliga més al \"dolent conegut que al bo per conèixer\".</p>\n<p>Per què? Perquè som éssers multicomplexos, perquè som biologia, records, pors, resistències, mecanismes d'evitació i tot plegat funcionant en automàtic.</p>\n<p><b>Per abraçar el nou, cal estar disposat a acceptar el que és incòmode</b>.</p>\n<p>Som éssers complets.</p>\n<p>No es pot jugar la partida de la vida posant condicions com quan érem nens.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Taller \"Deixar Anar El Vell i Abraçar El Nou\""
+       },
+       {
+        "t": "text",
+        "html": "<p>Ampliar i potenciar les capacitats personals per <b>travessar les nostres pors</b> i atrevir-nos a deixar anar el que ens limita i endinsar-nos en llocs \"desconeguts\" que ens obren <b>noves possibilitats d'expansió personal.</b></p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/soltar-02-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "deixar-anar-02-psicoleg-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A totes aquelles persones que vulguin aprofundir en el seu treball de creixement personal i que vulguin experimentar la vida des de les aportacions de la gestalt i la teràpia corporal integrativa."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Montse Molina Vilaneuva: Llicenciada en Psicopedagogia. Màster en psicologia infantil i juvenil. Terapeuta Gestalt. Terapeuta Corporal Integrativa. Màster en conductes addictives - Model Minessota. Formació permanent de la Generalitat de Catalunya en Educació Emocional, Pedagogia Sistèmica i Ioga per a petits i grans."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "taller-soltar-viejo-abrazar-nuevo"
+}

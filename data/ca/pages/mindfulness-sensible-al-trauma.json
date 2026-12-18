@@ -1,0 +1,328 @@
+{
+ "path": "ca/mindfulness-sensible-al-trauma",
+ "wp_id": 3377,
+ "title": "Mindfulness Sensible al Trauma",
+ "published": "2026-10-29",
+ "modified": "2026-10-29",
+ "seo_title": "Mindfulness Sensible al Trauma - L'Espiral",
+ "ld_title": "Mindfulness Sensible al Trauma - L'Espiral",
+ "description": "Mindfulness sensible al trauma amb els psicòlegs i terapeutes de L'Espiral, al Prat de Llobregat. Més informació a mindfulnesssensiblealtrauma.com.",
+ "ld_description": "MINDFULNESS SENSIBLE AL TRAUMA",
+ "lang": "ca",
+ "h1_inventari": "Midfulness Sensible al Trauma",
+ "og_title": "Mindfulness Sensible al Trauma - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/mindfulness-el-prat-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i terapeutes experts en trauma"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "MINDFULNESS SENSIBLE AL TRAUMA"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt experts en Mindfulness Sensible al Trauma"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/mindfulness-el-prat-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mindfulness"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Hem creat un espai on podràs trobar tot allò relacionat amb les tècniques Mindfulness."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "T'oferim recursos psicològics, físics i emocionals amb els quals podràs viure una vida més sana i equilibrada."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mindfulness-el-prat-llobregat.jpg",
+      "alt": "mindfulness-el-prat-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-Yoga-Psique.jpg",
+      "alt": "Mindfulness, Ioga & Psique",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mindfulness, Ioga & Psique",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Sessions en grup on, mitjançant una Atenció Plena al cos, a la respiració, a les postures i moviments que fem durant la pràctica de l'Ioga, anirem descobrint i actualitzant la nostra psique, les nostres capacitats d'estar al món.",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/sesiones-grupo-yoga-el-prat-llobregat/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/taller-elimina-pensamientos-negativos.jpg",
+      "alt": "taller-elimina-pensaments-negatius",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Alliberar-se de Creences i Patrons de Pensament Negatius",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Curs presencial i/o en línia on aprendràs a observar i adonar-te de quines són les teves creences limitants i que et permetrà assaborir la llibertat que és possible quan deixes anar aquestes creences.",
+      "href": "/curso-librarse-malos-pensamientos/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/curso-librarse-malos-pensamientos/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mindfulness-grupo-prat-llobregat.jpg",
+      "alt": "mindfulness-grup-prat-llobregat",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Grup regular de Mindfulness",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un grup presencial i/o en línia per a aquelles persones que volen començar en la pràctica del Mindfulness, així com per a aquelles persones que ja el practiquen habitualment.",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mindfulness Terapèutic",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai on podem trobar solucions creatives per als problemes i les preocupacions tan aviat com apareguin. T'oferim un acompanyament personalitzat en aquest viatge d'autoconeixement. Ja sigui per abordar l'ansietat, la depressió, problemes de parella, d'autoestima, etc.",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/psicoterapias/mindfulness-terapeutico/"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sesiones-autoestima-empatia-1536x1024-1.jpg",
+      "alt": "sessions-autoestima-empatia-1536x1024",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Sessions d'autoestima, compassió i empatia amb Mindfulness",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant pràctiques formals i informals de Mindfulness afavorim el cultiu d'una actitud amorosa i de compassió cap a un mateix i cap als altres. Des de l'estudi i l'observació de les pròpies experiències, els participants aprofundiran i interioritzaran el coneixement i la comprensió de l'actitud meditativa i l'empatia.",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     },
+     {
+      "t": "btn",
+      "text": "Més informació",
+      "href": "/sesiones-autoestima-compasion-empatia/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "show_title": true,
+ "project_link": {
+  "text": "Més informació al web de Mindfulness Sensible al Trauma",
+  "href": "https://mindfulnesssensiblealtrauma.com/",
+  "label": "mindfulnesssensiblealtrauma.com"
+ },
+ "es": "midfulness-sensible-al-trauma"
+}

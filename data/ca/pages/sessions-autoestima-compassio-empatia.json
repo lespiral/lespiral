@@ -1,0 +1,316 @@
+{
+ "path": "ca/sessions-autoestima-compassio-empatia",
+ "wp_id": 512,
+ "title": "Sessions d'autoestima, compassió i empatia",
+ "published": "2023-05-24",
+ "modified": "2023-08-01",
+ "seo_title": "Sessions d'autoestima, compassió i empatia - L'Espiral",
+ "description": "Sessions d'autoestima, compassió i empatia a L'Espiral. Millora l'actitud cap a tu mateix i cap als altres amb les nostres Sessions al Prat de Llobregat.",
+ "lang": "ca",
+ "keyword": "autoestima,empatia",
+ "h1_inventari": "SESIONES DE AUTOESTIMA, COMPASIÓN Y EMPATÍA.",
+ "og_title": "Sessions d'autoestima, compassió i empatia - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/sesiones-autoestima-empatia.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Curs a L'espiral"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "SESSIONS D'AUTOESTIMA, COMPASSIÓ I EMPATIA."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/sesiones-autoestima-empatia.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Sessions d'autoestima, compassió i empatia."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'autocompassió és el començament de tota sanació emocional, mental i espiritual."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Poder sentir compassió envers totes i cadascuna de les nostres experiències internes fa que augmenti la nostra autoestima i l'empatia cap als altres."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "En aquestes sessions reconeixerem, acceptarem, investigarem i cuidarem les nostres vivències per poder viure una vida més amorosa amb nosaltres mateixos i amb el món que ens envolta."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Tot i que cadascun de nosaltres té la capacitat per a l'amor i la compassió, és mitjançant la pràctica intencional que desenvolupem un cor veritablement savi i afectuós."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sesiones-autoestima-empatia.jpg",
+      "alt": "sessions-autoestima-empatia"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sesiones-compasion.jpg",
+      "alt": "sessions-compassio"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteixen les sessions?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Sessions d'autoestima, compassió i empatia.​"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant pràctiques formals i informals de Mindfulness afavorim el cultiu d'una actitud amorosa i de compassió cap a un mateix i cap als altres. <br><br> Des de l'estudi i l'observació de les pròpies experiències, els participants aprofundiran i interioritzaran el coneixement i la comprensió de l'actitud meditativa i l'empatia. <br><br> Les sessions permeten familiaritzar-se amb l'experiència de la compassió i establir l'hàbit de la compassió a la vida."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis de les sessions"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Sessions d'autoestima, compassió i empatia.​"
+       },
+       {
+        "t": "text",
+        "html": "<ul>\n<li>Desenvolupar <strong>actitud amorosa </strong>(cap a nosaltres i cap al nostre entorn, capacitat d'empatia).</li>\n<li>Fomentar les <strong>pràctiques compassives </strong>(generar hàbits compassius cap a nosaltres i cap al nostre entorn, acció activa i conscient).</li>\n<li><strong>Millora de relacions intra i extrapersonal </strong>(capacitat d'escolta interna i externa, de valoració sense judicis i millora d'habilitats d'intel·ligència emocional i social).</li>\n<li>Afluixar el control de l'autocrítica crònica.</li>\n<li>Alleujar el sofriment d'emocions com la por, la vergonya o la ira.</li>\n<li>Curar patrons nocius i reactius</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sesiones-autoestima-el-prat.jpg",
+      "alt": "sessions-autoestima-el-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Se'n poden beneficiar totes aquelles persones que considerin que una actitud més amorosa cap a si mateixes i cap als altres milloraria la seva vida. Persones que vulguin millorar la seva autoestima i autoconeixement."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus actualitzats."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica)."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "sesiones-autoestima-compasion-empatia"
+}

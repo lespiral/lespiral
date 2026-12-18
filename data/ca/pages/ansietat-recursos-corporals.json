@@ -1,0 +1,334 @@
+{
+ "path": "ca/ansietat-recursos-corporals",
+ "wp_id": 459,
+ "title": "Ansietat, recursos corporals",
+ "published": "2023-05-24",
+ "modified": "2026-10-21",
+ "seo_title": "Ansietat, recursos corporals - L'Espiral",
+ "description": "Taller de 8 hores amb recursos corporals per a l'ansietat: ioga, katsugen, moviment espontani i patrons respiratoris emocionals. Al Prat de Llobregat.",
+ "ld_description": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat",
+ "lang": "ca",
+ "h1_inventari": "RECURSOS CORPORALES PARA LA ANSIEDAD",
+ "og_title": "Ansietat, recursos corporals - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/ansiedad-psicologo-en-el-prat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "RECURSOS CORPORALS PER A L'ANSIETAT"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/ansiedad-psicologo-en-el-prat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "h2",
+           "html": "Ansietat? Som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Ansietat: truca'ns o envia'ns un WhatsApp"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Recursos Corporals per a l'Ansietat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller de 8 hores on aprendrem a manejar l'ansietat a través de pràctiques com el Ioga, el Katsugen o el Moviment Espontani, així com dels últims descobriments en la gestió de les emocions: els ‘Patrons Respiratoris Emocionals‘"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-psicologo-en-el-prat.jpg",
+      "alt": "ansietat-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-3-psicologo-en-el-prat-1.jpg",
+      "alt": "ansietat-3-psicoleg-al-prat (1)"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Què és aquest taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un espai de cos, moviment i meditació per alliberar-te dels patrons físics, emocionals i respiratoris que et generen ansietat. <br><br> Un taller de 8 hores on connectaràs amb el teu cos i el seu potencial de sanació a través dels ‘Patrons Respiratoris Emocionals‘"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "En què consisteix aquest taller?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+       },
+       {
+        "t": "text",
+        "html": "<p>Mitjançant el <b>treball amb el cos, la respiració i la presa de consciència</b>, desenvoluparàs una sèrie de moviments, respiracions i meditacions que t'ajudaran a <b>gestionar millor l'ansietat i l'estrès</b>.</p>\n<p>A través de l'exploració del cos aprendràs com <b>integrar a la vida diària tot el potencial que s'hi amaga</b> i integraràs una experiència que et permetrà gestionar adequadament les teves respostes emocionals.</p>\n<p>Et mouràs, respiraràs, meditaràs i tindràs l'oportunitat de <b>conèixer millor el teu cos</b>, les teves emocions i la teva manera de gestionar la vida.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sanar-la-ansiedad.jpg",
+      "alt": "sanar l'ansietat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Beneficis"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>Més <b>control voluntari de les respostes físiques</b> davant l'ansietat.</li>\n<li>Foment de pràctiques d'atenció conscient al cos i als pensaments que permetran una <b>gestió emocional més òptima</b>.</li>\n<li>Millora de la <b>capacitat física i respiratòria</b>.</li>\n<li>Augment de la sensació de <b>seguretat, confiança i autoestima</b>.</li>\n</ul>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Se'n poden beneficiar totes aquelles persones que pateixen ansietat o estrès."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Persones que vulguin millorar la seva autoestima i confiança."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort: Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica)."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h2",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "ansiedad-recursos-corporales"
+}

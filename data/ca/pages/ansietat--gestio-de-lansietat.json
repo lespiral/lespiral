@@ -1,0 +1,340 @@
+{
+ "path": "ca/ansietat/gestio-de-lansietat",
+ "wp_id": 456,
+ "title": "Gestió de l'Ansietat",
+ "published": "2023-05-24",
+ "modified": "2024-07-16",
+ "seo_title": "Gestió de l'Ansietat al Prat de Llobregat",
+ "description": "Terapeutes especialitzats en gestió de l'ansietat al Prat de Llobregat.",
+ "lang": "ca",
+ "keyword": "gestió ansietat",
+ "h1_inventari": "GESTIÓN DE LA ANSIEDAD",
+ "og_title": "Gestió de l'Ansietat al Prat de Llobregat",
+ "og_image": "/wp-content/uploads/2023/05/ansiedad-psicologo-en-el-prat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i terapeutes gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "GESTIÓ DE L'ANSIETAT"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/ansiedad-psicologo-en-el-prat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Gestió de l'Ansietat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Un taller on aprendre a identificar clarament què ens passa quan ens posem ansiosos."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "10 sessions per poder trobar alternatives més saludables en el nostre dia a dia."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-psicologo-en-el-prat.jpg",
+      "alt": "ansietat-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-4-psicologo-en-el-prat.jpg",
+      "alt": "ansietat-4-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Què és l'ansietat?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'Ansietat no és un monstre que ens ve a veure. És una resposta que generem davant del que la vida ens proposa. <br><br> És una manera determinada de pensar, de respirar, de col·locar el cos, d'emocionar-nos, que ens angoixa. <br><br> Els pensaments o creences pertorbadores que generen ansietat capten tota la nostra atenció, ens fan perdre la calma i la serenitat i ens impedeixen veure clarament les opcions de benestar que ens ofereixen els nostres propis recursos i el món que ens envolta."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "En què consisteix aquest taller?"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Aprendrem a identificar clarament què ens passa quan ens posem ansiosos; per poder trobar alternatives més saludables en el nostre dia a dia. <br><br> Aprendrem com generem la nostra ansietat i com podem deixar de posar-nos ansiosos. <br><br> Farem dinàmiques i practicarem tècniques que ens poden ajudar a gestionar millor el nostre dia a dia. <br><br> Mitjançant diverses dinàmiques d'autoexploració com visualitzacions, meditacions, treball corporal, respiracions, el Mindfulness i l'acompanyament de la Psicoteràpia Gestalt, generarem un espai on poder trobar solucions creatives per gestionar i millorar el nostre estat d'ansietat."
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/sanar-la-ansiedad.jpg",
+      "alt": "sanar l'ansietat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Beneficis"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat"
+     },
+     {
+      "t": "text",
+      "html": "<ul>\n<li>Reduir els nivells d'estrès.</li>\n<li>Descobrir els tipus de respostes que generen ansietat existencial, ansietat fisiològica, ansietat disfuncional, situacions d'incertesa, autoexigència i la gestió de les emocions.</li>\n<li>Ampliació de la confiança i la seguretat en un mateix i en l'entorn.</li>\n<li>Adquisició de nous patrons respiratoris i corporals per prevenir l'angoixa o els atacs de pànic.</li>\n<li>Capacitat d'autoexploració i valoració dels propis recursos.</li>\n</ul>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A les persones que se sentin angoixades, ansioses, estressades o autoexigides en major o menor mesura."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A familiars i amics de persones que pateixin algun trastorn ansiós i vulguin comprendre una mica millor què poden estar vivint els seus éssers estimats."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort: Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica)."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "ansiedad/gestion-de-la-ansiedad-3"
+}

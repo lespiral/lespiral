@@ -1,0 +1,300 @@
+{
+ "path": "ca/taller-els-4-elements-cos-i-consciencia",
+ "wp_id": 889,
+ "title": "Taller “Els 4 Elements: Cos i Consciència”",
+ "published": "2023-05-25",
+ "modified": "2023-08-01",
+ "seo_title": "Taller \"Els 4 Elements: Cos i Consciència\" - L'Espiral",
+ "description": "Taller amb molt bones energies! Treballem els txakres mitjançant Teràpia Gestalt combinada amb Kundalini Ioga. Harmonitza i connecta amb la teva energia.",
+ "lang": "ca",
+ "keyword": "taller",
+ "h1_inventari": "Los 4 elementos: cuerpo y conciencia",
+ "og_title": "Taller \"Els 4 Elements: Cos i Consciència\" - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/soltar-02-psicologo-el-prat-de-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "Els 4 elements: cos i consciència"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/soltar-02-psicologo-el-prat-de-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Els 4 elements: cos i consciència"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La presa de contacte amb el cos, amb els sentits, les sensacions, … la presa de consciència de les emocions que ens envaeixen a cada moment, els estats d'ànim, em permeten establir un diàleg permanent amb mi mateix, em permeten escoltar-me i aprendre a reconèixer i a respectar els meus desitjos i necessitats."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/soltar-02-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "deixar-anar-02-psicoleg-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
+      "alt": "Mindfulness-psicoleg-al-prat-1"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller Els 4 Elements: Cos i Consciència"
+     },
+     {
+      "t": "text",
+      "html": "<p>En aquests tallers es combina el <a href=\"https://es.wikipedia.org/wiki/Kundalini_yoga\" target=\"_blank\" rel=\"noopener\">Kundalini Ioga</a> i dinàmiques de teràpia Gestalt per treballar els quatre primers txakres o centres d'energia associats als quatre elements de la natura.</p>\n<p>Terra-1r txakra: Arrel física, <b>instint, seguretat i confiança</b>.<br />Aigua- 2n txakra: Centre de moviment, <b>plaer i creativitat</b>.<br />Foc-3r txakra: Identitat, <b>voluntat i vitalitat</b>.<br />Aire-4t txakra: <b>harmonia i amor</b>.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Taller Els 4 Elements: Cos i Consciència"
+       },
+       {
+        "t": "text",
+        "html": "<p>Connectar amb l'energia de cada element per reconèixer-lo en nosaltres.</p>\n<p>Desbloquejar i alliberar possibles estancaments als centres energètics del nostre cos.</p>\n<p>Prendre consciència de com vivim els aspectes i les emocions associats a cada txakra.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/ansiedad-2-psicologo-en-el-prat-1.jpg",
+      "alt": "ansietat-2-psicoleg-al-prat (1)"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A aquelles persones que vulguin treballar des del cos a través de l'ioga i la Gestalt, per obrir i harmonitzar els centres d'energia."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Anna Ortiz Termes: Psicòloga. Terapeuta Gestalt. Formadora en diversos tallers en relació amb les competències personals i la gestió emocional. Acompanyant i tallerista en addicció a les pantalles en adolescents i les seves famílies. Formada en Practitioner P.N.L i Coaching per a terapeutes Gestalt. Professora de Kundalini Ioga."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "taller-4-elementos-gestalt-kundalini-yoga"
+}

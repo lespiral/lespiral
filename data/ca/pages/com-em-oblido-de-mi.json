@@ -1,0 +1,305 @@
+{
+ "path": "ca/com-em-oblido-de-mi",
+ "wp_id": 930,
+ "title": "Com m'oblido de mi",
+ "published": "2023-05-25",
+ "modified": "2024-07-16",
+ "seo_title": "Taller per millorar la teva autoestima: Com m'oblido de mi?",
+ "description": "Com m'oblido de mi? És un taller per millorar la teva autoestima i la capacitat de cuidar-nos a nosaltres mateixos. Creixement personal al Prat de Llobregat.",
+ "lang": "ca",
+ "keyword": "autoestima,taller",
+ "h1_inventari": "¿CÓMO ME OLVIDO DE MÍ?",
+ "og_title": "Taller per millorar la teva autoestima: Com m'oblido de mi?",
+ "og_image": "/wp-content/uploads/2023/05/mascares-04-psicologos-el-prat-de-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "COM M'OBLIDO DE MI?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/mascares-04-psicologos-el-prat-de-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626627124",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Com m'oblido de mi?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller pràctic i vivencial que utilitza les tècniques terapèutiques gestàltiques i corporals integratives per fer un treball d'autoconeixement en interacció grupal."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'objectiu d'aquest taller és reconèixer les maneres com m'he anat distanciant de mi i aquelles que em permetran tornar a connectar amb mi i cuidar-me. Un taller d'autoestima i creixement personal al Prat de Llobregat."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mascares-04-psicologos-el-prat-de-llobregat.jpg",
+      "alt": "mascares-04-psicolegs-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/articulo-el-proceso-de-sanacion-psicologo-en-el-prat.jpg",
+      "alt": "article-el-proces-de-sanacio-psicoleg-al-prat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller Com M'oblido de Mi"
+     },
+     {
+      "t": "text",
+      "html": "<p><b>Oblit</b>: Fa referència a perdre o privar de la memòria o del record alguna cosa en particular, a descuidar-la o ignorar-la; deixar de tenir algun afecte o estima a algú o a alguna cosa, no tenir-ho en compte.</p>\n<p><b>MI</b>: Pronom personal referent a la persona que parla o escriu.</p>\n<p>El \"ME\" va eclipsar el \"MI\": <b>vam ser educats a no ser egoistes i això ha provocat que en molts casos i de moltes maneres ens descuidem</b> i deixem de tractar-nos bé.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Taller Com M'oblido de Mi"
+       },
+       {
+        "t": "text",
+        "html": "<p>Ampliar i potenciar les capacitats personals per <b>millorar la nostra autoestima i la capacitat de cuidar-nos a nosaltres mateixos/es</b>.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
+      "alt": "Mindfulness-3-psicoleg-al-prat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A totes aquelles persones que vulguin aprofundir en el seu treball de creixement personal i que vulguin experimentar la vida des de les aportacions de la Gestalt i la teràpia corporal integrativa."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus d'aquest taller d'autoestima i creixement personal."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Montse Molina Vilaneuva: Llicenciada en Psicopedagogia. Màster en psicologia infantil i juvenil. Terapeuta Gestalt. Terapeuta Corporal Integrativa. Màster en conductes addictives - Model Minessota. Formació permanent de la Generalitat de Catalunya en Educació Emocional, Pedagogia Sistèmica i Ioga per a petits i grans."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "como-me-olvido-de-mi"
+}

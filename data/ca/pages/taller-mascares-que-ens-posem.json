@@ -1,0 +1,300 @@
+{
+ "path": "ca/taller-mascares-que-ens-posem",
+ "wp_id": 901,
+ "title": "Màscares que ens posem per sortir al món",
+ "published": "2023-05-25",
+ "modified": "2026-04-24",
+ "seo_title": "Taller «Màscares que ens posem» al Prat - L'Espiral",
+ "ld_title": "Taller \"Màscares que ens posem per sortir al món\" - Espiral.cat",
+ "description": "Taller terapèutic per conèixer-nos a nosaltres mateixos i reconèixer els autoenganys. Inscriu-te al nostre taller al Prat de Llobregat. Treu-te la màscara!",
+ "lang": "ca",
+ "keyword": "màscares",
+ "h1_inventari": "MÁSCARAS QUE NOS PONEMOS PARA SALIR AL MUNDO",
+ "og_title": "Taller «Màscares que ens posem» al Prat - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/mascares-01-psicologos-el-prat-de-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "MÀSCARES QUE ENS POSEM PER SORTIR AL MÓN"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/mascares-01-psicologos-el-prat-de-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Si necessites ajuda som al teu costat."
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626 62 71 24",
+          "href": "tel:626 62 71 24",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Màscares que ens posem per sortir al món"
+     },
+     {
+      "t": "text",
+      "html": "<p><span class=\"tlid-translation translation\" lang=\"ca\">«<strong>Màscares que ens posem per sortir al món</strong>» és un taller pràctic i vivencial que utilitza les tècniques gestàltiques i corporals integratives per fer <strong>un treball d'autoconeixement en interacció grupal</strong>.</span></p>\n<p><span class=\"tlid-translation translation\" lang=\"ca\">L'objectiu d'aquest taller és <strong>reconèixer els autoenganys que fem servir per no estar en contacte real</strong> amb nosaltres ni amb la vida.</span></p>\n<p><span class=\"tlid-translation translation\" lang=\"ca\">Experimentarem altres llocs que també formen part de nosaltres.</span></p>"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mascares-01-psicologos-el-prat-de-llobregat.jpg",
+      "alt": "mascares-01-psicolegs-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mascares-02-psicologos-el-prat-de-llobregat.jpg",
+      "alt": "mascares-02-psicolegs-el-prat-de-llobregat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "En què consisteix el taller?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Taller màscares que ens posem per sortir al món"
+     },
+     {
+      "t": "text",
+      "html": "<p>La paraula \"personatge\" s'associa al paper que representa un actor a l'escenari.</p>\n<p>Així, <b>a cada situació social l'individu representa \"personatges\"</b> diferents; fa servir diferents màscares: és amable i somriu com un \"nen bo\"; és agressiu amb qui li xiscla al trànsit; actua amb indiferència en alguns contextos o intenta passar desapercebut en uns altres...</p>\n<p>Així, <b>la màscara serveix per cobrir la vida íntima de l'individu</b> davant dels altres i, tanmateix, li permet adaptar-se a l'entorn en els termes que més li convenen.</p>\n<p>Per això, cal sacrificar molts factors humans individuals (instints, maneres de pensar i sentir) a favor de la \"imatge ideal\" que l'individu necessita reflectir.</p>\n<p>En la seva millor expressió, la màscara constitueix la \"bona impressió\" que tots volem donar al col·lectiu.</p>\n<p>En la seva pitjor manifestació pot arribar a confondre's amb nosaltres mateixos/es, és a dir, <b>moltes vegades arribem a creure que realment som el que pretenem ser o el que els altres esperen que siguem</b>, generant conflictes i contradiccions internes.</p>"
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Beneficis del taller"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Taller màscares que ens posem per sortir al món"
+       },
+       {
+        "t": "text",
+        "html": "<p>Ampliar i potenciar les capacitats personals per experimentar <b>un contacte més real amb nosaltres i amb la vida</b>.</p>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mascares-03-psicologos-el-prat-de-llobregat.jpg",
+      "alt": "mascares-03-psicolegs-el-prat-de-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "A totes aquelles persones que vulguin aprofundir en el seu treball de creixement personal i que vulguin experimentar la vida des de les aportacions de la gestalt i la teràpia corporal integrativa."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus del proper taller."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Montse Molina Vilaneuva: Llicenciada en Psicopedagogia. Màster en psicologia infantil i juvenil. Terapeuta Gestalt. Terapeuta Corporal Integrativa. Màster en conductes addictives - Model Minessota. Formació permanent de la Generalitat de Catalunya en Educació Emocional, Pedagogia Sistèmica i Ioga per a petits i grans."
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-pedir-cida/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "p",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h3"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "taller-mascaras-que-nos-ponemos"
+}

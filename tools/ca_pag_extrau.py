@@ -67,8 +67,10 @@ if __name__ == "__main__":
         else:
             out.append(f"=== {p}\n{v}")
             n += 1
+    if "--nou" in sys.argv:  # només el que cal traduir
+        out = out[:3] + [b for b in out[3:] if " [=]\n" not in b]
     text = "\n".join(out) + "\n"
-    if len(sys.argv) > 2:
+    if len(sys.argv) > 2 and not sys.argv[2].startswith("--"):
         Path(sys.argv[2]).write_text(text, encoding="utf-8")
         print(f"{n} textos per traduir, {known} ja traduïts → {sys.argv[2]}")
     else:

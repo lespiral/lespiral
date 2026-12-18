@@ -1,0 +1,336 @@
+{
+ "path": "ca/sessions-grup-ioga-el-prat-de-llobregat",
+ "wp_id": 483,
+ "title": "Sessions en grup d'Ioga, Mindfulness i Creixement Personal",
+ "published": "2023-05-24",
+ "modified": "2024-07-16",
+ "seo_title": "Sessions en Grup d'Ioga, Mindfulness i Psique - L'Espiral",
+ "description": "Ioga, mindfulness i psique, amb sessions en grup, al Prat de Llobregat. Creixement personal en grup amb l'Espiral.cat.",
+ "lang": "ca",
+ "keyword": "sessions en grup,ioga,mindfulness",
+ "h1_inventari": "MINDFULNESS, YOGA & PSIQUE",
+ "og_title": "Sessions en Grup d'Ioga, Mindfulness i Psique - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/05/yoga-mindfulness-el-prat-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "MINDFULNESS, IOGA & PSIQUE"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ],
+   "bg": "2023/05/yoga-mindfulness-el-prat-llobregat.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "row",
+        "cols": [
+         [
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Si necessites ajuda som al teu costat."
+          },
+          {
+           "t": "h",
+           "tag": "p",
+           "html": "Truca'ns, centenars de pacients ens avalen."
+          }
+         ],
+         [
+          {
+           "t": "list",
+           "items": [
+            {
+             "html": "Psicoteràpia per a adults"
+            },
+            {
+             "html": "Teràpia de parella"
+            },
+            {
+             "html": "Psicoteràpia infantil"
+            },
+            {
+             "html": "Psicoteràpia en línia"
+            },
+            {
+             "html": "Mindfulness terapèutic"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
+       },
+       {
+        "t": "list",
+        "items": [
+         {
+          "html": "626627124",
+          "href": "tel:626627124",
+          "icon": "phone"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Mindfulness, Ioga & Psique"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Les nostres sessions en grup d'Ioga, mindfulness i creixement personal t'ajudaran a controlar l'estrès i l'ansietat, a concentrar-te i relaxar-te i també a desenvolupar l'empatia."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates de les sessions de grup de Mindfulness, Ioga i Creixement Personal"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "La psique és el conjunt de les capacitats humanes que abasta els processos conscients i inconscients. La paraula psique és d'origen grec ψυχή (psyché) i significa ‘ànima humana’."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El mindfulness és la capacitat d'observar i reconèixer la pròpia experiència. Encara que creiem tenir un control conscient de la nostra capacitat d'atenció, el que realment ens passa és que estem atenent a pensaments sobre el passat o el futur o bé reconeixent només una petita porció de la nostra experiència. L'Atenció Plena [Mindfulness] ens permet ser conscients d'aquest flux de l'experiència."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "L'Ioga és una disciplina tradicional, espiritual, física i mental originada a l'Índia que combina el moviment físic, la respiració i el manteniment en certes postures que ajuda a integrar ment i cos en una experiència d'autoconeixement i creixement personal."
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/yoga-mindfulness-el-prat-llobregat.jpg",
+      "alt": "ioga-mindfulness-el-prat-llobregat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/05/yoga-grupo-prat-llobregat.jpg",
+      "alt": "ioga-grup-prat-llobregat"
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "En què consisteixen aquestes sessions?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Sessions en grup d'Ioga, Mindfulness i Creixement Personal"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Mitjançant una Atenció Plena al cos, a la respiració, a les postures i moviments que fem durant la pràctica de l'Ioga, anirem descobrint i actualitzant la nostra psique, les nostres capacitats d'estar al món. <br><br> Hi haurà també un espai per donar moviment als nostres pensaments, fantasies i creences. Descobrir els nostres patrons mentals i abordar noves “postures” davant nostre i davant la vida. <br><br> Són sessions on combinem el moviment del cos amb el moviment de la paraula. Un espai on compartir i deixar-se acompanyar."
+     }
+    ]
+   ],
+   "tone": "dark"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "h3",
+        "html": "Beneficis de les sessions"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Sessions en grup d'Ioga, Mindfulness i Creixement Personal"
+       },
+       {
+        "t": "text",
+        "html": "<ul>\n<li>Aprendre a controlar l'estrès i l'ansietat</li>\n<li>Aprendre a calmar i observar els patrons de pensaments negatius. Reduir la reacció mental automàtica i augmentar els nivells conscients de resposta.</li>\n<li>Estar present a l'aquí i ara i millorar la concentració.</li>\n<li>Desenvolupar la compassió cap a un mateix i cap als altres, sense judicis.</li>\n<li>Aprendre tècniques de comunicació respectuoses i empàtiques.</li>\n<li>Millorar l'estabilitat emocional i aprendre a sostenir les dificultats.</li>\n<li>Relaxar la tensió muscular, mental i emocional.</li>\n</ul>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/05/mindfulness-grupo-prat-llobregat-1.jpg",
+      "alt": "mindfulness-grup-prat-llobregat (1)"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "A qui va dirigit?"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Qualsevol persona interessada a aprofundir en l'autoconeixement."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Persones amb ansietat, estrès, depressió o qualsevol altre tipus de sofriment."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Qualsevol persona interessada a aprofundir en l'autoconeixement."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Preus, durada i horaris"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Consulta'ns per saber les dates, els horaris i els preus actualitzats de les sessions en grup d'Ioga, Mindfulness i Creixement Personal."
+     }
+    ],
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Taller impartit per"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Aleix Boronat Monfort"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Director i cofundador de l’Espiral. Terapeuta Gestalt, Mentor en Mindfulness i Membre adherent de l'AETG. Formació en Psicoteràpia Integrativa (programa SAT). Format en tècniques psicocorporals (Shiatsu i Moviment, Seitai, Ioga, Bioenergètica). <br><br>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "btn",
+      "text": "Demana cita",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "btn",
+      "text": "Sobre nosaltres",
+      "href": "/sobre-nosotros/"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "sesiones-grupo-yoga-el-prat-llobregat"
+}

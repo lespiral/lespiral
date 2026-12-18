@@ -819,6 +819,7 @@ for w in sorted(set(warnings))[:20]:
     print("Avís:", w)
 
 # Taula de correspondència castellà ↔ català (data/ca/correspondencia.csv): cada pàgina i entrada en castellà amb la seva parella
+BILINGUAL_PAGES = {"condicions-dinscripcio-pagament-i-cancel·lacio"}
 if ONLY is None:
     import csv
     with open(CA_DIR / "correspondencia.csv", "w", encoding="utf-8", newline="") as fh:
@@ -828,4 +829,4 @@ if ONLY is None:
                             ("entrada", sorted(a["path"] for a in articles if a.get("lang", "es") == "es"))):
             for pth in items:
                 c = es_to_ca.get(pth)
-                w.writerow([kind, "/" + pth + "/" if pth else "/", "/" + c + "/" if c else "", "traduïda" if c else "pendent"])
+                w.writerow([kind, "/" + pth + "/" if pth else "/", "/" + c + "/" if c else "", "traduïda" if c else ("bilingüe (una sola pàgina amb les dues versions)" if pth in BILINGUAL_PAGES else "pendent")])

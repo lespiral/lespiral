@@ -1,0 +1,166 @@
+{
+ "path": "ca/telegram",
+ "wp_id": 1647,
+ "title": "Telegram",
+ "published": "2023-06-08",
+ "modified": "2023-06-08",
+ "seo_title": "Canal de Telegram de mindfulness i psicologia - L'Espiral",
+ "ld_title": "Telegram - L'Espiral",
+ "description": "Uneix-te al canal de Telegram de L'Espiral: meditacions guiades, exercicis de mindfulness, articles de psicologia i promocions de cursos i tallers.",
+ "ld_description": "Uneix-te al nostre canal",
+ "lang": "ca",
+ "h1_inventari": "TELEGRAM",
+ "og_title": "Canal de Telegram de mindfulness i psicologia - L'Espiral",
+ "og_image": "/wp-content/uploads/2023/06/meditaciones-guiadas-mindfulness-psicologo-el-prat-de-llobregat.jpg",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Uneix-te al nostre canal"
+     },
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "TELEGRAM"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+     },
+     {
+      "t": "btn",
+      "text": "M'HI UNEIXO!",
+      "href": "http://t.me/lespiral_cat"
+     }
+    ]
+   ],
+   "bg": "2023/06/contacto-telegram.jpg"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "text",
+      "html": "<h3>Rep directament al mòbil tota mena d'informació i recursos útils per al teu benestar.</h3>\n</p>\n<ul>\n<li>Meditacions guiades i exercicis de Mindfulness.</li>\n<li>Articles propis de psicoteràpia i gestió emocional.</li>\n<li>Promocions especials per a cursos i tallers.</li>\n</ul>"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/06/meditaciones-guiadas-mindfulness-psicologo-el-prat-de-llobregat.jpg",
+      "alt": "meditacions-guiades-mindfulness-psicoleg-el-prat-de-llobregat"
+     },
+     {
+      "t": "text",
+      "html": "<h3>Pràctiques de Mindfulness guiades</h3>\n<p>Oferim gravacions de pràctiques de Mindfulness perquè puguis practicar còmodament des de casa o allà on siguis.</p>\n<p>Si t'uneixes al nostre canal de Telegram les podràs rebre directament al mòbil.</p>"
+     },
+     {
+      "t": "btn",
+      "text": "TELEGRAM",
+      "href": "https://t.me/lespiral_cat"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/06/hojas-de-trabajo-mindfulness-psicologo-el-prat-de-llobregat.jpg.jpg",
+      "alt": "fulls-de-treball-mindfulness-psicoleg-el-prat-de-llobregat.jpg"
+     },
+     {
+      "t": "text",
+      "html": "<h3>Fulls de treball de Mindfulness</h3>\n<p>Conjuntament amb les meditacions guiades, també podràs accedir als fulls de treball que et permetran aprofundir en el teu autoconeixement.</p>\n<p>Posar paraules a allò que experimentes i observes durant la pràctica de Mindfulness ajuda que l'experiència s'endinsi i provoqui canvis en totes les àrees de la teva vida.</p>"
+     },
+     {
+      "t": "btn",
+      "text": "TELEGRAM",
+      "href": "https://t.me/lespiral_cat"
+     }
+    ]
+   ],
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "DIRECTAMENT AL TEU MÒBIL"
+    }
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2023/06/articulos-psicologia.jpg",
+      "alt": "Articles psicologia"
+     },
+     {
+      "t": "text",
+      "html": "<h3>Articles de psicologia</h3>\n<p>Cada setmana pugem articles que et permetran conèixer amb més profunditat la psicoteràpia humanista que practiquem a l'Espiral.</p>\n<p>Un endinsar-se en els racons d'un procés psicoterapèutic, així com aprofundir en temes clau de la salut psicoemocional.</p>"
+     },
+     {
+      "t": "btn",
+      "text": "TELEGRAM",
+      "href": "https://t.me/lespiral_cat"
+     }
+    ],
+    [
+     {
+      "t": "img",
+      "src": "2023/06/articulos-mindfulness.jpg",
+      "alt": "articles-mindfulness"
+     },
+     {
+      "t": "text",
+      "html": "<h3>Articles de Mindfulness</h3>\n<p>Cada setmana pugem articles que et permetran conèixer amb més profunditat el Mindfulness i com aplicar-lo a la teva vida per a una salut mental i emocional més plena.</p>\n<p>Aquests articles et permetran aprofundir en la teva pràctica meditativa i afrontar els exercicis amb més seguretat i precisió.</p></p>"
+     },
+     {
+      "t": "btn",
+      "text": "TELEGRAM",
+      "href": "https://t.me/lespiral_cat"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h3",
+      "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+     },
+     {
+      "t": "ressenyes"
+     }
+    ]
+   ],
+   "tone": "light",
+   "old_reviews": true
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "centres",
+      "title": {
+       "t": "h",
+       "tag": "h3",
+       "html": "Opinions de Google de Psicòlegs L´Espiral.cat"
+      },
+      "level": "h4"
+     }
+    ]
+   ],
+   "tone": "light"
+  }
+ ],
+ "es": "telegram"
+}

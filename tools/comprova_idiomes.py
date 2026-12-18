@@ -55,6 +55,7 @@ for f in sorted((ROOT / "data" / "ca").rglob("*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))
     pairs[d["path"]] = d["es"]
 # Pàgines en castellà que no són articles: la pestanya ES | CA hi surt només quan l'Aleix ho aprovi (build.py, ES_PAGE_TAB)
+ES_NOINDEX_ORIGINAL = {d["path"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "data" / "pages").rglob("*.json")) if "noindex" in (d.get("robots") or "")}  # ja eren noindex abans de la traducció (p. ex. personalitzar galetes); acordat amb l'Aleix 18/12/2026
 ES_PAGES = {json.loads(f.read_text(encoding="utf-8"))["path"] for f in (ROOT / "data" / "pages").rglob("*.json")}
 print(f"Traduccions a data/ca/: {len(pairs)}  ({'web publicada ' + LIVE if LIVE else 'docs/'})")
 
@@ -98,7 +99,7 @@ for ca, es in pairs.items():
         fail(f"/{es}/: l'original en castellà no existeix (codi {c2})")
     else:
         r2 = re.findall(r'<meta name="robots" content="([^"]*)"', h2)
-        if any("noindex" in x for x in r2):
+        if any("noindex" in x for x in r2) and es not in ES_NOINDEX_ORIGINAL:
             fail(f"/{es}/: l'original en castellà ha quedat amb noindex ({r2})")
         if es in ES_PAGES:
             if 'class="langtab"' in h2:

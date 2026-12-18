@@ -1,0 +1,121 @@
+{
+ "path": "ca/eltqr",
+ "wp_id": 3158,
+ "title": "elTqR",
+ "published": "2025-08-27",
+ "modified": "2026-04-24",
+ "seo_title": "El Treball que Reconnecta: Esperança Activa - L'Espiral",
+ "ld_title": "elTqR - L'Espiral",
+ "description": "El treball que reconnecta: quan el dolor personal i el del món s'entrellacen, un camí cap a l'Esperança Activa. Més informació al web d'Elara Social.",
+ "ld_description": "Transformar el dolor en...",
+ "lang": "ca",
+ "og_title": "El Treball que Reconnecta: Esperança Activa - L'Espiral",
+ "og_image": "/wp-content/uploads/2025/08/eltrebajoquereconecta-lespiral.png",
+ "sections": [
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h1",
+      "html": "El treball que reconnecta"
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Transformar el dolor en..."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "<span> Esperança Activa.</span><span></span>"
+     }
+    ]
+   ],
+   "bg": "2025/08/el-trabajo-que-reconecta-002.png"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "dark",
+      "blocks": [
+       {
+        "t": "text",
+        "html": "<h2>Quan el dolor personal i el del món s'entrellacen</h2>"
+       },
+       {
+        "t": "text",
+        "html": "<h4>Hi ha moments en què tot sembla massa.</h4>\n<h4>Ens fa mal el que passa al món: el clima que canvia, les espècies que desapareixen, les desigualtats que s'agranden.</h4>\n<h4>I, alhora, ens pesa la nostra pròpia vida: la inestabilitat laboral, la dificultat per sostenir una llar, el cansament d'intentar mantenir-nos a flot.</h4>\n<h4>Aquest malestar no és només individual ni només col·lectiu: és una ferida compartida. Sentir-nos perduts, tristos o desbordats no és una debilitat, sinó una resposta humana davant d'un temps que ens exigeix massa.</h4>\n<h4>El Treball que Reconnecta neix per sostenir-nos enmig d'aquesta complexitat. És un espai on podem reconèixer el nostre dolor, tant personal com col·lectiu, i transformar-lo en claredat, força i sentit.</h4>\n<h4>Ens convida a redescobrir que no estem sols, que formem part d'alguna cosa més gran, i que fins i tot en la incertesa, encara hi ha camins per avançar.</h4>"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "El Treball que Reconnecta és un procés vivencial per recuperar el sentit,"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "enfortir la teva resiliència i caminar cap a un futur més just i sostenible."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "El Treball que Reconnecta segueix una espiral: <strong>un recorregut en quatre etapes</strong> que ens permet passar del dolor a l'acció transformadora."
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "Si vols conèixer més sobre El Treball que Reconnecta, participar en els propers tallers i aprendre a cultivar una Esperança Activa, visita el nostre web. <br><br> T'esperem per fer junts i juntes els passos necessaris per al canvi que vols veure, en tu, i al món. <br><br>"
+     },
+     {
+      "t": "btn",
+      "text": "www.elTqR.org",
+      "href": "https://eltqr.org/"
+     }
+    ]
+   ],
+   "bg": "2025/08/el-trabajo-que-reconecta-6b.png"
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "img",
+      "src": "2025/08/eltrebajoquereconecta-lespiral.png",
+      "alt": "el treball que reconnecta lespiral",
+      "href": "https://eltqr.org/"
+     },
+     {
+      "t": "btn",
+      "text": "www.elTqR.org",
+      "href": "https://eltqr.org/"
+     }
+    ]
+   ]
+  }
+ ],
+ "project_link": {
+  "text": "Més informació al web d'Elara Social",
+  "href": "https://elarasocial.com/",
+  "label": "elarasocial.com"
+ },
+ "es": "eltqr"
+}

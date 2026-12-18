@@ -9,7 +9,7 @@ Comprova (decisió del 18/12/2026, document 12):
  ES (/atencion-plena-40-dias/sesion-N-…/): existeix, lang="es", SENSE noindex, canònic a si mateixa, 1 H1, og:url/og:image absoluts i la miniatura existeix,
     cap enllaç a una altra sessió (només la pestanya ES | CA cap a la seva parella), botó de WhatsApp i de copiar.
  CA (/ca/atencio-plena-40-dies/sessio-N-…/): existeix, lang="ca", robots «noindex, nofollow», canònic a si mateixa, 1 H1, sense hreflang,
-    cap enllaç a una altra sessió, el botó de cursos gratuïts porta a /atencio-plena-mindfulness/, i la miniatura és la mateixa que en castellà.
+    cap enllaç a una altra sessió, el botó de cursos gratuïts porta a /atencio-plena-mindfulness/ (en castellà) o /ca/atencio-plena-mindfulness/ (en català), i la miniatura és la mateixa que en castellà.
  Globals: el mapa a part només té les 40 adreces en castellà; cap sessió (ES ni CA) surt a sitemap_index, page-sitemap, post-sitemap ni robots.txt;
     robots.txt no bloqueja /ca/ ni les sessions; cap altra pàgina del web enllaça cap sessió (només en mode docs/).
 Surt amb codi 1 si alguna cosa falla.
@@ -135,8 +135,9 @@ for lang, lst in (("es", es), ("ca", ca)):
                 fail(f"{tag}: idioma actiu de la pestanya incorrecte: {cur}")
         if 'id="share-wa"' not in h or 'id="share-copy"' not in h:
             fail(f"{tag}: falten els botons de compartir")
-        if "/atencio-plena-mindfulness/" not in h:
-            fail(f"{tag}: falta el botó cap als cursos gratuïts (/atencio-plena-mindfulness/)")
+        _cursos = "/ca/atencio-plena-mindfulness/" if lang == "ca" else "/atencio-plena-mindfulness/"
+        if f'href="{_cursos}"' not in h:
+            fail(f"{tag}: falta el botó cap als cursos gratuïts ({_cursos})")
         if lang == "ca":
             pass
 

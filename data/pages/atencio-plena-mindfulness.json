@@ -1,15 +1,15 @@
 {
  "path": "atencio-plena-mindfulness",
- "title": "Atenció Plena (Mindfulness) a L'Espiral",
+ "title": "Atención Plena (Mindfulness) en L'Espiral",
  "published": "2026-12-17",
  "modified": "2026-12-17",
- "lang": "ca",
+ "lang": "es",
  "ld_simple": true,
- "seo_title": "Mindfulness: cursos gratuïts, grups i sessions - L'Espiral",
- "description": "Atenció Plena (mindfulness) a L'Espiral: cursos gratuïts en línia en català, grups i tallers, i sessions individuals, també sensibles al trauma. El Prat i en línia.",
- "crumb": "Atenció Plena (Mindfulness)",
- "h1_inventari": "Atenció Plena (Mindfulness) a L'Espiral",
- "og_title": "Mindfulness: cursos gratuïts, grups i sessions - L'Espiral",
+ "seo_title": "Mindfulness: cursos gratuitos, grupos y sesiones - L'Espiral",
+ "description": "Atención Plena (mindfulness) en L'Espiral: cursos gratuitos en línea en catalán, grupos y talleres, y sesiones individuales, también sensibles al trauma. El Prat y en línea.",
+ "crumb": "Atención Plena (Mindfulness)",
+ "h1_inventari": "Atención Plena (Mindfulness) en L'Espiral",
+ "og_title": "Mindfulness: cursos gratuitos, grupos y sesiones - L'Espiral",
  "og_image": "/wp-content/uploads/2023/05/mindfulness-el-prat-llobregat.jpg",
  "sections": [
   {
@@ -19,26 +19,26 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "El Prat de Llobregat i en línia"
+      "html": "El Prat de Llobregat y en línea"
      },
      {
       "t": "h",
       "tag": "h1",
-      "html": "Atenció Plena (Mindfulness) a L'Espiral"
+      "html": "Atención Plena (Mindfulness) en L'Espiral"
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Cursos gratuïts en línia, grups, tallers i sessions individuals"
+      "html": "Cursos gratuitos en línea, grupos, talleres y sesiones individuales"
      },
      {
       "t": "btn",
-      "text": "Veure les propostes",
+      "text": "Ver las propuestas",
       "href": "#propostes"
      },
      {
       "t": "btn",
-      "text": "Demanar una cita",
+      "text": "Pedir una cita",
       "href": "/contacto-3/"
      }
     ]
@@ -51,12 +51,12 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Tria com vols començar"
+     "html": "Elige cómo quieres empezar"
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "A L'Espiral pots practicar l'Atenció Plena (mindfulness) de tres maneres: amb cursos gratuïts en línia, en grup o en tallers, i en sessions individuals amb una persona que t'acompanya. Aquí tens totes les propostes, perquè triïs per on et ve de gust començar."
+     "html": "En L'Espiral puedes practicar la Atención Plena (mindfulness) de tres maneras: con cursos gratuitos en línea, en grupo o en talleres, y en sesiones individuales con una persona que te acompaña. Aquí tienes todas las propuestas, para que elijas por dónde te apetece empezar."
     }
    ],
    "cols": [
@@ -66,18 +66,18 @@
       "variant": "doors",
       "items": [
        {
-        "title": "Vull començar pel meu compte",
-        "text": "Cursos gratuïts en línia",
+        "title": "Quiero empezar por mi cuenta",
+        "text": "Cursos gratuitos en línea",
         "href": "#cursos"
        },
        {
-        "title": "Vull practicar en grup",
-        "text": "Mindfulness corporal, en grup",
+        "title": "Quiero practicar en grupo",
+        "text": "Mindfulness corporal, en grupo",
         "href": "#corporal"
        },
        {
-        "title": "Vull acompanyament individual",
-        "text": "Sessions individuals en línia, sensibles al trauma",
+        "title": "Quiero acompañamiento individual",
+        "text": "Sesiones individuales en línea, sensibles al trauma",
         "href": "#trauma"
        }
       ]
@@ -92,7 +92,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Cursos gratuïts en línia, en català"
+     "html": "Cursos gratuitos en línea, en catalán"
     }
    ],
    "cols": [
@@ -102,17 +102,17 @@
       "variant": "packs",
       "items": [
        {
-        "title": "Grup de gener: quatre cursos seguits",
-        "text": "Comença l'1 de gener de 2027. Cada dia s'obre una sessió nova a les 9 h i avancem tots pel mateix calendari. Les sessions que et perdis continuen disponibles.",
+        "title": "Grupo de enero: cuatro cursos seguidos",
+        "text": "Empieza el 1 de enero de 2027. Cada día se abre una sesión nueva a las 9 h y avanzamos todas las personas por el mismo calendario. Las sesiones que te pierdas siguen disponibles.",
         "href": "/atencio-plena-grup-gener-2027/",
-        "label": "Veure el grup de gener",
+        "label": "Ver el grupo de enero",
         "btn": true
        },
        {
-        "title": "Al teu ritme: quatre cursos, quan vulguis",
-        "text": "T'apuntes un sol cop i tens accés als quatre cursos, en ordre. Les sessions s'obren des del dia que t'apuntes; pots fer una pausa i tornar-hi sense cap obligació.",
+        "title": "A tu ritmo: cuatro cursos, cuando quieras",
+        "text": "Te apuntas una sola vez y tienes acceso a los cuatro cursos, en orden. Las sesiones se abren desde el día en que te apuntas; puedes hacer una pausa y volver sin ninguna obligación.",
         "href": "/atencio-plena-ritme-personal/",
-        "label": "Veure l'opció al teu ritme",
+        "label": "Ver la opción a tu ritmo",
         "btn": true
        }
       ]
@@ -120,7 +120,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Prefereixes començar ja o fer només un curs? No cal apuntar-se al grup de gener. Aquí tens els quatre cursos per separat: tria el que t'interessi."
+      "html": "¿Prefieres empezar ya o hacer solo un curso? No hace falta apuntarse al grupo de enero. Aquí tienes los cuatro cursos por separado: elige el que te interese."
      },
      {
       "t": "tcards",
@@ -130,25 +130,25 @@
         "title": "Curs introductori d'Atenció Plena",
         "src": "2023/10/casos-ansiedad-historias.jpg",
         "href": "/atencio-plena-curs-introductori/",
-        "label": "Inscripció gratuïta"
+        "label": "Inscripción gratuita"
        },
        {
         "title": "Deslliurar-se de creences i patrons de pensament negatius",
         "src": "2024/08/sanar-la-ansiedad.jpg",
         "href": "/atencio-plena-creences-patrons/",
-        "label": "Inscripció gratuïta"
+        "label": "Inscripción gratuita"
        },
        {
         "title": "Por, ansietat i Atenció Plena",
         "src": "2024/08/miedo-ansiedad-mindfulness-taller.jpg",
         "href": "/atencio-plena-por-ansietat/",
-        "label": "Inscripció gratuïta"
+        "label": "Inscripción gratuita"
        },
        {
         "title": "Transformar el patiment amb Atenció Plena",
         "src": "2024/08/grupo-terapeutico-psicologo-en-el-prat-1.jpg",
         "href": "/atencio-plena-transformar-patiment/",
-        "label": "Inscripció gratuïta"
+        "label": "Inscripción gratuita"
        }
       ]
      }
@@ -162,7 +162,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Mindfulness corporal, en grup"
+     "html": "Mindfulness corporal, en grupo"
     }
    ],
    "cols": [
@@ -173,9 +173,9 @@
       "items": [
        {
         "title": "Mindfulness corporal",
-        "text": "Un espai en grup per escoltar el cos, moure's o no moure's i ser testimoniat. No cal saber ballar.",
+        "text": "Un espacio en grupo para escuchar el cuerpo, moverte o no moverte y ser testimoniado. No hace falta saber bailar.",
         "href": "/mindfulness-corporal/",
-        "label": "Veure el grup de mindfulness corporal",
+        "label": "Ver el grupo de mindfulness corporal",
         "btn": true
        }
       ]
@@ -191,12 +191,12 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Atenció Plena sensible al trauma"
+     "html": "Atención Plena sensible al trauma"
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "Hi ha persones a qui meditar no les calma. La pràctica sensible al trauma ho té en compte: tries tu què fas i quan, la seguretat va primer i el cos és un aliat. És un recurs per acompanyar-te; no substitueix cap tractament."
+     "html": "Hay personas a las que meditar no las calma. La práctica sensible al trauma lo tiene en cuenta: eliges tú qué haces y cuándo, la seguridad va primero y el cuerpo es un aliado. Es un recurso para acompañarte; no sustituye ningún tratamiento."
     }
    ],
    "cols": [
@@ -207,18 +207,18 @@
       "items": [
        {
         "title": "Mindfulness sensible al trauma",
-        "text": "Sessió individual en línia.",
-        "who": "Amb Aleix Boronat"
+        "text": "Sesión individual en línea.",
+        "who": "Con Aleix Boronat"
        },
        {
-        "title": "Psicoteràpia humanista sensible al trauma",
-        "text": "Sessió individual en línia.",
-        "who": "Amb Aleix Boronat o Anna Viñas"
+        "title": "Psicoterapia humanista sensible al trauma",
+        "text": "Sesión individual en línea.",
+        "who": "Con Aleix Boronat o Anna Viñas"
        },
        {
-        "title": "Ioga sensible al trauma",
-        "text": "Sessió individual en línia.",
-        "who": "Amb Anna Viñas"
+        "title": "Yoga sensible al trauma",
+        "text": "Sesión individual en línea.",
+        "who": "Con Anna Viñas"
        }
       ]
      },
@@ -227,8 +227,8 @@
       "items": [
        {
         "t": "btn",
-        "text": "Més informació sobre les sessions",
-        "href": "/ca/psicoterapies/mindfulness-terapeutic/"
+        "text": "Más información sobre las sesiones",
+        "href": "/psicoterapias/mindfulness-terapeutico/"
        }
       ]
      }
@@ -242,7 +242,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Com començar"
+     "html": "Cómo empezar"
     }
    ],
    "cols": [
@@ -250,15 +250,15 @@
      {
       "t": "tsteps",
       "items": [
-       "Ens escrius o ens truques",
-       "Parlem de què busques i quin format et va bé",
-       "Acordem dia i hora"
+       "Nos escribes o nos llamas",
+       "Hablamos de lo que buscas y de qué formato te va bien",
+       "Acordamos día y hora"
       ]
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "El preu i la durada de les sessions s'expliquen a la primera trucada. Als cursos gratuïts t'hi apuntes directament."
+      "html": "El precio y la duración de las sesiones se explican en la primera llamada. A los cursos gratuitos te apuntas directamente."
      }
     ]
    ]
@@ -270,7 +270,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Qui t'acompanya"
+     "html": "Quién te acompaña"
     }
    ],
    "cols": [
@@ -281,20 +281,20 @@
       "items": [
        {
         "title": "Aleix Boronat",
-        "text": "Terapeuta Gestalt. Professor i mentor de mindfulness.",
-        "bio": "<p>Acompanya sessions individuals de mindfulness sensible al trauma i psicoteràpia humanista.</p><p>Format amb Jack Kornfield i Tara Brach. En el mindfulness sensible al trauma segueix la línia de David A. Treleaven i Willoughby Britton.</p><h4>Recorregut professional</h4><ul><li>Fundador i director de <a href=\"/\">L'Espiral</a>, al Prat de Llobregat, i de <a href=\"https://espiralosona.com/\" rel=\"noopener\">L'Espiral d'Osona</a>, a Vic: centres de psicoteràpia amb un equip de col·laboradors.</li><li>Fundador i director d'<a href=\"https://elarasocial.com/\" rel=\"noopener\">Elara Social</a>.</li><li>Autor de <a href=\"https://espiral-elara-social.thinkific.com/\" rel=\"noopener\">cursos en línia</a> de mindfulness.</li><li>Autor d'articles sobre psicoteràpia i mindfulness a lespiral.cat, com la sèrie «<a href=\"/hacer-una-pausa-apuntes-de-mindfulness-y-gestalt/\">Apuntes de Mindfulness y Gestalt</a>».</li></ul>"
+        "text": "Terapeuta Gestalt. Profesor y mentor de mindfulness.",
+        "bio": "<p>Acompaña sesiones individuales de mindfulness sensible al trauma y psicoterapia humanista.</p><p>Formado con Jack Kornfield y Tara Brach. En el mindfulness sensible al trauma sigue la línea de David A. Treleaven y Willoughby Britton.</p><h4>Trayectoria profesional</h4><ul><li>Fundador y director de <a href=\"/\">L'Espiral</a>, en El Prat de Llobregat, y de <a href=\"https://espiralosona.com/\" rel=\"noopener\">L'Espiral d'Osona</a>, en Vic: centros de psicoterapia con un equipo de colaboradores.</li><li>Fundador y director de <a href=\"https://elarasocial.com/\" rel=\"noopener\">Elara Social</a>.</li><li>Autor de <a href=\"https://espiral-elara-social.thinkific.com/\" rel=\"noopener\">cursos en línea</a> de mindfulness.</li><li>Autor de artículos sobre psicoterapia y mindfulness en lespiral.cat, como la serie «<a href=\"/hacer-una-pausa-apuntes-de-mindfulness-y-gestalt/\">Apuntes de Mindfulness y Gestalt</a>».</li></ul>"
        },
        {
         "title": "Anna Viñas",
-        "text": "Terapeuta Gestalt. Psicoteràpia i ioga sensibles al trauma.",
-        "bio": "<p>Psicoterapeuta especialitzada en trauma. Acompanya sessions individuals de ioga sensible al trauma i psicoteràpia humanista.</p><p>També ha acompanyat durant anys l'embaràs, el postpart i la criança.</p><h4>Recorregut professional</h4><ul><li>Fundadora i directora de <a href=\"https://creixer.cat/\" rel=\"noopener\">Créixer</a>, centre de psicoteràpia humanista especialitzat en trauma i acompanyament a la maternitat.</li><li>Fundadora de L'Espiral, on acompanya com a Terapeuta Gestalt especialitzada en Trauma.</li><li>Professora de ioga, especialista en Ioga Sensible al Trauma i en ioga per a la regulació emocional. Va fundar el centre de ioga El Melic i actualment imparteix classes magistrals a Créixer i en línia.</li></ul>"
+        "text": "Terapeuta Gestalt. Psicoterapia y yoga sensibles al trauma.",
+        "bio": "<p>Psicoterapeuta especializada en trauma. Acompaña sesiones individuales de yoga sensible al trauma y psicoterapia humanista.</p><p>También ha acompañado durante años el embarazo, el posparto y la crianza.</p><h4>Trayectoria profesional</h4><ul><li>Fundadora y directora de <a href=\"https://creixer.cat/\" rel=\"noopener\">Créixer</a>, centro de psicoterapia humanista especializado en trauma y acompañamiento a la maternidad.</li><li>Fundadora de L'Espiral, donde acompaña como Terapeuta Gestalt especializada en Trauma.</li><li>Profesora de yoga, especialista en Yoga Sensible al Trauma y en yoga para la regulación emocional. Fundó el centro de yoga El Melic y actualmente imparte clases magistrales en Créixer y en línea.</li></ul>"
        }
       ]
      },
      {
       "t": "morelink",
       "href": "/el-equipo-de-profesionales/",
-      "text": "Conèixer tot l'equip"
+      "text": "Conocer a todo el equipo"
      }
     ]
    ]
@@ -309,7 +309,7 @@
       "title": {
        "t": "h",
        "tag": "p",
-       "html": "Opinions de Google de L'Espiral"
+       "html": "Opiniones de Google de L'Espiral"
       },
       "level": "h3"
      }
@@ -325,12 +325,12 @@
      {
       "t": "h",
       "tag": "h2",
-      "html": "Parlem-ne"
+      "html": "Hablemos"
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Escriu-nos o truca'ns, sense compromís, i t'orientem."
+      "html": "Escríbenos o llámanos, sin compromiso, y te orientamos."
      },
      {
       "t": "list",
@@ -344,12 +344,12 @@
      },
      {
       "t": "btn",
-      "text": "Demanar una cita",
+      "text": "Pedir una cita",
       "href": "/contacto-3/"
      },
      {
       "t": "text",
-      "html": "<p class=\"parlem-note\">L'Atenció Plena és una pràctica personal i no substitueix la psicoteràpia. Si necessites ajuda urgent: 112; 024 (conducta suïcida); 061.</p>"
+      "html": "<p class=\"parlem-note\">La Atención Plena es una práctica personal y no sustituye a la psicoterapia. Si necesitas ayuda urgente: 112; 024 (conducta suicida); 061.</p>"
      }
     ]
    ]

@@ -3,13 +3,13 @@
  "title": "Mindfulness corporal",
  "published": "2026-12-18",
  "modified": "2026-12-18",
- "lang": "ca",
+ "lang": "es",
  "ld_simple": true,
- "seo_title": "Mindfulness corporal: moviment autèntic en grup - L'Espiral",
- "description": "Grup de mindfulness corporal a L'Espiral: escoltar el cos, moure's o no i ser testimoniat, a partir del Moviment Autèntic. No cal saber ballar.",
+ "seo_title": "Mindfulness corporal: movimiento auténtico en grupo - L'Espiral",
+ "description": "Grupo de mindfulness corporal en L'Espiral: escuchar el cuerpo, moverte o no y ser testimoniado, a partir del Movimiento Auténtico. No hace falta saber bailar.",
  "crumb": "Mindfulness corporal",
  "h1_inventari": "Mindfulness corporal",
- "og_title": "Mindfulness corporal: moviment autèntic en grup - L'Espiral",
+ "og_title": "Mindfulness corporal: movimiento auténtico en grupo - L'Espiral",
  "og_image": "/wp-content/uploads/2023/05/psicoterapia-psicologo-en-el-prat.jpg",
  "sections": [
   {
@@ -19,7 +19,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Grup · Moviment Autèntic"
+      "html": "Grupo · Movimiento Auténtico"
      },
      {
       "t": "h",
@@ -29,22 +29,22 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "Un espai en grup per escoltar el cos, moure's o no moure's i ser testimoniat. No cal saber ballar ni tenir experiència."
+      "html": "Un espacio en grupo para escuchar el cuerpo, moverte o no moverte y ser testimoniado. No hace falta saber bailar ni tener experiencia."
      },
      {
       "t": "btn",
-      "text": "Avisa'm de la propera edició",
+      "text": "Avísame de la próxima edición",
       "href": "mailto:lespiral@lespiral.cat"
      },
      {
       "t": "btn",
-      "text": "Demanar informació",
+      "text": "Pedir información",
       "href": "/contacto-3/"
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Presencial · Grup de places limitades · De 2,5 a 3 hores"
+      "html": "Presencial · Grupo de plazas limitadas · De 2,5 a 3 horas"
      }
     ]
    ]
@@ -56,12 +56,12 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Quan ens costa posar-hi paraules"
+     "html": "Cuando nos cuesta ponerle palabras"
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "De vegades el cos ens mostra coses de la nostra experiència que encara no hem reconegut. Aquest grup proposa escoltar què apareix quan es dona al cos temps, atenció i llibertat per moure's o per no moure's."
+     "html": "A veces el cuerpo nos muestra cosas de nuestra experiencia que todavía no hemos reconocido. Este grupo propone escuchar qué aparece cuando se da al cuerpo tiempo, atención y libertad para moverse o para no moverse."
     }
    ],
    "cols": [
@@ -75,17 +75,17 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Què és el mindfulness corporal"
+     "html": "Qué es el mindfulness corporal"
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "És una pràctica en grup que porta l'atenció plena al cos a través del moviment, la quietud i el testimoni. Alterna la paraula, la consciència corporal, el moviment i el silenci. Parteix del Moviment Autèntic, una pràctica que va sorgir de la feina de Mary Starks Whitehouse i Janet Adler. No busquem ballar bé: busquem escoltar."
+     "html": "Es una práctica en grupo que lleva la atención plena al cuerpo a través del movimiento, la quietud y el testimonio. Alterna la palabra, la conciencia corporal, el movimiento y el silencio. Parte del Movimiento Auténtico, una práctica que surgió del trabajo de Mary Starks Whitehouse y Janet Adler. No buscamos bailar bien: buscamos escuchar."
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "Aquest grup no forma part de la Discipline of Authentic Movement de Janet Adler ni ofereix formació en aquesta disciplina."
+     "html": "Este grupo no forma parte de la Discipline of Authentic Movement de Janet Adler ni ofrece formación en esa disciplina."
     }
    ],
    "cols": [
@@ -99,12 +99,12 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "A qui va dirigit?"
+     "html": "¿A quién va dirigido?"
     },
     {
      "t": "h",
      "tag": "p",
-     "html": "A persones amb curiositat per tenir una relació més profunda amb el cos i que volen un espai sense expectatives sobre què sentir o fer. També a qui ja practica mindfulness, meditació, ioga, dansa o treball corporal, o s'interessa pel Treball que Reconnecta."
+     "html": "A personas con curiosidad por tener una relación más profunda con el cuerpo y que quieren un espacio sin expectativas sobre qué sentir o hacer. También a quien ya practica mindfulness, meditación, yoga, danza o trabajo corporal, o se interesa por el Trabajo que Reconecta."
     }
    ],
    "cols": [
@@ -118,7 +118,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Què et pot aportar"
+     "html": "Qué te puede aportar"
     }
    ],
    "cols": [
@@ -128,20 +128,20 @@
       "variant": "text",
       "items": [
        {
-        "title": "Escolta corporal",
-        "text": "Practicar a notar què passa al cos, sense jutjar-ho ni arreglar-ho."
+        "title": "Escucha corporal",
+        "text": "Practicar a notar qué pasa en el cuerpo, sin juzgarlo ni arreglarlo."
        },
        {
-        "title": "Una primera experiència de Moviment Autèntic",
-        "text": "Provar-ho en un espai acompanyat, sense experiència prèvia."
+        "title": "Una primera experiencia de Movimiento Auténtico",
+        "text": "Probarlo en un espacio acompañado, sin experiencia previa."
        },
        {
-        "title": "Ser testimoniat",
-        "text": "Que algú present et miri amb atenció mentre et mous, sense opinar."
+        "title": "Ser testimoniado",
+        "text": "Que alguien presente te mire con atención mientras te mueves, sin opinar."
        },
        {
-        "title": "Una entrada corporal al Treball que Reconnecta",
-        "text": "Viure amb el cos la consciència, la comunitat i l'acció que proposa aquest treball."
+        "title": "Una entrada corporal al Trabajo que Reconecta",
+        "text": "Vivir con el cuerpo la conciencia, la comunidad y la acción que propone este trabajo."
        }
       ]
      }
@@ -155,7 +155,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Com serà la sessió?"
+     "html": "¿Cómo será la sesión?"
     }
    ],
    "cols": [
@@ -163,16 +163,16 @@
      {
       "t": "tsteps",
       "items": [
-       "Introducció: presentem el marc de la sessió",
-       "Preparació corporal: propostes senzilles per arribar al cos",
-       "Moviment i testimoni: ens movem des de l'impuls intern, amb algú que ens mira",
-       "Cercle de paraula: compartim en grup el que ha passat"
+       "Introducción: presentamos el marco de la sesión",
+       "Preparación corporal: propuestas sencillas para llegar al cuerpo",
+       "Movimiento y testimonio: nos movemos desde el impulso interno, con alguien que nos mira",
+       "Círculo de palabra: compartimos en grupo lo que ha pasado"
       ]
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Tot és una invitació. Pots moure't o no, i parar quan vulguis."
+      "html": "Todo es una invitación. Puedes moverte o no, y parar cuando quieras."
      }
     ]
    ]
@@ -184,7 +184,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Detalls pràctics"
+     "html": "Detalles prácticos"
     }
    ],
    "cols": [
@@ -193,22 +193,22 @@
       "t": "list",
       "items": [
        {
-        "html": "Durada: de 2,5 a 3 hores."
+        "html": "Duración: de 2,5 a 3 horas."
        },
        {
-        "html": "Format: presencial, en un grup de places limitades."
+        "html": "Formato: presencial, en un grupo de plazas limitadas."
        },
        {
-        "html": "No cal tenir experiència prèvia. Recomanem roba còmoda."
+        "html": "No hace falta tener experiencia previa. Recomendamos ropa cómoda."
        },
        {
-        "html": "Lloc: L'Espiral, Carrer de Jaume Casanovas, 177, local 2, El Prat de Llobregat."
+        "html": "Lugar: L'Espiral, Carrer de Jaume Casanovas, 177, local 2, El Prat de Llobregat."
        },
        {
-        "html": "Dates: aviat oferirem nous dies i horaris. Avisa'ns i et diem la propera edició."
+        "html": "Fechas: pronto ofreceremos nuevos días y horarios. Avísanos y te decimos la próxima edición."
        },
        {
-        "html": "Preu: s'explica en contactar amb nosaltres."
+        "html": "Precio: se explica al contactar con nosotros."
        }
       ]
      }
@@ -222,7 +222,7 @@
     {
      "t": "h",
      "tag": "h2",
-     "html": "Qui ho facilita"
+     "html": "Quién lo facilita"
     }
    ],
    "cols": [
@@ -233,14 +233,14 @@
       "items": [
        {
         "title": "Aleix Boronat",
-        "text": "Terapeuta gestalt, professor i mentor de mindfulness i facilitador del Treball que Reconnecta. Practica la Disciplina del Moviment Autèntic amb Betina Waissman."
+        "text": "Terapeuta gestalt, profesor y mentor de mindfulness y facilitador del Trabajo que Reconecta. Practica la Disciplina del Movimiento Auténtico con Betina Waissman."
        }
       ]
      },
      {
       "t": "morelink",
       "href": "/el-equipo-de-profesionales/",
-      "text": "Conèixer tot l'equip"
+      "text": "Conocer a todo el equipo"
      }
     ]
    ]
@@ -255,7 +255,7 @@
       "title": {
        "t": "h",
        "tag": "p",
-       "html": "Opinions de Google de L'Espiral"
+       "html": "Opiniones de Google de L'Espiral"
       },
       "level": "h3"
      }
@@ -271,7 +271,7 @@
      {
       "t": "h",
       "tag": "h2",
-      "html": "Parlem-ne"
+      "html": "Hablemos"
      },
      {
       "t": "list",
@@ -285,12 +285,12 @@
      },
      {
       "t": "btn",
-      "text": "Demanar informació",
+      "text": "Pedir información",
       "href": "/contacto-3/"
      },
      {
       "t": "text",
-      "html": "<p class=\"parlem-note\">Aquest grup no substitueix la psicoteràpia. Si ho necessites, pots ser acompanyat pels psicòlegs i terapeutes de L'Espiral.</p>"
+      "html": "<p class=\"parlem-note\">Este grupo no sustituye a la psicoterapia. Si lo necesitas, puedes estar acompañado por los psicólogos y terapeutas de L'Espiral.</p>"
      }
     ]
    ]

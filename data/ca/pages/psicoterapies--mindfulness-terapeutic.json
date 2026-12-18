@@ -3,256 +3,257 @@
  "wp_id": 311,
  "title": "Psicoterapeutes especialistes en Mindfulness al Prat",
  "published": "2023-05-23",
- "modified": "2024-01-15",
- "seo_title": "Psicoterapeutes especialistes en Mindfulness al Prat - L'Espiral",
- "description": "Psicoterapeutes experts en tècniques MINDFULNESS al Prat de Llobregat (Barcelona). Mindfulness terapèutic per millorar el teu dia a dia.",
+ "modified": "2026-12-18",
+ "seo_title": "Mindfulness sensible al trauma | L'Espiral el Prat",
+ "description": "Mindfulness, psicoteràpia humanista i ioga sensibles al trauma: sessions individuals en línia amb psicoterapeutes de L'Espiral (el Prat de Llobregat).",
  "lang": "ca",
  "keyword": "mindfulness terapèutic",
- "h1_inventari": "MINDFULNESS TERAPÉUTICO",
- "og_title": "Psicoterapeutes especialistes en Mindfulness al Prat - L'Espiral",
+ "h1_inventari": "MINDFULNESS SENSIBLE AL TRAUMA",
+ "og_title": "Mindfulness sensible al trauma | L'Espiral el Prat",
  "og_image": "/wp-content/uploads/2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
  "sections": [
   {
+   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
    "cols": [
     [
      {
       "t": "h",
       "tag": "p",
-      "html": "Psicoterapeutes mindfulness"
+      "html": "Psicoterapeutes especialistes en mindfulness · L'Espiral, el Prat"
      },
      {
       "t": "h",
       "tag": "h1",
-      "html": "MINDFULNESS TERAPÈUTIC"
+      "html": "Mindfulness sensible al trauma"
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Psicòlegs i Terapeutes Gestalt al Prat de Llobregat"
+      "html": "Sessions individuals en línia per aprendre a regular-te i a estar present, al teu ritme i amb pràctiques adaptades a la teva història."
      },
      {
       "t": "btn",
-      "text": "Demana cita",
+      "text": "Demanar una sessió",
       "href": "/contacto-3/"
      },
      {
       "t": "btn",
-      "text": "Sobre nosaltres",
-      "href": "/sobre-nosotros/"
+      "text": "Veure les sessions",
+      "href": "#que-ofrecemos"
      }
     ]
+   ]
+  },
+  {
+   "band": "white",
+   "id": "cuando",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Quan meditar no calma"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "A vegades tancar els ulls i mirar cap endins no relaxa: inquieta. No és un fracàs teu ni de la pràctica. És informació sobre el que necessites ara."
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "El mindfulness sensible al trauma parteix d'aquí. S'adapta a la teva història, al teu cos i al moment en què estàs. Pots practicar amb els ulls oberts, en estones curtes i posant l'atenció en alguna cosa externa, com un so o el que veus al teu voltant."
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Tu decideixes com, quant i si practiques."
+    }
    ],
-   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg"
-  },
-  {
    "cols": [
-    [
-     {
-      "t": "panel",
-      "tone": "white",
-      "blocks": [
-       {
-        "t": "row",
-        "cols": [
-         [
-          {
-           "t": "h",
-           "tag": "p",
-           "html": "Si necessites ajuda som al teu costat."
-          },
-          {
-           "t": "h",
-           "tag": "p",
-           "html": "Truca'ns, centenars de pacients ens avalen."
-          }
-         ],
-         [
-          {
-           "t": "list",
-           "items": [
-            {
-             "html": "Psicoteràpia per a adults"
-            },
-            {
-             "html": "Teràpia de parella"
-            },
-            {
-             "html": "Psicoteràpia infantil"
-            },
-            {
-             "html": "Psicoteràpia en línia"
-            },
-            {
-             "html": "Mindfulness terapèutic"
-            }
-           ]
-          }
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Truca'ns o envia'ns un WhatsApp sense compromís"
-       },
-       {
-        "t": "list",
-        "items": [
-         {
-          "html": "626 62 71 24",
-          "href": "tel:626627124",
-          "icon": "phone"
-         }
-        ]
-       },
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
-       }
-      ]
-     }
-    ]
+    []
    ]
   },
   {
-   "cols": [
-    [
-     {
-      "t": "h",
-      "tag": "h2",
-      "html": "Mindfulness terapèutic"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Entendre un problema o una preocupació és apropar-s'hi amb calma, amb claredat, i reconèixer com és. <br><br> En no voler afrontar el que ens passa ho convertim en alguna cosa fixa, separada de nosaltres i independent. Ens limita i ens fa patir. <br><br> Mindfulness és la pràctica de l'Atenció Plena i ens permet gestionar els problemes i les preocupacions amb calma i claredat."
-     }
-    ],
-    [
-     {
-      "t": "img",
-      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
-      "alt": "Mindfulness-psicoleg-al-prat-1"
-     }
-    ]
-   ]
-  },
-  {
-   "cols": [
-    [
-     {
-      "t": "img",
-      "src": "2023/05/Mindfulness-2-psicologo-en-el-prat.jpg",
-      "alt": "Mindfulness-2-psicoleg-al-prat"
-     }
-    ],
-    [
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "Com funciona el Mindfulness terapèutic?"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Psicoterapeutes especialistes en Mindfulness al Prat de Llobregat"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Practicar Mindfulness és apropar-nos a un espai de calma i claredat. Un espai on podem trobar solucions creatives per als problemes i les preocupacions tan aviat com apareguin. <br><br> Iniciar-se o aprofundir en la pràctica meditativa comporta enfrontar-se a dificultats, pors, monstres amagats a la consciència i la redefinició del nostre propi ésser. I fer-ho sol, de vegades, no és fàcil. <br><br> T'oferim un acompanyament [mentoria] en aquest viatge d'autoconeixement perquè el camí sigui profitós en la teva recerca de benestar. Ja sigui per abordar l'ansietat, la depressió, problemes de parella, d'autoestima, etc."
-     }
-    ]
+   "band": "soft",
+   "id": "que-ofrecemos",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Què oferim"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Quatre propostes en sessió individual: tres en línia, per videotrucada, i una de presencial al Prat."
+    }
    ],
-   "tone": "dark"
-  },
-  {
    "cols": [
     [
      {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
+      "t": "tcards",
+      "variant": "packs",
+      "items": [
        {
-        "t": "h",
-        "tag": "h3",
-        "html": "Beneficis del Mindfulness"
+        "tag": "Amb l'Aleix Boronat",
+        "title": "Mindfulness sensible al trauma",
+        "text": "Aprendre a regular-te i a estar present sense desbordar-te. Practiquem junts i les pràctiques s'adapten a tu.",
+        "href": "/contacto-3/",
+        "label": "Demanar una sessió de mindfulness"
        },
        {
-        "t": "h",
-        "tag": "p",
-        "html": "Tècniques Mindfulness el Prat de Llobregat"
+        "tag": "Amb l'Aleix Boronat o l'Anna Viñas",
+        "title": "Psicoteràpia humanista sensible al trauma",
+        "text": "Un espai per anar elaborant el que has viscut amb cura, al ritme que puguis sostenir.",
+        "href": "/contacto-3/",
+        "label": "Demanar una sessió de psicoteràpia"
        },
        {
-        "t": "text",
-        "html": "<ul>\n<li>Superar els obstacles que la nostra ment ens mostra</li>\n<li>Sentir la companyia i el suport necessari per superar les nostres pors</li>\n<li>Aprofundir en la pràctica meditativa incorporant nous objectes d'Atenció</li>\n<li>Resoldre dubtes</li>\n<li>Consolidar la incorporació de nous coneixements i experiències</li>\n</ul>"
+        "tag": "Amb l'Anna Viñas",
+        "title": "Ioga sensible al trauma",
+        "text": "Moviment i respiració per tornar a habitar el cos, escoltant-lo i sense forçar.",
+        "href": "/contacto-3/",
+        "label": "Demanar una sessió de ioga"
+       },
+       {
+        "title": "Mindfulness terapèutic presencial al Prat",
+        "text": "Sessions individuals de mindfulness al nostre centre del Prat de Llobregat, acordades amb el terapeuta.",
+        "href": "/contacto-3/",
+        "label": "Demanar una sessió presencial"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El preu, la durada i els horaris te'ls expliquem a la primera trucada."
+     }
+    ]
+   ]
+  },
+  {
+   "band": "white",
+   "id": "como-trabajamos",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Com treballem"
+    }
+   ],
+   "cols": [
+    [
+     {
+      "t": "tcards",
+      "variant": "text",
+      "items": [
+       {
+        "title": "Sempre hi ha elecció",
+        "text": "Tu decideixes com, quant i si practiques. Pots parar o canviar de pràctica quan vulguis."
+       },
+       {
+        "title": "Seguretat primer",
+        "text": "Practiquem dins del que pots sostenir avui. Si alguna cosa és massa, ho fem més petit o ho deixem."
+       },
+       {
+        "title": "El cos com a aliat",
+        "text": "Escoltem el cos sense forçar-lo. A vegades ajuda moure's, d'altres recolzar els peus a terra o mirar al voltant."
+       },
+       {
+        "title": "Un recurs, no una cura",
+        "text": "És un complement del tractament del trauma. No el substitueix."
        }
       ]
      }
-    ],
+    ]
+   ]
+  },
+  {
+   "band": "stone",
+   "id": "aterrizar",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Un moment per aterrar"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Una invitació breu, amb els ulls oberts. Pots parar quan vulguis."
+    }
+   ],
+   "cols": [
     [
      {
-      "t": "img",
-      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
-      "alt": "Mindfulness-3-psicoleg-al-prat"
+      "t": "tsteps",
+      "items": [
+       "Apoya los pies en el suelo y nota cómo te sostiene la silla.",
+       "Mira a tu alrededor, sin prisa.",
+       "Nombra en voz baja tres cosas que ves."
+      ]
      }
     ]
    ]
   },
   {
+   "band": "white",
+   "id": "acompanan",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Qui t'acompanya"
+    }
+   ],
    "cols": [
     [
      {
-      "t": "h",
-      "tag": "h3",
-      "html": "A qui va dirigit?"
+      "t": "tcards",
+      "variant": "team",
+      "items": [
+       {
+        "title": "Aleix Boronat",
+        "text": "Terapeuta gestalt, professor i mentor de mindfulness. Es va formar amb Jack Kornfield i Tara Brach. En mindfulness sensible al trauma segueix la línia de David A. Treleaven i Willoughby Britton."
+       },
+       {
+        "title": "Anna Viñas",
+        "text": "Terapeuta gestalt i psicoterapeuta especialitzada en trauma. Ofereix psicoteràpia i ioga sensibles al trauma, i dirigeix Créixer, un centre de psicoteràpia humanista."
+       }
+      ]
      },
      {
-      "t": "h",
-      "tag": "p",
-      "html": "Les tècniques mindfulness van dirigides a tots els adults que senten que un suport professional i la pràctica de la concentració i l'atenció pot portar canvis a les seves vides."
-     }
-    ],
-    [
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "Preus, durada i horaris"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "La durada, la freqüència, els horaris de les tècniques Mindfulness i el preu de les sessions s'acorden amb el terapeuta al començament de la teràpia mindfulness."
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Posa't en contacte amb nosaltres per saber quins terapeutes et poden acompanyar i les seves condicions de treball."
+      "t": "morelink",
+      "href": "/el-equipo-de-profesionales/",
+      "text": "Conèixer tot l'equip"
      }
     ]
    ]
   },
   {
+   "band": "soft",
+   "id": "como-empezar",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Com començar"
+    }
+   ],
    "cols": [
     [
      {
-      "t": "btn",
-      "text": "Demana cita",
-      "href": "/contacto-pedir-cida/"
+      "t": "tsteps",
+      "items": [
+       "Nos escribes o nos llamas",
+       "Hablamos de lo que buscas y de qué sesión encaja contigo",
+       "Acordamos día y hora"
+      ]
      },
      {
-      "t": "btn",
-      "text": "Sobre nosaltres",
-      "href": "/sobre-nosotros/"
+      "t": "h",
+      "tag": "p",
+      "html": "T'expliquem el preu, la durada i els horaris a la primera trucada. Les sessions sensibles al trauma són en línia, per videotrucada; la de mindfulness presencial, al Prat."
      }
     ]
    ]
@@ -288,6 +289,39 @@
     ]
    ],
    "tone": "light"
+  },
+  {
+   "band": "dark",
+   "tone": "dark",
+   "id": "hablemos",
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Parlem"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "html": "626 62 71 24",
+        "href": "tel:626 62 71 24",
+        "icon": "phone"
+       }
+      ]
+     },
+     {
+      "t": "btn",
+      "text": "Demanar una sessió",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "text",
+      "html": "<p class=\"parlem-note\">Aquestes sessions no substitueixen un tractament i no som un servei d'urgències. Si estàs passant un moment de crisi, truca al 112 (emergències) o al 024 (conducta suïcida), o al 061 o al teu centre de salut.</p>"
+     }
+    ]
+   ]
   }
  ],
  "es": "psicoterapias/mindfulness-terapeutico"

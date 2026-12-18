@@ -1,0 +1,86 @@
+{
+  "tagline": "Psicòlegs i terapeutes · El Prat de Llobregat",
+  "skip": "Vés al contingut",
+  "brand_aria_tail": ", inici",
+  "menu_open": "Obre el menú",
+  "menu_close": "Tanca el menú",
+  "nav_aria": "Menú principal",
+  "lang_aria": "Idioma",
+  "mbar_aria": "Contacte ràpid",
+  "mbar_call": "Truca",
+  "wa_float_aria": "Escriu-nos per WhatsApp",
+  "cta": {"text": "Demana cita", "es": "/contacto-3/"},
+  "nav": [
+    {"title": "Inici", "es": "/"},
+    {"title": "L'equip de professionals", "es": "/el-equipo-de-profesionales/"},
+    {"title": "Psicoteràpies", "es": "/psicoterapias/", "children": [
+      {"title": "Psicoteràpies", "es": "/psicoterapias/"},
+      {"title": "Psicoteràpia adults – Teràpia per a adults al Prat", "es": "/psicoterapias/psicoterapia-adultos/"},
+      {"title": "Teràpia de parella al Prat de Llobregat", "es": "/psicoterapias/terapia-de-pareja-prat-llobregat/"},
+      {"title": "Psicòleg infantil al Prat de Llobregat", "es": "/psicoterapias/psicoterapia-infanti/"},
+      {"title": "Assessoria en criança de 0 a 6 anys", "es": "/psicoterapias/asesoria-crianza/"},
+      {"title": "Psicòleg d'adolescents al Prat de Llobregat", "es": "/psicoterapias/psicoterapia-adolescentes/"},
+      {"title": "Psicoteràpia en línia", "es": "/psicoterapias/psicologo-online-psicoterapia/"},
+      {"title": "Psicoteràpia perinatal", "es": "/psicoterapias/psicoterapia-perinatal/"},
+      {"title": "Psicoterapeutes especialistes en Mindfulness al Prat", "es": "/psicoterapias/mindfulness-terapeutico/"}
+    ]},
+    {"title": "Tallers i formacions", "es": "/talleres-y-formaciones/", "children": [
+      {"title": "Tallers i formacions", "es": "/talleres-y-formaciones/"},
+      {"title": "Por, ansietat i Mindfulness", "es": "/talleres-y-formaciones/taller-miedo-ansiedad-mindfulness/"},
+      {"title": "Sessions en grup de Ioga, Mindfulness i Creixement Personal", "es": "/sesiones-grupo-yoga-el-prat-llobregat/"},
+      {"title": "Curs «La Presència Encarnada» – Curs a L'Espiral", "es": "/curso-mindfulness-la-presencia-encarnada/"},
+      {"title": "Grup regular de Mindfulness", "es": "/talleres-y-formaciones/grupo-regular-de-mindfulness/"},
+      {"title": "Gestió de l'Ansietat", "es": "/ansiedad/gestion-de-la-ansiedad-3/"},
+      {"title": "Taller Deixar anar el vell i abraçar el nou", "es": "/taller-soltar-viejo-abrazar-nuevo/"},
+      {"title": "Ansietat, recursos corporals", "es": "/ansiedad-recursos-corporales/"},
+      {"title": "Taller «Els 4 Elements: Cos i Consciència»", "es": "/taller-4-elementos-gestalt-kundalini-yoga/"},
+      {"title": "Introducció a la Teràpia Gestalt", "es": "/talleres-y-formaciones/introduccion-a-la-terapia-gestalt/"},
+      {"title": "Curs Alliberar-se de Pensaments Negatius", "es": "/curso-librarse-malos-pensamientos/"},
+      {"title": "Taller «Entre l'essència i la turbulència»", "es": "/taller-entre-esencia-turbulencia/"},
+      {"title": "La Tribu que Sana", "es": "/talleres-y-formaciones/la-tribu-que-sana/"},
+      {"title": "Treball psicoterapèutic amb somnis", "es": "/talleres-y-formaciones/trabajo-psicoterapeutico-con-suenos/"},
+      {"title": "Sessions d'autoestima, compassió i empatia", "es": "/sesiones-autoestima-compasion-empatia/"},
+      {"title": "Com m'oblido de mi", "es": "/como-me-olvido-de-mi/"},
+      {"title": "Comunicació amb mi i amb els altres", "es": "/comunicacion-conmigo-y-con-los-demas/"}
+    ]},
+    {"title": "Articles", "es": "/articulos/"},
+    {"title": "Contacte", "es": "/contacto-3/"}
+  ],
+  "footer": {
+    "text": "Psicòlegs, terapeutes i mentors en Mindfulness al Prat de Llobregat.",
+    "h_web": "El web",
+    "h_contact": "Contacte",
+    "h_projects": "Altres projectes",
+    "h_legal": "Legal",
+    "links": [
+      {"title": "Inici", "es": "/"},
+      {"title": "L'equip de professionals", "es": "/el-equipo-de-profesionales/"},
+      {"title": "Psicoteràpies", "es": "/psicoterapias/"},
+      {"title": "Tallers i formacions", "es": "/talleres-y-formaciones/"},
+      {"title": "Articles", "es": "/articulos/"},
+      {"title": "Contacte", "es": "/contacto-3/"}
+    ],
+    "legal": [
+      {"title": "Avís legal", "es": "/aviso-legal/"},
+      {"title": "Política de privadesa", "es": "/politica-de-privacidad/"},
+      {"title": "Política de galetes", "es": "/politica-de-cookies/"},
+      {"title": "Preferències de galetes", "es": "/personalizar-cookies/"},
+      {"title": "Declaració d'accessibilitat", "es": "/declaracion-de-accesibilidad/"}
+    ],
+    "kit_digital_alt": ["Finançat per la Unió Europea – NextGenerationEU", "Pla de Recuperació, Transformació i Resiliència"]
+  },
+  "consent": {
+    "aria": "Avís sobre el mapa de Google",
+    "text": "Si l'accepteu, hi veureu el mapa de Google: el vostre navegador es connectarà a Google (rep la vostra adreça IP i pot fer servir galetes). Si no, podeu veure l'adreça i obrir Google Maps amb l'enllaç «Com arribar-hi».",
+    "link": "Política de galetes",
+    "accept": "Accepta",
+    "reject": "Rebutja",
+    "status_yes": "Ara: mapa acceptat",
+    "status_no": "Ara: mapa no acceptat"
+  },
+  "talk": {
+    "text": "Vols parlar d'això que et passa? Explica'ns-ho i t'orientem.",
+    "cita": "Demanar cita",
+    "wa": "Escriure per WhatsApp"
+  }
+}

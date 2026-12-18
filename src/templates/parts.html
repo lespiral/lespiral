@@ -164,10 +164,11 @@
 {% endif %}
 {%- endmacro %}
 
-{% macro talk_cta() -%}
+{% macro talk_cta(t=none, cita='/contacto-3/') -%}
+{% set t = t or ES_CHROME.talk %}
 <div class="talk">
-  <p class="talk__t">¿Quieres hablar de lo que te pasa? Cuéntanos y te orientamos.</p>
-  <p class="talk__b"><a class="btn btn--primary" href="{{ '/contacto-3/'|u }}">Pedir una cita</a> <a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}Escribir por WhatsApp</a></p>
+  <p class="talk__t">{{ t.text }}</p>
+  <p class="talk__b"><a class="btn btn--primary" href="{{ cita|u }}">{{ t.cita }}</a> <a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}{{ t.wa }}</a></p>
 </div>
 {%- endmacro %}
 

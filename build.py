@@ -195,6 +195,57 @@ by_path = {p["path"]: p for p in pages}
 for p in pages:
     p["url"] = "/" + p["path"] + "/" if p["path"] else "/"
 
+# ---------------------------------------------------------------- versió en català (data/ca/)
+# Traduccions noves de pàgines i entrades en castellà, a /ca/<nom en català>/. Sempre amb «noindex, follow», fora dels
+# mapes del web, dels feeds i dels arxius, sense hreflang i sense bloquejar res a robots.txt. Les pàgines que ja eren en
+# català (lang "ca" a data/pages i data/articles) no hi tenen res a veure: no es toquen.
+# Cada traducció porta "es": l'adreça de l'original en castellà (la parella; d'aquí surt la pestanya d'idioma).
+CA_DIR = DATA / "ca"
+CA_ROBOTS = "noindex, follow"
+ca_articles = []
+for f in sorted((CA_DIR / "articles").glob("*.json")) if (CA_DIR / "articles").exists() else []:
+    a = load_json(f)
+    if a:
+        a["_file"] = f.relative_to(ROOT).as_posix()
+        ca_articles.append(a)
+ca_chrome_data = load_json(CA_DIR / "chrome.json") if (CA_DIR / "chrome.json").exists() else None
+es_to_ca, ca_to_es = {}, {}
+for a in ca_articles:
+    for k in ("path", "es", "title", "description", "html", "published"):
+        if not a.get(k):
+            errors.append(f"{a['_file']}: falta «{k}»")
+    if not a.get("path", "ca/").startswith("ca/") or a.get("path") in paths:
+        errors.append(f"{a['_file']}: l'adreça {a.get('path')!r} ha de començar per ca/ i no pot coincidir amb cap pàgina")
+    if a.get("es") not in {x["path"] for x in articles}:
+        errors.append(f"{a['_file']}: l'original en castellà «{a.get('es')}» no és cap entrada de data/articles")
+    if a.get("es") in es_to_ca or a.get("path") in ca_to_es:
+        errors.append(f"{a['_file']}: parella repetida ({a.get('es')} → {a.get('path')})")
+    es_to_ca[a.get("es")] = a.get("path")
+    ca_to_es[a.get("path")] = a.get("es")
+    if a.get("lang") != "ca":
+        errors.append(f"{a['_file']}: lang ha de ser «ca»")
+
+
+def ca_href(href):
+    """Adreça en castellà → la seva parella en català si ja existeix; si no, la mateixa (mentre no hi hagi la traducció)."""
+    if not href or not href.startswith("/") or href.startswith("//"):
+        return href
+    m = re.match(r"^(/[^?#]*)(.*)$", href)
+    key = m.group(1).strip("/")
+    return ("/" + es_to_ca[key] + "/" + m.group(2)) if key in es_to_ca else href
+
+
+def ca_links(h):
+    return re.sub(r'(href=")(/[^"]*)(")', lambda m: m.group(1) + ca_href(m.group(2)) + m.group(3), h)
+
+
+for a in ca_articles:
+    a["html"] = ca_links(a.get("html", ""))
+    a["date_text"] = fecha(a["published"], "ca")
+    a["summary"] = plain(a["html"], 28)
+    a["url"] = "/" + a["path"] + "/"
+ca_articles.sort(key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+
 
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
 def internal_targets():
@@ -373,9 +424,36 @@ def simple_autop(t):
 
 
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html", "xml"]), trim_blocks=True, lstrip_blocks=True)
-env.filters.update(u=u, fix=fix_html, plain=plain, fecha=fecha, row_kind=row_kind, group_buttons=group_buttons, wpautop=simple_autop)
+env.filters.update(cah=ca_href, u=u, fix=fix_html, plain=plain, fecha=fecha, row_kind=row_kind, group_buttons=group_buttons, wpautop=simple_autop)
 env.globals.update(cursos_ap=load_json(DATA / "cursos-atencio-plena.json"), anunci_ap=load_json(DATA / "anunci-atencio-plena.json"), icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
                    articles=articles, by_path=by_path, Markup=Markup)
+
+def _resolve(items):
+    out = []
+    for n in items:
+        m = dict(n)
+        m["href"] = ca_href(n["es"])
+        if n.get("children"):
+            m["children"] = _resolve(n["children"])
+        out.append(m)
+    return out
+
+
+ES_CHROME = {"is_ca": False, "tagline": site["tagline"], "skip": "Ir al contenido", "brand_aria_tail": ", inicio",
+             "menu_open": "Abrir el menú", "menu_close": "Cerrar el menú", "nav_aria": "Menú principal", "lang_aria": "Idioma",
+             "mbar_aria": "Contacto rápido", "mbar_call": "Llamar", "wa_float_aria": "Escríbenos por WhatsApp",
+             "cta": site["cta"], "nav": site["nav"], "consent": site["consent"],
+             "footer": {**site["footer"], "h_web": "La web", "h_contact": "Contacto", "h_projects": "Otros proyectos", "h_legal": "Legal"},
+             "talk": {"text": "¿Quieres hablar de lo que te pasa? Cuéntanos y te orientamos.", "cita": "Pedir una cita", "wa": "Escribir por WhatsApp"}}
+CA_CHROME = None
+if ca_chrome_data:
+    cf = ca_chrome_data["footer"]
+    CA_CHROME = {**ca_chrome_data, "is_ca": True, "cta": {"text": ca_chrome_data["cta"]["text"], "href": ca_href(ca_chrome_data["cta"]["es"])},
+                 "nav": _resolve(ca_chrome_data["nav"]),
+                 "footer": {**site["footer"], **{k: v for k, v in cf.items() if k not in ("links", "legal", "kit_digital_alt")},
+                            "links": _resolve(cf["links"]), "legal": _resolve(cf["legal"]),
+                            "kit_digital": [{**k, "alt": alt} for k, alt in zip(site["footer"]["kit_digital"], cf["kit_digital_alt"])]}}
+env.globals.update(ES_CHROME=ES_CHROME, CA_CHROME=CA_CHROME, ca_recent=[])
 
 REVIEWS_MARK = "<div data-ressenyes></div>"
 
@@ -398,6 +476,13 @@ PAGES_DONE = []
 def render(template, path, **ctx):
     """path: "" (portada), "contacto-3", "category/articulos/page/2"... o un fitxer ("404.html")."""
     is_file = path.endswith(".html") or path.endswith(".xml") or path.endswith(".txt")
+    ctx.setdefault("chrome", ES_CHROME)
+    # Pestanya d'idioma: només a les pàgines que tenen parella (la traducció existeix), sempre amb les dues adreces
+    if path in es_to_ca:
+        ctx.setdefault("alt_lang", {"current": "es", "es": "/" + path + "/" if path else "/", "ca": "/" + es_to_ca[path] + "/"})
+    elif path in ca_to_es:
+        es_p = ca_to_es[path]
+        ctx.setdefault("alt_lang", {"current": "ca", "es": "/" + es_p + "/" if es_p else "/", "ca": "/" + path + "/"})
     out = env.get_template(template).render(path=path, canonical=None if is_file else canonical(path), **ctx)
     dest = OUT / path if is_file else OUT / path / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -477,6 +562,16 @@ for i, a in enumerate(articles):
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=newer, older=older,
                  ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], lang,
                             a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+
+# Traduccions en català (data/ca/articles/): noindex, follow; no entren a cap llistat, mapa ni feed
+for a in ca_articles:
+    if not want(a["path"]):
+        continue
+    out = render("article.html", a["path"], article=a, lang="ca", page_title=a.get("seo_title") or a["title"],
+                 description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=None, older=None,
+                 robots_meta=CA_ROBOTS, chrome=CA_CHROME, ca_recent=[x for x in ca_articles if x["path"] != a["path"]],
+                 ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], "ca", a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara
@@ -607,7 +702,7 @@ if (ROOT / "CNAME").exists():
     shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 
 # Enllaços interns de les dades que no porten enlloc
-known = internal_targets() | {"/" + o.strip("/") + "/" for o in site.get("redirects", {})} | {"/" + g[0] + "/" for g in groups} | {"/feed/", "/category/articulos/feed/"}
+known = internal_targets() | {"/" + a["path"] + "/" for a in ca_articles} | {"/" + o.strip("/") + "/" for o in site.get("redirects", {})} | {"/" + g[0] + "/" for g in groups} | {"/feed/", "/category/articulos/feed/"}
 broken = set()
 for f in OUT.rglob("index.html"):
     for m in re.finditer(r'href="' + re.escape(BASE) + r'([^"#?]*)', f.read_text(encoding="utf-8")):
@@ -634,3 +729,15 @@ if broken:
         print(f"  /{src}/ → {t}")
 for w in sorted(set(warnings))[:20]:
     print("Avís:", w)
+
+# Taula de correspondència castellà ↔ català (data/ca/correspondencia.csv): cada pàgina i entrada en castellà amb la seva parella
+if ONLY is None:
+    import csv
+    with open(CA_DIR / "correspondencia.csv", "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["tipus", "castellà", "català", "estat"])
+        for kind, items in (("pàgina", sorted(p["path"] for p in pages if p.get("lang", "es") == "es")),
+                            ("entrada", sorted(a["path"] for a in articles if a.get("lang", "es") == "es"))):
+            for pth in items:
+                c = es_to_ca.get(pth)
+                w.writerow([kind, "/" + pth + "/" if pth else "/", "/" + c + "/" if c else "", "traduïda" if c else "pendent"])

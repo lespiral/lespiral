@@ -105,6 +105,15 @@ strong{font-weight:600;color:var(--ink)}
 }
 @media (max-width:420px){.brand__sub{letter-spacing:.08em;font-size:9.5px}.brand__name{font-size:19px}.brand__logo{width:44px;height:44px}}
 
+/* Pestanya d'idioma (només a les pàgines que tenen traducció) */
+.langtab{display:flex;gap:2px;flex:none;border:1px solid var(--line);border-radius:999px;padding:2px;font:600 12px/1 var(--sans);letter-spacing:.04em}
+.langtab a{padding:7px 10px;border-radius:999px;color:var(--text);text-decoration:none}
+.langtab a:hover{background:var(--c50)}
+.langtab a[aria-current]{background:var(--c800);color:#fff}
+.langtab a:focus-visible{outline:3px solid var(--c500);outline-offset:2px}
+@media (max-width:1023px){.langtab{order:2;margin-left:auto}.menu-btn{order:3}}
+@media (max-width:520px){.topbar__in:has(.langtab){gap:8px}.topbar__in:has(.langtab) .brand{flex:1 1 auto}.topbar__in:has(.langtab) .brand__text{min-width:0;overflow:hidden}.topbar__in:has(.langtab) .brand__sub{overflow:hidden;text-overflow:ellipsis}.topbar__in:has(.langtab) .menu-btn{padding:6px}.langtab a{padding:7px 8px}}
+
 main{padding-top:var(--topbar)}
 
 /* Portada */

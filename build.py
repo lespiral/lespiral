@@ -287,6 +287,47 @@ for p in ca_pages:
     p["url"] = "/" + p["path"] + "/"
 
 
+# ---------------------------------------------------------------- sessions del curs gratuït de 40 dies d'Atenció Plena
+# data/sessions/es/*.json (castellà, indexables) i data/sessions/ca/*.json (català, «noindex, nofollow»). Decidit el 18/12/2026:
+# cap enllaç visible des del web ni entre sessions; fora del mapa principal; mapa a part només amb les 40 adreces en castellà
+# (sitemap-atencion-plena-40-dias.xml, que no surt a sitemap_index.xml ni a robots.txt); sense hreflang ni pestanya ES | CA;
+# la correspondència castellà ↔ català es porta a Drive («13 Taula de correspondència ES-CA de les sessions»), no a data/ca/correspondencia.csv.
+SESS_ES_PREFIX, SESS_CA_PREFIX = "atencion-plena-40-dias/", "ca/atencio-plena-40-dies/"
+SESS_ROBOTS_CA = "noindex, nofollow"
+sessions_es, sessions_ca = [], []
+for _lang, _lst in (("es", sessions_es), ("ca", sessions_ca)):
+    _d = DATA / "sessions" / _lang
+    for f in sorted(_d.glob("*.json")) if _d.exists() else []:
+        s = load_json(f)
+        if not s:
+            continue
+        s["_file"] = f.relative_to(ROOT).as_posix()
+        s["lang"] = _lang
+        _lst.append(s)
+for s in sessions_es + sessions_ca:
+    for k in ("n", "path", "title", "description", "og_title", "og_description", "og_image", "og_image_alt", "html", "wa_msg", "msgs"):
+        if not s.get(k):
+            errors.append(f"{s['_file']}: falta «{k}»")
+    if not str(s.get("path", "")).startswith(SESS_ES_PREFIX if s["lang"] == "es" else SESS_CA_PREFIX):
+        errors.append(f"{s['_file']}: l'adreça {s.get('path')!r} no segueix la convenció de les sessions")
+    if s.get("path") in paths:
+        errors.append(f"{s['_file']}: l'adreça {s.get('path')!r} coincideix amb una altra pàgina")
+    h = s.get("html", "")
+    if "atencion-plena-40-dias/" in h or "atencio-plena-40-dies/" in h:
+        errors.append(f"{s['_file']}: una sessió no pot enllaçar cap altra sessió")
+    if s["lang"] == "es" and re.search(r'href="/ca/', h):
+        errors.append(f"{s['_file']}: les sessions en castellà no poden enllaçar cap pàgina en català")
+    if s["lang"] == "ca" and s.get("html", "").count("<h1") != 1:
+        errors.append(f"{s['_file']}: ha de tenir un sol H1")
+_sess_paths = [s["path"] for s in sessions_es + sessions_ca]
+if len(_sess_paths) != len(set(_sess_paths)):
+    errors.append("sessions: adreça repetida")
+if sessions_ca and {s["n"] for s in sessions_ca} != {s["n"] for s in sessions_es}:
+    errors.append("sessions: el català i el castellà no tenen les mateixes sessions")
+for s in sessions_ca:
+    s["html"] = ca_links(s["html"])
+
+
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
 def internal_targets():
     out = set()
@@ -662,6 +703,15 @@ for a in ca_articles:
                  ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], "ca", a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
+# Sessions del curs de 40 dies (sessio.html): castellà indexable; català «noindex, nofollow». Cap llistat, mapa principal ni feed.
+for s in sessions_es + sessions_ca:
+    if not want(s["path"]):
+        continue
+    ca = s["lang"] == "ca"
+    out = render("sessio.html", s["path"], page=s, lang=s["lang"], page_title=s["title"], description=s["description"], og_type="article",
+                 og_image=s["og_image"], ld=None, **({"robots_meta": SESS_ROBOTS_CA, "chrome": CA_CHROME} if ca else {}))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara
 arch = site["archives"]
 groups = [("category/" + arch["category"]["slug"], arch["category"]["name"], [a for a in articles if arch["category"]["slug"] in a.get("categories", [])], None)]
@@ -757,6 +807,15 @@ if ONLY is None:
         f"\t<sitemap>\n\t\t<loc>{SITE_URL}post-sitemap.xml</loc>\n\t\t<lastmod>{last_post}</lastmod>\n\t</sitemap>\n"
         f"\t<sitemap>\n\t\t<loc>{SITE_URL}page-sitemap.xml</loc>\n\t\t<lastmod>{last_page}</lastmod>\n\t</sitemap>\n"
         "</sitemapindex>\n", encoding="utf-8")
+
+if ONLY is None and sessions_es:
+    # Mapa a part: només les adreces en castellà de les sessions (no és a sitemap_index.xml ni a robots.txt ni hi ha cap enllaç)
+    _today = time.strftime("%Y-%m-%d")
+    (OUT / "sitemap-atencion-plena-40-dias.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"\t<url>\n\t\t<loc>{escape(canonical(s['path']))}</loc>\n\t\t<lastmod>{_today}</lastmod>\n\t</url>\n"
+                 for s in sorted(sessions_es, key=lambda s: s["n"]))
+        + "</urlset>\n", encoding="utf-8")
 
 (OUT / "assets").mkdir(exist_ok=True)
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")

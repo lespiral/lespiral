@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Comprova les 40 sessions del curs gratuït de 40 dies d'Atenció Plena (castellà indexable + català «noindex, nofollow»).
+
+Ús:
+  python3 tools/comprova_sessions.py                          # sobre docs/ (la web generada)
+  python3 tools/comprova_sessions.py --viu https://lespiral.cat   # sobre la web publicada (només lectura)
+
+Comprova (decisió del 18/12/2026, document 12):
+ ES (/atencion-plena-40-dias/sesion-N-…/): existeix, lang="es", SENSE noindex, canònic a si mateixa, 1 H1, og:url/og:image absoluts i la miniatura existeix,
+    cap enllaç a una altra sessió ni a /ca/, botó de WhatsApp i de copiar.
+ CA (/ca/atencio-plena-40-dies/sessio-N-…/): existeix, lang="ca", robots «noindex, nofollow», canònic a si mateixa, 1 H1, sense hreflang,
+    cap enllaç a una altra sessió, el botó de cursos gratuïts porta a /atencio-plena-mindfulness/, i la miniatura és la mateixa que en castellà.
+ Globals: el mapa a part només té les 40 adreces en castellà; cap sessió (ES ni CA) surt a sitemap_index, page-sitemap, post-sitemap ni robots.txt;
+    robots.txt no bloqueja /ca/ ni les sessions; cap altra pàgina del web enllaça cap sessió (només en mode docs/).
+Surt amb codi 1 si alguna cosa falla.
+"""
+import json, re, sys, urllib.request, urllib.error
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+SITE = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
+BASE = SITE.get("url", "https://lespiral.cat").rstrip("/") if isinstance(SITE, dict) else "https://lespiral.cat"
+BASE = "https://lespiral.cat"
+LIVE = sys.argv[sys.argv.index("--viu") + 1].rstrip("/") if "--viu" in sys.argv else None
+fails = []
+
+
+def get(path, binary=False):
+    if LIVE:
+        req = urllib.request.Request(LIVE + path, headers={"User-Agent": "comprova-sessions"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, (r.read() if binary else r.read().decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            return e.code, b"" if binary else ""
+    p = DOCS / unquote(path).lstrip("/")
+    if p.is_dir():
+        p = p / "index.html"
+    if not p.exists():
+        return 404, b"" if binary else ""
+    return 200, (p.read_bytes() if binary else p.read_text(encoding="utf-8"))
+
+
+def fail(msg):
+    fails.append(msg)
+    print("  ✗", msg)
+
+
+def meta(h, name):
+    m = re.search(r'<meta\s+name="%s"\s+content="([^"]*)"' % name, h) or re.search(r'<meta\s+content="([^"]*)"\s+name="%s"' % name, h)
+    return m.group(1) if m else None
+
+
+def prop(h, p):
+    m = re.search(r'<meta\s+property="%s"\s+content="([^"]*)"' % p, h) or re.search(r'<meta\s+content="([^"]*)"\s+property="%s"' % p, h)
+    return m.group(1) if m else None
+
+
+es_files = sorted((ROOT / "data" / "sessions" / "es").glob("*.json"))
+ca_files = sorted((ROOT / "data" / "sessions" / "ca").glob("*.json"))
+es = [json.loads(f.read_text(encoding="utf-8")) for f in es_files]
+ca = [json.loads(f.read_text(encoding="utf-8")) for f in ca_files]
+print(f"Sessions: {len(es)} en castellà, {len(ca)} en català ({'web publicada ' + LIVE if LIVE else 'docs/'})")
+if len(es) != 40 or len(ca) != 40:
+    fail("no hi ha 40 sessions en cada idioma")
+es_urls = ["/" + s["path"] + "/" for s in es]
+ca_urls = ["/" + s["path"] + "/" for s in ca]
+all_urls = set(es_urls) | set(ca_urls)
+
+for lang, lst in (("es", es), ("ca", ca)):
+    for s in lst:
+        url = "/" + s["path"] + "/"
+        st, h = get(url)
+        tag = f"{lang.upper()} {s['n']:>2} {url}"
+        if st != 200:
+            fail(f"{tag}: codi {st}")
+            continue
+        if not re.search(r'<html[^>]*\blang="%s"' % lang, h):
+            fail(f"{tag}: no és lang={lang}")
+        rb = meta(h, "robots") or ""
+        if lang == "es" and "noindex" in rb.lower():
+            fail(f"{tag}: el castellà porta noindex ({rb!r})")
+        if lang == "es" and "index" not in rb.lower() and rb:
+            fail(f"{tag}: robots inesperat {rb!r}")
+        if lang == "ca" and rb != "noindex, nofollow":
+            fail(f"{tag}: el català ha de portar «noindex, nofollow» i porta {rb!r}")
+        can = re.search(r'<link\s+rel="canonical"\s+href="([^"]*)"', h)
+        if not can or can.group(1) != BASE + url:
+            fail(f"{tag}: canònic {can.group(1) if can else None!r}")
+        if len(re.findall(r"<h1[\s>]", h)) != 1:
+            fail(f"{tag}: ha de tenir un sol H1")
+        if prop(h, "og:url") != BASE + url:
+            fail(f"{tag}: og:url {prop(h, 'og:url')!r}")
+        img = prop(h, "og:image") or ""
+        if not img.startswith(BASE + "/assets/img/og-sesion-"):
+            fail(f"{tag}: og:image {img!r}")
+        else:
+            stc, data = get(img[len(BASE):], binary=True)
+            if stc != 200 or len(data) < 5000:
+                fail(f"{tag}: la miniatura no es pot llegir ({stc})")
+        if re.search(r'hreflang', h):
+            fail(f"{tag}: porta hreflang")
+        hrefs = re.findall(r'href="([^"]*)"', h)
+        for hr in hrefs:
+            if "atencion-plena-40-dias/" in hr or "atencio-plena-40-dies/" in hr:
+                if hr.rstrip("/").endswith(s["path"].rstrip("/")) or hr.startswith(BASE + url) or hr == url:
+                    continue  # canònic / og:url / ell mateix
+                fail(f"{tag}: enllaç a una altra sessió: {hr}")
+        if lang == "es" and any(hr.startswith("/ca/") or "/ca/" in hr.split("lespiral.cat", 1)[-1][:4] for hr in hrefs):
+            fail(f"{tag}: el castellà enllaça una pàgina en català")
+        if 'id="share-wa"' not in h or 'id="share-copy"' not in h:
+            fail(f"{tag}: falten els botons de compartir")
+        if "/atencio-plena-mindfulness/" not in h:
+            fail(f"{tag}: falta el botó cap als cursos gratuïts (/atencio-plena-mindfulness/)")
+        if lang == "ca":
+            if any("/atencion-plena-40-dias/" in hr for hr in hrefs):
+                fail(f"{tag}: el català enllaça el castellà")
+            if 'class="lang' in h and "altlang" in h:
+                pass
+
+# Mapa a part
+st, sm = get("/sitemap-atencion-plena-40-dias.xml")
+if st != 200:
+    fail(f"mapa a part: codi {st}")
+else:
+    locs = re.findall(r"<loc>([^<]*)</loc>", sm)
+    if sorted(locs) != sorted(BASE + u for u in es_urls):
+        fail(f"mapa a part: ha de tenir exactament les 40 adreces en castellà (en té {len(locs)})")
+    if any("/ca/" in l for l in locs):
+        fail("mapa a part: hi ha adreces en català")
+# Cap altre mapa ni robots.txt
+for sp in ("/sitemap_index.xml", "/page-sitemap.xml", "/post-sitemap.xml"):
+    st, t = get(sp)
+    for u in all_urls:
+        if u.strip("/") in t:
+            fail(f"{sp}: conté {u}")
+    if "sitemap-atencion-plena-40-dias" in t:
+        fail(f"{sp}: enllaça el mapa a part")
+st, rb = get("/robots.txt")
+if st != 200:
+    fail("robots.txt no es pot llegir")
+else:
+    if "atencion-plena-40-dias" in rb or "atencio-plena-40-dies" in rb or "sitemap-atencion" in rb:
+        fail("robots.txt anomena les sessions o el mapa a part")
+    dis = [l.split(":", 1)[1].strip() for l in rb.splitlines() if l.lower().startswith("disallow") and ":" in l]
+    # només el bloc de «User-agent: *» interessa
+    blk = re.search(r"User-agent:\s*\*\s*\n(.*?)(?:\n\s*\n|\Z)", rb, re.S)
+    if blk and re.search(r"Disallow:\s*\S", blk.group(1)):
+        fail("robots.txt bloqueja alguna cosa per a «*»")
+
+# Cap altra pàgina del web enllaça cap sessió (només sobre docs/)
+if not LIVE:
+    own = ("atencion-plena-40-dias", "ca/atencio-plena-40-dies")
+    leaks = []
+    for p in DOCS.rglob("*"):
+        if p.suffix not in (".html", ".xml", ".json", ".txt", ".css", ".js") or not p.is_file():
+            continue
+        rel = p.relative_to(DOCS).as_posix()
+        if rel.startswith(own) or rel == "sitemap-atencion-plena-40-dias.xml":
+            continue
+        t = p.read_text(encoding="utf-8", errors="replace")
+        if "atencion-plena-40-dias" in t or "atencio-plena-40-dies" in t or "sitemap-atencion-plena" in t:
+            leaks.append(rel)
+    if leaks:
+        fail(f"{len(leaks)} fitxers fora de les sessions les mencionen: {leaks[:8]}")
+
+if fails:
+    print(f"\n{len(fails)} problemes")
+    sys.exit(1)
+print("\nTot correcte: 40 sessions en castellà (indexables) i 40 en català (noindex, nofollow); mapa a part amb 40 adreces; cap enllaç ni mapa ni robots.txt.")

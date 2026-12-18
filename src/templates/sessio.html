@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{# Pàgines de sessió del curs gratuït de 40 dies d'Atenció Plena (data/sessions/es/ i data/sessions/ca/).
+   El contingut (page.html) és el text aprovat per l'Aleix, tal com va arribar: no es toca res. Els estils van dins «.sess» (src/site.css)
+   perquè cap pàgina existent canviï. Sense enllaços des de la resta del web ni entre sessions; fora del mapa principal (build.py). #}
+{% block content %}
+<div class="sess">
+{{ page.html|fix }}
+</div>
+<script>
+/* Botons de compartir: usen l'adreça real de la pàgina; sense dades de seguiment */
+(function(){
+  var url = location.href.split('#')[0];
+  var msg = {{ (page.wa_msg ~ ' ')|tojson }};
+  var T = {{ page.msgs|tojson }};
+  var wa = document.getElementById('share-wa');
+  var cp = document.getElementById('share-copy');
+  var ok = document.getElementById('share-ok');
+  if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(msg + url);
+  if (!cp) return;
+  function done(t){ if (ok){ ok.textContent = t; setTimeout(function(){ ok.textContent = ''; }, 3500); } }
+  cp.addEventListener('click', function(){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ done(T[0]); }, fallback);
+    } else { fallback(); }
+  });
+  function fallback(){
+    var t = document.createElement('textarea'); t.value = url; t.setAttribute('readonly','');
+    t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); done(T[1]); }
+    catch(e){ done(T[2]); }
+    document.body.removeChild(t);
+  }
+})();
+</script>
+{% endblock %}

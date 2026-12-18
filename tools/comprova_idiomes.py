@@ -54,6 +54,8 @@ for f in sorted((ROOT / "data" / "ca").rglob("*.json")):
         continue
     d = json.loads(f.read_text(encoding="utf-8"))
     pairs[d["path"]] = d["es"]
+# Pàgines en castellà que no són articles: la pestanya ES | CA hi surt només quan l'Aleix ho aprovi (build.py, ES_PAGE_TAB)
+ES_PAGES = {json.loads(f.read_text(encoding="utf-8"))["path"] for f in (ROOT / "data" / "pages").rglob("*.json")}
 print(f"Traduccions a data/ca/: {len(pairs)}  ({'web publicada ' + LIVE if LIVE else 'docs/'})")
 
 # Mapes del web
@@ -98,7 +100,10 @@ for ca, es in pairs.items():
         r2 = re.findall(r'<meta name="robots" content="([^"]*)"', h2)
         if any("noindex" in x for x in r2):
             fail(f"/{es}/: l'original en castellà ha quedat amb noindex ({r2})")
-        if f'href="/{ca}/"' not in h2 and f'href="{ca}/"' not in h2:
+        if es in ES_PAGES:
+            if 'class="langtab"' in h2:
+                notes.append(f"/{es or ''}/: té la pestanya d'idioma (es pot, però l'Aleix encara no ho ha aprovat per a les pàgines en castellà)")
+        elif f'href="/{ca}/"' not in h2 and f'href="{ca}/"' not in h2:
             fail(f"/{es}/: no porta cap botó d'idioma cap a /{ca}/")
         if f"{root}/{es}/" not in sitemap_urls and es:
             notes.append(f"/{es}/ no és al mapa del web (cal mirar-ho)")
@@ -141,6 +146,8 @@ for pg in pages:
 for ca, es in pairs.items():
     for pg in (f"/{ca}/", f"/{es}/" if es else "/"):
         c, h = get(pg)
+        if pg == (f"/{es}/" if es else "/") and es in ES_PAGES:
+            continue
         if c == 200 and 'class="langtab"' not in h:
             fail(f"{pg}: falta la pestanya d'idioma")
 

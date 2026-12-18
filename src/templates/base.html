@@ -43,7 +43,7 @@
 
   <header class="topbar">
     <div class="wrap topbar__in">
-      <a class="brand" href="{{ '/'|u }}" aria-label="{{ site.name }}{{ L.brand_aria_tail }}">
+      <a class="brand" href="{{ (L.home or '/')|u }}" aria-label="{{ site.name }}{{ L.brand_aria_tail }}">
         <img class="brand__logo" src="{{ '/assets/img/logo-espiral.png'|u }}" alt="" width="52" height="52">
         <span class="brand__text"><span class="brand__name">{{ site.name }}</span><span class="brand__sub">{% set tg = L.tagline.split(' · ') %}<span class="brand__sub-a">{{ tg[0] }}</span>{% if tg|length > 1 %}<span class="brand__sub-b"> · {{ tg[1] }}</span>{% endif %}</span></span>
       </a>
@@ -71,7 +71,7 @@
     </div>
   </header>
 
-  <main id="contingut" class="page-{{ (path|replace('/', '--')) or 'home' }}">
+  <main id="contingut" class="page-{{ (path|replace('/', '--')) or 'home' }}{% if es_path is defined %} page-{{ es_path|replace('/', '--') or 'home' }}{% endif %}">
 {% block content %}{% endblock %}
   </main>
 
@@ -108,7 +108,7 @@
   </footer>
 
   {# Barra fija del móvil (solo ≤768 px): llamar y WhatsApp. No sale en /contacto-3/, que ya tiene los botones. No carga nada de terceros. #}
-  {% if path != "contacto-3" %}<nav class="mbar" aria-label="{{ L.mbar_aria }}"><a class="mbar__call" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}<span>{{ L.mbar_call }}</span></a><a class="mbar__wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}<span>WhatsApp</span></a></nav>{% endif %}
+  {% if (es_path if es_path is defined else path) != "contacto-3" %}<nav class="mbar" aria-label="{{ L.mbar_aria }}"><a class="mbar__call" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}<span>{{ L.mbar_call }}</span></a><a class="mbar__wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}<span>WhatsApp</span></a></nav>{% endif %}
 
   {# Aviso del mapa de Google: només es mostra a la pàgina que té mapa i mentre no s'hagi triat (src/site.js). #}
   <div class="consent" id="consent" role="region" aria-label="{{ L.consent.aria }}" hidden>

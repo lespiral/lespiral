@@ -226,6 +226,30 @@ for a in ca_articles:
         errors.append(f"{a['_file']}: lang ha de ser «ca»")
 
 
+# Pàgines traduïdes (data/ca/pages/*.json): "path" ca/<nom> (la portada és "ca"), "es" l'adreça de l'original ("" = portada)
+ca_pages = []
+_es_pages = {x["path"]: x for x in pages if x.get("lang", "es") == "es"}
+for f in sorted((CA_DIR / "pages").glob("*.json")) if (CA_DIR / "pages").exists() else []:
+    p = load_json(f)
+    if not p:
+        continue
+    p["_file"] = f.relative_to(ROOT).as_posix()
+    ca_pages.append(p)
+    if p.get("path") != "ca" and not str(p.get("path", "")).startswith("ca/"):
+        errors.append(f"{p['_file']}: l'adreça {p.get('path')!r} ha de ser «ca» o començar per ca/")
+    if p.get("path") in paths:
+        errors.append(f"{p['_file']}: l'adreça {p.get('path')!r} coincideix amb una altra pàgina")
+    if p.get("es") not in _es_pages:
+        errors.append(f"{p['_file']}: l'original en castellà «{p.get('es')}» no és cap pàgina en castellà de data/pages")
+    if p.get("es") in es_to_ca or p.get("path") in ca_to_es:
+        errors.append(f"{p['_file']}: parella repetida ({p.get('es')} → {p.get('path')})")
+    es_to_ca[p.get("es")] = p.get("path")
+    ca_to_es[p.get("path")] = p.get("es")
+    if p.get("lang") != "ca":
+        errors.append(f"{p['_file']}: lang ha de ser «ca»")
+    p["robots"] = None
+
+
 def ca_href(href):
     """Adreça en castellà → la seva parella en català si ja existeix; si no, la mateixa (mentre no hi hagi la traducció)."""
     if not href or not href.startswith("/") or href.startswith("//"):
@@ -245,6 +269,22 @@ for a in ca_articles:
     a["summary"] = plain(a["html"], 28)
     a["url"] = "/" + a["path"] + "/"
 ca_articles.sort(key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+
+
+def ca_deep(o):
+    """Dins d'una pàgina traduïda, tots els enllaços interns porten a la parella en català si ja existeix."""
+    if isinstance(o, dict):
+        return {k: (ca_href(v) if k == "href" and isinstance(v, str) else ca_deep(v)) for k, v in o.items()}
+    if isinstance(o, list):
+        return [ca_deep(v) for v in o]
+    if isinstance(o, str) and 'href="/' in o:
+        return ca_links(o)
+    return o
+
+
+ca_pages = [{**ca_deep({k: v for k, v in p.items() if k != "_file"}), "_file": p["_file"]} for p in ca_pages]
+for p in ca_pages:
+    p["url"] = "/" + p["path"] + "/"
 
 
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
@@ -439,7 +479,21 @@ def _resolve(items):
     return out
 
 
-ES_CHROME = {"is_ca": False, "tagline": site["tagline"], "skip": "Ir al contenido", "brand_aria_tail": ", inicio",
+ES_UI = {"call": "Llamar", "directions": "Cómo llegar (Google Maps)", "open_maps": "Abrir en Google Maps",
+         "map_note": "Para ver aquí el mapa hay que aceptar el aviso de Google.", "cookie_prefs": "Preferencias de cookies",
+         "map_title": "Mapa:", "map_google": "Mapa de Google", "rv_aria": "Opiniones de Google de", "rv_src": site["reviews"]["label"],
+         "rv_more": "Más opiniones en Google Maps", "rv_of": "de", "new_tab": "(se abre en una pestaña nueva)", "pager_aria": "Paginación",
+         "prev": "« Anterior", "next": "Siguiente »", "last_aria": "Últimos artículos (se desliza hacia los lados)",
+         "bio_more": "Ver formación completa", "bio_less": "Ocultar formación", "steps_aria": "Los tres pasos",
+         "reviews_button": site["reviews"]["button"], "reviews_label": site["reviews"]["label"]}
+CA_UI = {"call": "Truca", "directions": "Com arribar-hi (Google Maps)", "open_maps": "Obre a Google Maps",
+         "map_note": "Per veure aquí el mapa cal acceptar l'avís de Google.", "cookie_prefs": "Preferències de galetes",
+         "map_title": "Mapa:", "map_google": "Mapa de Google", "rv_aria": "Opinions de Google de", "rv_src": "Opinió de Google",
+         "rv_more": "Més opinions a Google Maps", "rv_of": "de", "new_tab": "(s'obre en una pestanya nova)", "pager_aria": "Paginació",
+         "prev": "« Anterior", "next": "Següent »", "last_aria": "Últims articles (es desllisa cap als costats)",
+         "bio_more": "Veure la formació completa", "bio_less": "Amagar la formació", "steps_aria": "Els tres passos",
+         "reviews_button": "Llegeix les nostres opinions a Google", "reviews_label": "Opinió de Google"}
+ES_CHROME = {"ui": ES_UI, "is_ca": False, "tagline": site["tagline"], "skip": "Ir al contenido", "brand_aria_tail": ", inicio",
              "menu_open": "Abrir el menú", "menu_close": "Cerrar el menú", "nav_aria": "Menú principal", "lang_aria": "Idioma",
              "mbar_aria": "Contacto rápido", "mbar_call": "Llamar", "wa_float_aria": "Escríbenos por WhatsApp",
              "cta": site["cta"], "nav": site["nav"], "consent": site["consent"],
@@ -448,7 +502,7 @@ ES_CHROME = {"is_ca": False, "tagline": site["tagline"], "skip": "Ir al contenid
 CA_CHROME = None
 if ca_chrome_data:
     cf = ca_chrome_data["footer"]
-    CA_CHROME = {**ca_chrome_data, "is_ca": True, "cta": {"text": ca_chrome_data["cta"]["text"], "href": ca_href(ca_chrome_data["cta"]["es"])},
+    CA_CHROME = {**ca_chrome_data, "ui": CA_UI, "home": ca_href("/"), "is_ca": True, "cta": {"text": ca_chrome_data["cta"]["text"], "href": ca_href(ca_chrome_data["cta"]["es"])},
                  "nav": _resolve(ca_chrome_data["nav"]),
                  "footer": {**site["footer"], **{k: v for k, v in cf.items() if k not in ("links", "legal", "kit_digital_alt")},
                             "links": _resolve(cf["links"]), "legal": _resolve(cf["legal"]),
@@ -469,8 +523,18 @@ def with_reviews(h):
 env.filters["with_reviews"] = with_reviews
 for p in pages:
     assign_bands(p)
+for p in ca_pages:
+    assign_bands(p)
+# Llistat d'articles en català (per a /ca/articles/): les traduccions i l'article que ja era en català
+ca_list = sorted(ca_articles + [a for a in articles if a.get("lang") == "ca"], key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+env.globals.update(ca_list=ca_list)
 
 PAGES_DONE = []
+
+
+# La pestanya ES | CA a les pàgines en castellà que no són articles no es posa fins que l'Aleix ho aprovi (encara hi surt només a la banda catalana)
+ES_PAGE_TAB = False
+ES_ARTICLE_PATHS = {a["path"] for a in articles}
 
 
 def render(template, path, **ctx):
@@ -478,11 +542,13 @@ def render(template, path, **ctx):
     is_file = path.endswith(".html") or path.endswith(".xml") or path.endswith(".txt")
     ctx.setdefault("chrome", ES_CHROME)
     # Pestanya d'idioma: només a les pàgines que tenen parella (la traducció existeix), sempre amb les dues adreces
-    if path in es_to_ca:
+    if path in es_to_ca and (path in ES_ARTICLE_PATHS or ES_PAGE_TAB):
         ctx.setdefault("alt_lang", {"current": "es", "es": "/" + path + "/" if path else "/", "ca": "/" + es_to_ca[path] + "/"})
     elif path in ca_to_es:
         es_p = ca_to_es[path]
         ctx.setdefault("alt_lang", {"current": "ca", "es": "/" + es_p + "/" if es_p else "/", "ca": "/" + path + "/"})
+        if path not in {a["path"] for a in ca_articles}:
+            ctx.setdefault("es_path", es_p)
     out = env.get_template(template).render(path=path, canonical=None if is_file else canonical(path), **ctx)
     dest = OUT / path if is_file else OUT / path / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -551,6 +617,28 @@ for p in pages:
                            description=p.get("description"), og_type="article", og_image=p.get("og_image"), paged=k,
                            ld=json_ld("page", f"{p['path']}/page/{k}", ld_titol(p)[0], ld_titol(p)[1], lang,
                                       p.get("published"), p.get("modified"), p.get("image")))
+
+# Pàgines traduïdes (data/ca/pages/): noindex, follow; fora de mapes i feeds; sense hreflang
+for p in ca_pages:
+    if not want(p["path"]):
+        continue
+    head = first_section_is_head(p)
+    tpl = "home.html" if p["es"] == "" else "page.html"
+    ld_t, ld_d = ld_titol(p)
+    out = render(tpl, p["path"], page=p, lang="ca", head=head, paged=None, page_title=p.get("seo_title") or p["title"],
+                 description=p.get("description"), og_type="website" if p["es"] == "" else "article", og_image=p.get("og_image"),
+                 robots_meta=CA_ROBOTS, chrome=CA_CHROME,
+                 ld=json_ld("page", p["path"], ld_t, ld_d, "ca", p.get("published"), p.get("modified"), p.get("image"), p.get("keyword"), p.get("title")))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+    for s in p.get("sections") or []:
+        for b in [b for c in s["cols"] for b in c]:
+            if b["t"] == "articles" and b.get("paginated"):
+                total = math.ceil(len(ca_list) / b["n"])
+                for k in range(2, total + 1):
+                    render("page.html", f"{p['path']}/page/{k}", page=p, lang="ca", head=head, page_title=p.get("seo_title") or p["title"],
+                           description=p.get("description"), og_type="article", og_image=p.get("og_image"), paged=k,
+                           robots_meta=CA_ROBOTS, chrome=CA_CHROME,
+                           ld=json_ld("page", f"{p['path']}/page/{k}", ld_t, ld_d, "ca", p.get("published"), p.get("modified"), p.get("image")))
 
 for i, a in enumerate(articles):
     if not want(a["path"]):
@@ -702,7 +790,7 @@ if (ROOT / "CNAME").exists():
     shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 
 # Enllaços interns de les dades que no porten enlloc
-known = internal_targets() | {"/" + a["path"] + "/" for a in ca_articles} | {"/" + o.strip("/") + "/" for o in site.get("redirects", {})} | {"/" + g[0] + "/" for g in groups} | {"/feed/", "/category/articulos/feed/"}
+known = internal_targets() | {"/" + a["path"] + "/" for a in ca_articles} | {"/" + p["path"] + "/" for p in ca_pages} | {"/" + o.strip("/") + "/" for o in site.get("redirects", {})} | {"/" + g[0] + "/" for g in groups} | {"/feed/", "/category/articulos/feed/"}
 broken = set()
 for f in OUT.rglob("index.html"):
     for m in re.finditer(r'href="' + re.escape(BASE) + r'([^"#?]*)', f.read_text(encoding="utf-8")):

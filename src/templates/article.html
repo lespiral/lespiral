@@ -8,7 +8,7 @@
 <article class="article">
   <header class="pagehead pagehead--article{% if bgi %} pagehead--photo{% endif %}"{% if bgi %} style="background-image:url('{{ bgi.src }}')"{% endif %}>
     <div class="wrap pagehead__in reveal">
-      <p class="pagehead__kicker"><a href="{{ ('/category/articulos/'|cah if cac else '/category/articulos/')|u }}">{{ 'Articles' if ca else 'Artículos' }}</a> · <time datetime="{{ article.published }}">{{ article.date_text }}</time></p>
+      <p class="pagehead__kicker"><a href="{{ (('/articulos/'|cah if '/articulos/'|cah != '/articulos/' else '/category/articulos/') if cac else '/category/articulos/')|u }}">{{ 'Articles' if ca else 'Artículos' }}</a> · <time datetime="{{ article.published }}">{{ article.date_text }}</time></p>
       <h1 class="b-h b-h1">{{ article.title }}</h1>
     </div>
   </header>

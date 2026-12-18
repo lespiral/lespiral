@@ -47,25 +47,27 @@
 
 {# Espai de les ressenyes (decisió 7): 3 o 4 ressenyes reals de la fitxa de Google, que tria l'Aleix, i un botó a la fitxa #}
 {% macro reviews() -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% set r = site.reviews %}
 <div class="reviews">
   <ul class="reviews__list">
     {% if r["items"] %}
-      {% for it in r["items"] %}<li class="review"><blockquote{% if it.lang %} lang="{{ it.lang }}"{% endif %}>{% for par in it.text.split('\n') %}<p>{{ par }}</p>{% endfor %}</blockquote><p class="review__who">{{ it.name }} · {{ r.label }}</p></li>{% endfor %}
+      {% for it in r["items"] %}<li class="review"><blockquote{% if it.lang %} lang="{{ it.lang }}"{% endif %}>{% for par in it.text.split('\n') %}<p>{{ par }}</p>{% endfor %}</blockquote><p class="review__who">{{ it.name }} · {{ ui.reviews_label }}</p></li>{% endfor %}
     {% else %}
       {% for n in range(3) %}<li class="review review--pending"><p>[PENDENT] Ressenya {{ n + 1 }} · la tria l'Aleix de la fitxa de Google</p><p class="review__who">[Nom] · {{ r.label }}</p></li>{% endfor %}
     {% endif %}
   </ul>
-  <p class="actions"><a class="btn btn--outline" href="{{ site.geo.maps_url }}" rel="noopener">{{ r.button }}</a></p>
+  <p class="actions"><a class="btn btn--outline" href="{{ site.geo.maps_url }}" rel="noopener">{{ ui.reviews_button }}</a></p>
 </div>
 {%- endmacro %}
 
 {# Contacte (decisió 5): sense formulari; telèfon, WhatsApp i correu #}
 {% macro contact_box() -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% set c = site.contact %}
 <div class="contact-box">
   <p class="actions actions--left">
-    <a class="btn btn--primary" href="tel:{{ c.phone_tel }}">{{ icon('phone') }}Llamar · {{ c.phone }}</a>
+    <a class="btn btn--primary" href="tel:{{ c.phone_tel }}">{{ icon('phone') }}{{ ui.call }} · {{ c.phone }}</a>
     <a class="btn btn--wa" href="{{ c.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}WhatsApp</a>
     <a class="btn btn--outline" href="mailto:{{ c.email }}">{{ icon('mail') }}{{ c.email }}</a>
   </p>
@@ -74,32 +76,34 @@
 
 {# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. Segueixen l'aviso de consentiment de la web (src/site.js): els iframes no tenen «src» i no es carrega res de Google fins que la persona accepta l'aviso. Mentrestant: «Abrir en Google Maps». #}
 {% macro reviews_carousel(l) -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% set rv = [] %}{% for r in (l.reviews or []) %}{% if r.on %}{% set _ = rv.append(r) %}{% endif %}{% endfor %}
 {% if site.maps.reviews_on and rv %}
 <div class="rv">
-  <div class="rv__scroll" role="region" aria-label="Opiniones de Google de {{ l.title }}" tabindex="0">
+  <div class="rv__scroll" role="region" aria-label="{{ ui.rv_aria }} {{ l.title }}" tabindex="0">
     <ul class="rv__list">
-      {% for r in rv %}<li class="rv__card"><blockquote lang="ca"><p>{{ r.text }}</p></blockquote><p class="rv__who"><strong>{{ r.name }}</strong> · Opinión de Google</p></li>{% endfor %}
+      {% for r in rv %}<li class="rv__card"><blockquote lang="ca"><p>{{ r.text }}</p></blockquote><p class="rv__who"><strong>{{ r.name }}</strong> · {{ ui.rv_src }}</p></li>{% endfor %}
     </ul>
   </div>
-  <p class="rv__more"><a href="{{ l.more }}" target="_blank" rel="noopener noreferrer">Más opiniones en Google Maps<span class="sr-only"> de {{ l.title }} (se abre en una pestaña nueva)</span></a></p>
+  <p class="rv__more"><a href="{{ l.more }}" target="_blank" rel="noopener noreferrer">{{ ui.rv_more }}<span class="sr-only"> {{ ui.rv_of }} {{ l.title }} {{ ui.new_tab }}</span></a></p>
 </div>
 {% endif %}
 {%- endmacro %}
 
 {% macro maps_cards(level='h3') -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 <ul class="cards cards--3 maps">
   {% for l in site.maps.places %}
   <li class="card card--map reveal">
     <div class="map map--ask">
       <div class="map__ask">
         <span class="map__icon" aria-hidden="true">{{ icon('pin') }}</span>
-        <a class="more map__link" href="https://www.google.com/maps/search/?api=1&amp;query={{ l.map|urlencode }}" rel="noopener" target="_blank">Abrir en Google Maps {{ icon('arrow') }}</a>
-        <p class="map__note">Para ver aquí el mapa hay que aceptar el aviso de Google. <a href="{{ '/personalizar-cookies/'|u }}">Preferencias de cookies</a></p>
+        <a class="more map__link" href="https://www.google.com/maps/search/?api=1&amp;query={{ l.map|urlencode }}" rel="noopener" target="_blank">{{ ui.open_maps }} {{ icon('arrow') }}</a>
+        <p class="map__note">{{ ui.map_note }} <a href="{{ ('/personalizar-cookies/'|cah if chrome and chrome.is_ca else '/personalizar-cookies/')|u }}">{{ ui.cookie_prefs }}</a></p>
       </div>
-      <iframe data-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" title="Mapa: {{ l.title }}" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+      <iframe data-src="https://maps.google.com/maps?q={{ l.map|urlencode }}&amp;t=m&amp;z={{ l.zoom or 15 }}&amp;output=embed&amp;iwloc=near" title="{{ ui.map_title }} {{ l.title }}" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
     </div>
-    <div class="card__body"><{{ level }} class="card__title">{{ l.title }}</{{ level }}>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>{% endif %}</div>
+    <div class="card__body"><{{ level }} class="card__title">{{ l.title }}</{{ level }}>{% if l.text %}<p>{{ l.text }}</p>{% endif %}{% if l.directions %}<p class="mapbox__link"><a href="{{ site.geo.maps_url }}" rel="noopener">{{ icon('nav') }}{{ ui.directions }}</a></p>{% endif %}</div>
     {{ reviews_carousel(l) }}
   </li>
   {% endfor %}
@@ -116,13 +120,14 @@
 
 {# Mapa de la fitxa de Google. L'iframe no té «src»: la pàgina no es connecta a Google fins que la persona accepta l'aviso (src/site.js). Mentrestant, l'adreça i l'enllaç «Cómo llegar». #}
 {% macro map_box() -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% set g = site.geo %}{% set c = site.contact %}
 <div class="mapbox">
   <div class="mapbox__frame">
     <p class="mapbox__addr">{{ icon('pin') }}<span>{{ c.address }} · {{ c.postal_code }} {{ c.city }}</span></p>
-    <iframe data-src="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near" title="Mapa de Google" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+    <iframe data-src="https://maps.google.com/maps?q={{ (g.google_name ~ ', ' ~ c.address ~ ', ' ~ c.postal_code ~ ' ' ~ c.city)|urlencode }}&amp;t=m&amp;z=16&amp;output=embed&amp;iwloc=near" title="{{ ui.map_google }}" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
   </div>
-  <p class="mapbox__link"><a href="{{ g.maps_url }}" rel="noopener">{{ icon('nav') }}Cómo llegar (Google Maps)</a></p>
+  <p class="mapbox__link"><a href="{{ g.maps_url }}" rel="noopener">{{ icon('nav') }}{{ ui.directions }}</a></p>
 </div>
 {%- endmacro %}
 
@@ -152,20 +157,22 @@
 {%- endmacro %}
 
 {% macro pagination(base_path, k, total) -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% if total > 1 %}
-<nav class="pager" aria-label="Paginación">
-  {% if k > 1 %}<a class="pager__prev" href="{{ ('/' ~ base_path ~ '/' ~ ('page/' ~ (k - 1) ~ '/' if k > 2 else ''))|u }}">« Anterior</a>{% endif %}
+<nav class="pager" aria-label="{{ ui.pager_aria }}">
+  {% if k > 1 %}<a class="pager__prev" href="{{ ('/' ~ base_path ~ '/' ~ ('page/' ~ (k - 1) ~ '/' if k > 2 else ''))|u }}">{{ ui.prev }}</a>{% endif %}
   {% for n in range(1, total + 1) %}
     {% if n == k %}<span class="pager__n" aria-current="page">{{ n }}</span>
     {% else %}<a class="pager__n" href="{{ ('/' ~ base_path ~ '/' ~ ('page/' ~ n ~ '/' if n > 1 else ''))|u }}">{{ n }}</a>{% endif %}
   {% endfor %}
-  {% if k < total %}<a class="pager__next" href="{{ ('/' ~ base_path ~ '/page/' ~ (k + 1) ~ '/')|u }}">Siguiente »</a>{% endif %}
+  {% if k < total %}<a class="pager__next" href="{{ ('/' ~ base_path ~ '/page/' ~ (k + 1) ~ '/')|u }}">{{ ui.next }}</a>{% endif %}
 </nav>
 {% endif %}
 {%- endmacro %}
 
 {% macro talk_cta(t=none, cita='/contacto-3/') -%}
-{% set t = t or ES_CHROME.talk %}
+{% set t = t or (chrome or ES_CHROME).talk %}
+{% set cita = (cita|cah) if (chrome and chrome.is_ca) else cita %}
 <div class="talk">
   <p class="talk__t">{{ t.text }}</p>
   <p class="talk__b"><a class="btn btn--primary" href="{{ cita|u }}">{{ t.cita }}</a> <a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}{{ t.wa }}</a></p>
@@ -173,17 +180,19 @@
 {%- endmacro %}
 
 {% macro articles_block(b, page, paged) -%}
+{% set ui = (chrome or ES_CHROME).ui %}
+{% set arts = ca_list if (chrome and chrome.is_ca) else articles %}
 {% if b.paginated %}
-  {% set n = b.n %}{% set k = paged or 1 %}{% set total = ((articles|length) / n)|round(0, 'ceil')|int %}
+  {% set n = b.n %}{% set k = paged or 1 %}{% set total = ((arts|length) / n)|round(0, 'ceil')|int %}
   {% if b.intro and k == 1 %}<p class="posts__intro">{{ b.intro }}</p>{% endif %}
-  <ul class="posts">{% for a in articles[(k - 1) * n:k * n] %}{{ post_card(a, b.excerpt, b.alt and k == 1) }}{% endfor %}</ul>
+  <ul class="posts">{% for a in arts[(k - 1) * n:k * n] %}{{ post_card(a, b.excerpt, b.alt and k == 1) }}{% endfor %}</ul>
   {{ pagination(page.path, k, total) }}
   {% if b.cta %}{{ talk_cta() }}{% endif %}
 {% elif b.row %}
-  <ul class="posts posts--row" tabindex="0" aria-label="Últimos artículos (se desliza hacia los lados)">{% for a in articles[:b.n] %}{{ post_card(a, none, b.alt) }}{% endfor %}</ul>
+  <ul class="posts posts--row" tabindex="0" aria-label="{{ ui.last_aria }}">{% for a in arts[:b.n] %}{{ post_card(a, none, b.alt) }}{% endfor %}</ul>
   {% if b.all %}<p class="morelink morelink--m"><a class="btn btn--outline" href="{{ b.all.href|u }}">{{ b.all.text }} {{ icon('arrow') }}</a></p>{% endif %}
 {% else %}
-  <ul class="posts">{% for a in articles[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>
+  <ul class="posts">{% for a in arts[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>
 {% endif %}
 {%- endmacro %}
 
@@ -215,8 +224,9 @@
 
 {# Una llista de blocs. Els botons seguits van junts. «card»: dins d'una targeta (els botons són enllaços «més»). #}
 {% macro blocks(list, page=none, paged=none, card=false, dark=false, bio=false) -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 {% for b in list|group_buttons %}
-  {% if b.t == 'h' and bio and b.tag not in ('h1','h2','h3','h4','h5','h6') and (b.html|plain|length) > 170 %}<details class="bio"><summary class="bio__btn"><span class="bio__more">Ver formación completa</span><span class="bio__less">Ocultar formación</span></summary>{{ heading(b) }}</details>
+  {% if b.t == 'h' and bio and b.tag not in ('h1','h2','h3','h4','h5','h6') and (b.html|plain|length) > 170 %}<details class="bio"><summary class="bio__btn"><span class="bio__more">{{ ui.bio_more }}</span><span class="bio__less">{{ ui.bio_less }}</span></summary>{{ heading(b) }}</details>
   {% elif b.t == 'h' %}{{ heading(b, 'card__title' if card and b.tag in ('h2','h3','h4') else '') }}
   {% elif b.t == 'text' %}<div class="b-text">{{ b.html|fix }}</div>
   {% elif b.t == 'img' %}
@@ -228,7 +238,7 @@
     <ul class="b-list">
       {% for it in b["items"] %}
         {% if it.icon == 'phone' %}<li class="b-list__phone"><a class="phone-big" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}{{ it.html|fix }}</a></li>
-          {% if not (page and page.path == 'contacto-3') %}<li class="b-list__wa"><a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}WhatsApp</a></li>{% endif %}
+          {% if not (page and (page.es or page.path) == 'contacto-3') %}<li class="b-list__wa"><a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }}WhatsApp</a></li>{% endif %}
         {% elif it.href %}<li><a href="{{ it.href|u }}">{{ it.html|fix }}</a></li>
         {% else %}<li>{{ it.html|fix }}</li>{% endif %}
       {% endfor %}
@@ -243,7 +253,7 @@
   {% elif b.t == 'centres' %}{{ centres_block(b) }}
   {% elif b.t == 'promo' %}
     <div class="promo reveal"><div class="promo__text"><p class="badge">{{ b.tag }}</p><h3 class="promo__title">{{ b.title }}</h3><p>{{ b.text }}</p></div><p class="promo__actions">{% for x in b.btns %}{{ btn(x, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>
-    {% if b.steps %}<ol class="promo__steps" tabindex="0" aria-label="Los tres pasos">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol><p class="promo__dots" aria-hidden="true">{% for st in b.steps %}<span></span>{% endfor %}</p>{% endif %}</div>
+    {% if b.steps %}<ol class="promo__steps" tabindex="0" aria-label="{{ ui.steps_aria }}">{% for st in b.steps %}<li class="promo__step">{{ promo_fig(st.fig, st.alt) }}<p>{{ st.text }}</p></li>{% endfor %}</ol><p class="promo__dots" aria-hidden="true">{% for st in b.steps %}<span></span>{% endfor %}</p>{% endif %}</div>
   {% elif b.t == 'eyebrow' %}<div class="eyebrow">{{ b.text }}</div>
   {% elif b.t == 'strip' %}<div class="strip"><span class="strip__t">{{ b.text }}</span><a class="strip__a" href="{{ b.href|u }}">{{ b.label }} {{ icon('arrow') }}</a></div>
   {% elif b.t == 'note' %}<p class="note-down">{{ b.text }}</p>
@@ -266,7 +276,7 @@
     {% set im = c|selectattr('t', 'equalto', 'img')|first %}
     <li class="card reveal">
       <div class="card__media">{% if im.href %}<a href="{{ im.href|u }}" tabindex="-1"{% if im.new_tab %} target="_blank" rel="noopener"{% elif im.href.startswith('http') %} rel="noopener"{% endif %}>{% endif %}{{ image(im.src, im.alt, '(max-width: 700px) 100vw, 400px') }}{% if im.href %}</a>{% endif %}</div>
-      <div class="card__body">{{ blocks(c|reject('sameas', im)|list, page, paged, true, false, page and page.path == 'el-equipo-de-profesionales') }}</div>
+      <div class="card__body">{{ blocks(c|reject('sameas', im)|list, page, paged, true, false, page and (page.es or page.path) == 'el-equipo-de-profesionales') }}</div>
     </li>
     {% endfor %}
   </ul>

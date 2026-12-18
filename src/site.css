@@ -1334,3 +1334,30 @@ main{padding-top:var(--topbar)}
 
 /* Català: paraules llargues (p. ex. «cognitivoconductual») no han de desbordar en pantalles estretes */
 html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
+/* Lot F: pàgina /psicoterapias/mindfulness-terapeutico/ (Mindfulness sensible al trauma) */
+.page-psicoterapias--mindfulness-terapeutico #cuando .band__head{max-width:700px;margin-bottom:0}
+.page-psicoterapias--mindfulness-terapeutico #cuando .band__head .b-p{text-align:center}
+.page-psicoterapias--mindfulness-terapeutico #que-ofrecemos .single>.b-p,.page-psicoterapias--mindfulness-terapeutico #como-empezar .single>.b-p{max-width:62ch;margin:28px auto 0;text-align:center}
+.page-psicoterapias--mindfulness-terapeutico #acompanan .morelink{margin-top:28px}
+.page-psicoterapias--mindfulness-terapeutico #hablemos .single{max-width:620px;margin:0 auto;text-align:center}
+.page-psicoterapias--mindfulness-terapeutico #hablemos .actions,.page-psicoterapias--mindfulness-terapeutico #hablemos .b-list{justify-content:center}
+.page-psicoterapias--mindfulness-terapeutico #hablemos .b-list li{justify-content:center}
+.page-psicoterapias--mindfulness-terapeutico #hablemos .parlem-note{margin-top:26px;font-size:14px;line-height:1.55;color:var(--c200);max-width:54ch;margin-left:auto;margin-right:auto}
+.page-psicoterapias--mindfulness-terapeutico #cuando .band__head .b-p:last-child{font:400 clamp(20px,2.2vw,24px)/1.35 var(--serif);color:var(--c800)}
+.page-psicoterapias--mindfulness-terapeutico #que-ofrecemos .tc__i:not(:has(.course-tag)) .tc__body::before{content:"";display:block;height:28px}
+@media (max-width:1000px){.page-psicoterapias--mindfulness-terapeutico #que-ofrecemos .tc__i:not(:has(.course-tag)) .tc__body::before{display:none}}
+/* Lot G: pàgina /mindfulness-corporal/ i banda «Mindfulness corporal, en grup» a /atencio-plena-mindfulness/ */
+.page-mindfulness-corporal #paraules .band__head,.page-mindfulness-corporal #que-es .band__head,.page-mindfulness-corporal #a-qui .band__head{max-width:700px;margin-bottom:0}
+.page-mindfulness-corporal #que-es .band__head .b-p:last-child{font-size:14px;line-height:1.55;color:var(--muted)}
+.page-mindfulness-corporal #sessio .single>.b-p{max-width:62ch;margin:28px auto 0;text-align:center;font:400 clamp(18px,1.9vw,21px)/1.4 var(--serif);color:var(--c800)}
+@media (min-width:1001px){.page-mindfulness-corporal #sessio .tsteps{grid-template-columns:repeat(2,1fr)}}
+.page-mindfulness-corporal #detalls .b-list{max-width:700px;margin:0 auto;list-style:disc;padding-left:1.4em}
+.page-mindfulness-corporal #detalls .b-list li{display:list-item;padding:5px 0}
+.page-mindfulness-corporal #facilita .tc--team{grid-template-columns:minmax(0,600px);justify-content:center}
+.page-mindfulness-corporal #facilita .morelink{margin-top:28px}
+.page-mindfulness-corporal .pagehead .actions+p,.page-mindfulness-corporal .pagehead .actions+.b-p{font-size:15px;color:var(--c200)}
+.page-mindfulness-corporal #parlem .single{max-width:620px;margin:0 auto;text-align:center}
+.page-mindfulness-corporal #parlem .actions,.page-mindfulness-corporal #parlem .b-list{justify-content:center}
+.page-mindfulness-corporal #parlem .b-list li{justify-content:center}
+.page-mindfulness-corporal #parlem .parlem-note{margin-top:26px;font-size:14px;line-height:1.55;color:var(--c200);max-width:54ch;margin-left:auto;margin-right:auto}
+.page-atencio-plena-mindfulness #corporal .tc--packs{grid-template-columns:minmax(0,640px);justify-content:center;margin-bottom:0}

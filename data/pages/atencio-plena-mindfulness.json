@@ -71,6 +71,11 @@
         "href": "#cursos"
        },
        {
+        "title": "Vull practicar en grup",
+        "text": "Mindfulness corporal, en grup",
+        "href": "#corporal"
+       },
+       {
         "title": "Vull acompanyament individual",
         "text": "Sessions individuals en línia, sensibles al trauma",
         "href": "#trauma"
@@ -151,6 +156,34 @@
    ]
   },
   {
+   "band": "white",
+   "id": "corporal",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Mindfulness corporal, en grup"
+    }
+   ],
+   "cols": [
+    [
+     {
+      "t": "tcards",
+      "variant": "packs",
+      "items": [
+       {
+        "title": "Mindfulness corporal",
+        "text": "Un espai en grup per escoltar el cos, moure's o no moure's i ser testimoniat. No cal saber ballar.",
+        "href": "/mindfulness-corporal/",
+        "label": "Veure el grup de mindfulness corporal",
+        "btn": true
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
    "band": "dark",
    "tone": "dark",
    "id": "trauma",
@@ -194,14 +227,10 @@
       "items": [
        {
         "t": "btn",
-        "text": "Més informació",
-        "href": "/midfulness-sensible-al-trauma/"
+        "text": "Més informació sobre les sessions (en castellà)",
+        "href": "/psicoterapias/mindfulness-terapeutico/"
        }
       ]
-     },
-     {
-      "t": "text",
-      "html": "<p class=\"tc__more\">També ho trobaràs a <a href=\"https://mindfulnesssensiblealtrauma.com/\" rel=\"noopener\">mindfulnesssensiblealtrauma.com</a>.</p>"
      }
     ]
    ]

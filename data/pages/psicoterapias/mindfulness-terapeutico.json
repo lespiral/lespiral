@@ -3,256 +3,257 @@
  "wp_id": 311,
  "title": "Psicoterapeutas especialistas en Mindfulness El Prat",
  "published": "2023-05-23",
- "modified": "2024-01-15",
- "seo_title": "Psicoterapeutas especialistas en Mindfulness El Prat - L'Espiral",
- "description": "Psicoterapeutas expertos en técnicas MINDFULNESS en el Prat de Llobregat (Barcelona). Mindfulness terapéutico para mejorar tu día a día.",
+ "modified": "2026-12-18",
+ "seo_title": "Mindfulness sensible al trauma | L'Espiral El Prat",
+ "description": "Mindfulness, psicoterapia humanista y yoga sensibles al trauma: sesiones individuales online con psicoterapeutas de L'Espiral (El Prat de Llobregat).",
  "lang": "es",
  "keyword": "mindfulness terapéutico",
- "h1_inventari": "MINDFULNESS TERAPÉUTICO",
- "og_title": "Psicoterapeutas especialistas en Mindfulness El Prat - L'Espiral",
+ "h1_inventari": "MINDFULNESS SENSIBLE AL TRAUMA",
+ "og_title": "Mindfulness sensible al trauma | L'Espiral El Prat",
  "og_image": "/wp-content/uploads/2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
  "sections": [
   {
+   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
    "cols": [
     [
      {
       "t": "h",
       "tag": "p",
-      "html": "Psicoterapeutas mindfulness"
+      "html": "Psicoterapeutas especialistas en mindfulness · L'Espiral, El Prat"
      },
      {
       "t": "h",
       "tag": "h1",
-      "html": "MINDFULNESS TERAPÉUTICO"
+      "html": "Mindfulness sensible al trauma"
      },
      {
       "t": "h",
       "tag": "p",
-      "html": "Psicólogos y Terapeutas Gestalt en El Prat de Llobregat"
+      "html": "Sesiones individuales online para aprender a regularte y a estar presente, a tu ritmo y con prácticas adaptadas a tu historia."
      },
      {
       "t": "btn",
-      "text": "Pide una cita",
+      "text": "Pedir una sesión",
       "href": "/contacto-3/"
      },
      {
       "t": "btn",
-      "text": "Sobre nosotros",
-      "href": "/sobre-nosotros/"
+      "text": "Ver las sesiones",
+      "href": "#que-ofrecemos"
      }
     ]
+   ]
+  },
+  {
+   "band": "white",
+   "id": "cuando",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Cuando meditar no calma"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "A veces cerrar los ojos y mirar hacia dentro no relaja: inquieta. No es un fracaso tuyo ni de la práctica. Es información sobre lo que necesitas ahora."
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "El mindfulness sensible al trauma parte de ahí. Se adapta a tu historia, a tu cuerpo y al momento en que estás. Puedes practicar con los ojos abiertos, en ratos cortos y poniendo la atención en algo externo, como un sonido o lo que ves a tu alrededor."
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Tú decides cómo, cuánto y si practicas."
+    }
    ],
-   "bg": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg"
-  },
-  {
    "cols": [
-    [
-     {
-      "t": "panel",
-      "tone": "white",
-      "blocks": [
-       {
-        "t": "row",
-        "cols": [
-         [
-          {
-           "t": "h",
-           "tag": "p",
-           "html": "Si necesitas ayuda estamos a tu lado."
-          },
-          {
-           "t": "h",
-           "tag": "p",
-           "html": "Llámanos, cientos de pacientes nos avalan."
-          }
-         ],
-         [
-          {
-           "t": "list",
-           "items": [
-            {
-             "html": "Psicoterapia para adultos"
-            },
-            {
-             "html": "Terapia de pareja"
-            },
-            {
-             "html": "Psicoterapia infantil"
-            },
-            {
-             "html": "Psicoterapia online"
-            },
-            {
-             "html": "Mindfulness terapéutico"
-            }
-           ]
-          }
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Llámanos o envíanos un WhatsApp sin compromiso"
-       },
-       {
-        "t": "list",
-        "items": [
-         {
-          "html": "626 62 71 24",
-          "href": "tel:626627124",
-          "icon": "phone"
-         }
-        ]
-       },
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Experimentarás un cambio, no únicamente en el área de conflicto que te traiga a nosotros, sino en todas las esferas de tu vida."
-       }
-      ]
-     }
-    ]
+    []
    ]
   },
   {
-   "cols": [
-    [
-     {
-      "t": "h",
-      "tag": "h2",
-      "html": "Mindfulness terapéutico"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Entender un problema o preocupación es aproximarse con calma, claridad, y reconocer como es. <br><br> Al no querer afrontar lo que nos pasa lo convertimos en algo fijo, separado de nosotros e independiente. Nos limita y nos hace sufrir. <br><br> Mindfulness es la práctica de la Atención Plena y nos permite gestionar los problemas y preocupaciones con calma y claridad."
-     }
-    ],
-    [
-     {
-      "t": "img",
-      "src": "2023/05/Mindfulness-psicologo-en-el-prat-1.jpg",
-      "alt": "Mindfulness-psicologo-en-el-prat-1"
-     }
-    ]
-   ]
-  },
-  {
-   "cols": [
-    [
-     {
-      "t": "img",
-      "src": "2023/05/Mindfulness-2-psicologo-en-el-prat.jpg",
-      "alt": "Mindfulness-2-psicologo-en-el-prat"
-     }
-    ],
-    [
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "¿Cómo funciona el Mindfulness terapéutico?"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Psicoterapeutas especialistas en Mindfulness en El Prat de Llobregat"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Practicar Mindfulness es aproximarnos a un espacio de calma y claridad. Un espacio donde podemos encontrar soluciones creativas para los problemas y las preocupaciones tan pronto estas aparezcan. <br><br> Iniciarse o profundizar en la práctica meditativa conlleva enfrentarse a dificultades, miedos, monstruos ocultos a la conciencia y la redefinición de nuestro propio ser. Y hacerlo solo, a veces, no es fácil. <br><br> Te ofrecemos un acompañamiento [mentoría] en este viaje de autoconocimiento para que el camino sea provechoso en tu búsqueda de bienestar. Ya sea para abordar la ansiedad, la depresión, problemas de pareja, de autoestima, etc."
-     }
-    ]
+   "band": "soft",
+   "id": "que-ofrecemos",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Qué ofrecemos"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Cuatro propuestas en sesión individual: tres online, por videollamada, y una presencial en El Prat."
+    }
    ],
-   "tone": "dark"
-  },
-  {
    "cols": [
     [
      {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
+      "t": "tcards",
+      "variant": "packs",
+      "items": [
        {
-        "t": "h",
-        "tag": "h3",
-        "html": "Beneficios del Mindfulness"
+        "tag": "Con Aleix Boronat",
+        "title": "Mindfulness sensible al trauma",
+        "text": "Aprender a regularte y a estar presente sin desbordarte. Practicamos juntos y las prácticas se adaptan a ti.",
+        "href": "/contacto-3/",
+        "label": "Pedir una sesión de mindfulness"
        },
        {
-        "t": "h",
-        "tag": "p",
-        "html": "Técnicas Mindfulness el Prat de Llobregat"
+        "tag": "Con Aleix Boronat o Anna Viñas",
+        "title": "Psicoterapia humanista sensible al trauma",
+        "text": "Un espacio para ir elaborando lo vivido con cuidado, al ritmo que puedas sostener.",
+        "href": "/contacto-3/",
+        "label": "Pedir una sesión de psicoterapia"
        },
        {
-        "t": "text",
-        "html": "<ul>\n<li>Superar los obstáculos que nuestra mente nos muestra</li>\n<li>Sentir la compañía y el apoyo necesario para superar nuestros miedos</li>\n<li>Profundizar en la práctica meditativa incorporando nuevos objetos de Atención</li>\n<li>Resolver dudas</li>\n<li>Consolidar la incorporación de nuevos conocimientos y experiencias</li>\n</ul>"
+        "tag": "Con Anna Viñas",
+        "title": "Yoga sensible al trauma",
+        "text": "Movimiento y respiración para volver a habitar el cuerpo, escuchándolo y sin forzar.",
+        "href": "/contacto-3/",
+        "label": "Pedir una sesión de yoga"
+       },
+       {
+        "title": "Mindfulness terapéutico presencial en El Prat",
+        "text": "Sesiones individuales de mindfulness en nuestro centro de El Prat de Llobregat, acordadas con el terapeuta.",
+        "href": "/contacto-3/",
+        "label": "Pedir una sesión presencial"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "tag": "p",
+      "html": "El precio, la duración y los horarios te los explicamos en la primera llamada."
+     }
+    ]
+   ]
+  },
+  {
+   "band": "white",
+   "id": "como-trabajamos",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Cómo trabajamos"
+    }
+   ],
+   "cols": [
+    [
+     {
+      "t": "tcards",
+      "variant": "text",
+      "items": [
+       {
+        "title": "Siempre hay elección",
+        "text": "Tú decides cómo, cuánto y si practicas. Puedes parar o cambiar de práctica cuando quieras."
+       },
+       {
+        "title": "Seguridad primero",
+        "text": "Practicamos dentro de lo que puedes sostener hoy. Si algo es demasiado, lo hacemos más pequeño o lo dejamos."
+       },
+       {
+        "title": "El cuerpo como aliado",
+        "text": "Escuchamos al cuerpo sin forzarlo. A veces ayuda moverse, otras apoyar los pies en el suelo o mirar alrededor."
+       },
+       {
+        "title": "Un recurso, no una cura",
+        "text": "Es un complemento del tratamiento del trauma. No lo sustituye."
        }
       ]
      }
-    ],
+    ]
+   ]
+  },
+  {
+   "band": "stone",
+   "id": "aterrizar",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Un momento para aterrizar"
+    },
+    {
+     "t": "h",
+     "tag": "p",
+     "html": "Una invitación breve, con los ojos abiertos. Puedes parar cuando quieras."
+    }
+   ],
+   "cols": [
     [
      {
-      "t": "img",
-      "src": "2023/05/Mindfulness-3-psicologo-en-el-prat.jpg",
-      "alt": "Mindfulness-3-psicologo-en-el-prat"
+      "t": "tsteps",
+      "items": [
+       "Apoya los pies en el suelo y nota cómo te sostiene la silla.",
+       "Mira a tu alrededor, sin prisa.",
+       "Nombra en voz baja tres cosas que ves."
+      ]
      }
     ]
    ]
   },
   {
+   "band": "white",
+   "id": "acompanan",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Quién te acompaña"
+    }
+   ],
    "cols": [
     [
      {
-      "t": "h",
-      "tag": "h3",
-      "html": "¿A quién va dirigido?"
+      "t": "tcards",
+      "variant": "team",
+      "items": [
+       {
+        "title": "Aleix Boronat",
+        "text": "Terapeuta gestalt, profesor y mentor de mindfulness. Se formó con Jack Kornfield y Tara Brach. En mindfulness sensible al trauma sigue la línea de David A. Treleaven y Willoughby Britton."
+       },
+       {
+        "title": "Anna Viñas",
+        "text": "Terapeuta gestalt y psicoterapeuta especializada en trauma. Ofrece psicoterapia y yoga sensibles al trauma, y dirige Créixer, un centro de psicoterapia humanista."
+       }
+      ]
      },
      {
-      "t": "h",
-      "tag": "p",
-      "html": "Las técnicas mindfulness van dirigidas a todos los adultos que sienten que un apoyo profesional y la práctica de la concentración y la atención puede traer cambios en sus vidas."
-     }
-    ],
-    [
-     {
-      "t": "h",
-      "tag": "h3",
-      "html": "Precios, duración y horarios"
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "La duración, frecuencia, horarios de las técnicas Mindfulness y precio de las sesiones se acuerdan con el terapeuta al comienzo de la terapia mindfulness."
-     },
-     {
-      "t": "h",
-      "tag": "p",
-      "html": "Ponte en contacto con nosotros para saber qué terapeutas pueden acompañarte y sus condiciones de trabajo."
+      "t": "morelink",
+      "href": "/el-equipo-de-profesionales/",
+      "text": "Conocer a todo el equipo"
      }
     ]
    ]
   },
   {
+   "band": "soft",
+   "id": "como-empezar",
+   "head": [
+    {
+     "t": "h",
+     "tag": "h2",
+     "html": "Cómo empezar"
+    }
+   ],
    "cols": [
     [
      {
-      "t": "btn",
-      "text": "Pide una cita",
-      "href": "/contacto-pedir-cida/"
+      "t": "tsteps",
+      "items": [
+       "Nos escribes o nos llamas",
+       "Hablamos de lo que buscas y de qué sesión encaja contigo",
+       "Acordamos día y hora"
+      ]
      },
      {
-      "t": "btn",
-      "text": "Sobre nosotros",
-      "href": "/sobre-nosotros/"
+      "t": "h",
+      "tag": "p",
+      "html": "Te explicamos el precio, la duración y los horarios en la primera llamada. Las sesiones sensibles al trauma son online, por videollamada; la de mindfulness presencial, en El Prat."
      }
     ]
    ]
@@ -288,6 +289,39 @@
     ]
    ],
    "tone": "light"
+  },
+  {
+   "band": "dark",
+   "tone": "dark",
+   "id": "hablemos",
+   "cols": [
+    [
+     {
+      "t": "h",
+      "tag": "h2",
+      "html": "Hablemos"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "html": "626 62 71 24",
+        "href": "tel:626 62 71 24",
+        "icon": "phone"
+       }
+      ]
+     },
+     {
+      "t": "btn",
+      "text": "Pedir una sesión",
+      "href": "/contacto-3/"
+     },
+     {
+      "t": "text",
+      "html": "<p class=\"parlem-note\">Estas sesiones no sustituyen a un tratamiento y no somos un servicio de urgencias. Si estás pasando un momento de crisis, llama al 112 (emergencias) o al 024 (conducta suicida), o al 061 o a tu centro de salud.</p>"
+     }
+    ]
+   ]
   }
  ]
 }

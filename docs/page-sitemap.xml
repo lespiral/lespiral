@@ -311,19 +311,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://lespiral.cat/psicoterapias/mindfulness-terapeutico/</loc>
-		<lastmod>2024-01-15</lastmod>
-		<image:image>
-			<image:loc>https://lespiral.cat/wp-content/uploads/2023/05/Mindfulness-psicologo-en-el-prat-1.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://lespiral.cat/wp-content/uploads/2023/05/Mindfulness-2-psicologo-en-el-prat.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://lespiral.cat/wp-content/uploads/2023/05/Mindfulness-3-psicologo-en-el-prat.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>https://lespiral.cat/talleres-y-formaciones/taller-miedo-ansiedad-mindfulness/</loc>
 		<lastmod>2024-03-15</lastmod>
 		<image:image>
@@ -903,5 +890,13 @@
 		<image:image>
 			<image:loc>https://lespiral.cat/wp-content/uploads/2024/08/grupo-terapeutico-psicologo-en-el-prat-1.jpg</image:loc>
 		</image:image>
+	</url>
+	<url>
+		<loc>https://lespiral.cat/mindfulness-corporal/</loc>
+		<lastmod>2026-12-18</lastmod>
+	</url>
+	<url>
+		<loc>https://lespiral.cat/psicoterapias/mindfulness-terapeutico/</loc>
+		<lastmod>2026-12-18</lastmod>
 	</url>
 </urlset>

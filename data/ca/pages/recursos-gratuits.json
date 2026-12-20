@@ -1,0 +1,90 @@
+{
+ "path": "ca/recursos-gratuits",
+ "es": "recursos-gratuitos",
+ "lang": "ca",
+ "template": "recursos",
+ "title": "Recursos gratuïts",
+ "seo_title": "Recursos gratuïts · L'Espiral",
+ "description": "Cursos gratuïts i en línia de Mindfulness (gestió psicoemocional) de L'Espiral.",
+ "published": "2026-12-20",
+ "modified": "2026-12-20",
+ "header": {
+  "long": "Contacta amb nosaltres",
+  "short": "Contacta",
+  "href": "/ca/contacte/"
+ },
+ "kicker": "L'Espiral · En línia",
+ "lead": "Hem rebut el teu missatge. Ens posarem en contacte amb tu abans de 24 hores. Mentre esperes, pots entrar a aquests cursos en línia, que són gratuïts.",
+ "grup": {
+  "tag": "Comença l'1 de gener de 2027",
+  "h": "Els quatre cursos junts: el grup de gener",
+  "p1": "Quatre cursos de Mindfulness (gestió psicoemocional) seguits, en aquest ordre: quan acaba un curs, comença el següent. Cada dia s'obre una sessió nova a les 9 h i, si un dia no pots, la sessió t'espera. Són 101 sessions, de l'1 de gener a l'11 d'abril de 2027.",
+  "pend_acces": "[PENDENT: confirmar que la inscripció 3982220 dona accés als quatre cursos; no s'escriu fins aleshores]",
+  "btn": "Inscripció gratuïta",
+  "btn2": {
+   "text": "Veure el grup de gener",
+   "href": "/atencio-plena-grup-gener-2027/"
+  },
+  "pend_btn2": null,
+  "aside": {
+   "aria": "Els quatre cursos del grup de gener",
+   "chips": [
+    "Gratuït",
+    "En català · En línia"
+   ],
+   "pend": null
+  }
+ },
+ "cursos": {
+  "h": "Els quatre cursos, per separat",
+  "intro": "Si prefereixes començar per un de sol, t'hi pots apuntar directament. Tots són gratuïts i en línia.",
+  "sessions": "sessions",
+  "btn": "Inscripció gratuïta",
+  "more": "Veure el curs",
+  "items": [
+   {
+    "title": "Curs introductori de Mindfulness (gestió psicoemocional)",
+    "dates": "1 gen – 9 feb",
+    "desc": "Pots començar des de zero. Hi ha pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració) que pots anar provant a poc a poc."
+   },
+   {
+    "title": "Deslliurar-se de creences i patrons de pensament negatius",
+    "dates": "10 feb – 5 març",
+    "desc": "Pots explorar les creences i els patrons de pensament que et sonen i practicar observar-los amb curiositat."
+   },
+   {
+    "title": "Por, ansietat i Mindfulness (gestió psicoemocional)",
+    "dates": "6 – 26 març",
+    "desc": "Pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme."
+   },
+   {
+    "title": "Transformar el patiment amb Mindfulness (gestió psicoemocional)",
+    "dates": "27 març – 11 abril",
+    "desc": "Pots conèixer i practicar R.A.I.N. (Reconèixer, Acceptar, Investigar i Nodrir), una manera de mirar les situacions difícils."
+   }
+  ]
+ },
+ "com": {
+  "h": "Com t'hi apuntes",
+  "steps": [
+   {
+    "h": "Fes clic a «Inscripció gratuïta»",
+    "p": "S'obre la plataforma de cursos (Thinkific), on fas la inscripció."
+   },
+   {
+    "h": "Crea el teu accés",
+    "p": "Hi poses el teu correu i unes poques dades, com el telèfon mòbil i la comarca."
+   },
+   {
+    "h": "Entra al curs",
+    "p": "Hi pots entrar des del navegador o amb l'app gratuïta de Thinkific. Si t'apuntes al grup de gener, la primera sessió s'obre l'1 de gener a les 9 h."
+   }
+  ]
+ },
+ "slim": "Els cursos són una pràctica personal i no substitueixen la psicoteràpia.",
+ "banda": {
+  "h": "Apunta-t'hi quan et vagi bé",
+  "p": "És gratuït. Mentrestant, ens posarem en contacte amb tu abans de 24 hores.",
+  "btn": "Inscripció gratuïta al grup de gener"
+ }
+}

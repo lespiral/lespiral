@@ -47,6 +47,13 @@
         <img class="brand__logo" src="{{ '/assets/img/logo-espiral.png'|u }}" alt="" width="52" height="52">
         <span class="brand__text"><span class="brand__name">{{ site.name }}</span><span class="brand__sub">{% set tg = L.tagline.split(' · ') %}<span class="brand__sub-a">{{ tg[0] }}</span>{% if tg|length > 1 %}<span class="brand__sub-b"> · {{ tg[1] }}</span>{% endif %}</span></span>
       </a>
+      {# Capçalera mínima (pàgines d'aterratge per a WhatsApp, p. ex. recursos-gratuits): logo, pestanya d'idioma i botó de contacte; sense menú. #}
+      {% if minimal_header %}
+      <div class="topbar__min">
+        {% if alt_lang %}<div class="langtab" role="group" aria-label="{{ L.lang_aria }}"><a lang="es" href="{{ alt_lang.es|u }}" aria-label="ES, Castellano"{% if alt_lang.current == 'es' %} aria-current="true"{% endif %}>ES</a><a lang="ca" href="{{ alt_lang.ca|u }}" aria-label="CA, Català"{% if alt_lang.current == 'ca' %} aria-current="true"{% endif %}>CA</a></div>{% endif %}
+        <a class="btn btn--primary btn--sm topbar__contact" href="{{ page.header.href|u }}" aria-label="{{ page.header.long }}"><span class="topbar__contact-l">{{ page.header.long }}</span><span class="topbar__contact-s" aria-hidden="true">{{ page.header.short }}</span></a>
+      </div>
+      {% else %}
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{ L.menu_open }}" data-label-open="{{ L.menu_open }}" data-label-close="{{ L.menu_close }}">
         <span class="menu-btn__open">{{ icon('menu') }}</span><span class="menu-btn__close">{{ icon('close') }}</span>
       </button>
@@ -68,6 +75,7 @@
         </ul>
       </nav>
       {% if alt_lang %}<div class="langtab" role="group" aria-label="{{ L.lang_aria }}"><a lang="es" href="{{ alt_lang.es|u }}" aria-label="ES, Castellano"{% if alt_lang.current == 'es' %} aria-current="true"{% endif %}>ES</a><a lang="ca" href="{{ alt_lang.ca|u }}" aria-label="CA, Català"{% if alt_lang.current == 'ca' %} aria-current="true"{% endif %}>CA</a></div>{% endif %}
+      {% endif %}
     </div>
   </header>
 

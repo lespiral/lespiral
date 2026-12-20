@@ -1,0 +1,88 @@
+{
+ "path": "recursos-gratuitos",
+ "lang": "es",
+ "template": "recursos",
+ "robots": "noindex, follow",
+ "no_sitemap": true,
+ "title": "Recursos gratuitos",
+ "seo_title": "Recursos gratuitos · L'Espiral",
+ "description": "Cursos gratuitos y en línea de Mindfulness (gestión psicoemocional) de L'Espiral.",
+ "published": "2026-12-20",
+ "modified": "2026-12-20",
+ "header": {
+  "long": "Contacta con nosotros",
+  "short": "Contacta",
+  "href": "/contacto-3/"
+ },
+ "kicker": "L'Espiral · En línea",
+ "lead": "Hemos recibido tu mensaje. Nos pondremos en contacto contigo antes de 24 horas. Mientras esperas, puedes entrar en estos cursos en línea, que son gratuitos.",
+ "grup": {
+  "tag": "Empieza el 1 de enero de 2027",
+  "h": "Los cuatro cursos juntos: el grupo de enero",
+  "p1": "Cuatro cursos de Mindfulness (gestión psicoemocional) seguidos, en este orden: cuando acaba un curso, empieza el siguiente. Hay una sesión nueva cada día a las 9 h y, si un día no puedes, la sesión te espera. Son 101 sesiones, del 1 de enero al 11 de abril de 2027.",
+  "pend_acces": "[PENDENT: confirmar que la inscripción 3982220 da acceso a los cuatro cursos; no se escribe hasta entonces]",
+  "btn": "Inscripción gratuita",
+  "btn2": null,
+  "pend_btn2": "[PENDENT: «Ver el grupo de enero» necesita una página del grupo en castellano; no existe, así que el botón no está]",
+  "aside": {
+   "aria": "Los cuatro cursos del grupo de enero",
+   "chips": [
+    "Gratuito",
+    "En línea"
+   ],
+   "pend": "[PENDENT: idioma de los cursos (la versión catalana dice «En català · En línia»)]"
+  }
+ },
+ "cursos": {
+  "h": "Los cuatro cursos, por separado",
+  "intro": "Si prefieres empezar por uno solo, puedes inscribirte directamente. Todos son gratuitos y en línea.",
+  "sessions": "sesiones",
+  "btn": "Inscripción gratuita",
+  "more": "Ver el curso",
+  "items": [
+   {
+    "title": "Curso introductorio de Mindfulness (gestión psicoemocional)",
+    "dates": "1 ene – 9 feb",
+    "desc": "Puedes empezar desde cero, con prácticas sencillas que puedes ir probando poco a poco."
+   },
+   {
+    "title": "Liberarse de creencias y patrones de pensamiento negativos",
+    "dates": "10 feb – 5 mar",
+    "desc": "Puedes explorar las creencias y los patrones de pensamiento que suenan en tu cabeza y practicar a observarlos con curiosidad."
+   },
+   {
+    "title": "Miedo, ansiedad y Mindfulness (gestión psicoemocional)",
+    "dates": "6 – 26 mar",
+    "desc": "Puedes practicar cómo estar presente cuando aparecen el miedo o la angustia, con prácticas sencillas que puedes hacer a tu ritmo."
+   },
+   {
+    "title": "Transformar el sufrimiento con Mindfulness (gestión psicoemocional)",
+    "dates": "27 mar – 11 abr",
+    "desc": "Puedes conocer y practicar R.A.I.N. (Reconocer, Aceptar, Investigar y Nutrir), una manera de mirar las situaciones difíciles."
+   }
+  ]
+ },
+ "com": {
+  "h": "Cómo te apuntas",
+  "steps": [
+   {
+    "h": "Haz clic en «Inscripción gratuita»",
+    "p": "Se abre la plataforma de cursos (Thinkific), donde haces la inscripción."
+   },
+   {
+    "h": "Crea tu acceso",
+    "p": "Pones tu correo y unos pocos datos, como el teléfono móvil y la comarca."
+   },
+   {
+    "h": "Entra al curso",
+    "p": "Puedes hacerlo desde el navegador o con la app gratuita de Thinkific. Si te apuntas al grupo de enero, la primera sesión se abre el 1 de enero a las 9 h."
+   }
+  ]
+ },
+ "slim": "Los cursos son una práctica personal y no sustituyen a la psicoterapia.",
+ "banda": {
+  "h": "Apúntate cuando te vaya bien",
+  "p": "Es gratuito. Mientras tanto, nos pondremos en contacto contigo antes de 24 horas.",
+  "btn": "Inscripción gratuita al grupo de enero"
+ }
+}

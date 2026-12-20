@@ -649,6 +649,12 @@ for p in pages:
     if not want(p["path"]):
         continue
     lang = p.get("lang", "es")
+    if p.get("template") == "recursos":
+        # Pàgina d'aterratge per a WhatsApp (recursos.html): capçalera mínima, noindex (el JSON porta «robots»), fora del mapa («no_sitemap») i sense dades estructurades
+        out = render("recursos.html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
+                     description=p.get("description"), og_type="website", og_image=p.get("og_image"), ld=None)
+        pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+        continue
     if p.get("template") in ("curs", "anunci", "guia"):
         # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
@@ -685,6 +691,12 @@ for p in pages:
 # Pàgines traduïdes (data/ca/pages/): noindex, follow; fora de mapes i feeds; sense hreflang
 for p in ca_pages:
     if not want(p["path"]):
+        continue
+    if p.get("template") == "recursos":
+        # Versió catalana de la pàgina d'aterratge (recursos.html): sempre noindex, follow i sense dades estructurades
+        out = render("recursos.html", p["path"], page=p, lang="ca", head=False, paged=None, page_title=p.get("seo_title") or p["title"],
+                     description=p.get("description"), og_type="website", og_image=p.get("og_image"), robots_meta=CA_ROBOTS, chrome=CA_CHROME, ld=None)
+        pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue
     head = first_section_is_head(p)
     tpl = "home.html" if p["es"] == "" else "page.html"

@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% from "curs_svg.html" import spiral, illu %}
+{# Pàgina d'aterratge «Recursos gratuïts» (/recursos-gratuitos/ i /ca/recursos-gratuits/): s'envia per WhatsApp a qui contacta amb L'Espiral.
+   Capçalera mínima (logo, pestanya ES | CA i botó de contacte), sense menú; noindex, fora del menú i dels mapes. Sense botons a la portada.
+   Textos a data/pages/recursos-gratuitos.json (castellà) i data/ca/pages/recursos-gratuits.json (català); el nom dels cursos al text és
+   «Mindfulness (gestió psicoemocional)». Els enllaços de Thinkific i les pàgines dels cursos són els de data/cursos-atencio-plena.json.
+   Mateixos components i estils que anunci.html (tot dins «.curs»); els estils nous, «.rec-*». Les marques [PENDENT…] són per a l'Aleix: es treuen en confirmar-ho. #}
+{% set minimal_header = true %}
+{% set cu = cursos_ap %}
+{% set g = page.grup %}
+{% set enroll_grup = cu.enroll_base ~ '3982220' %}
+{% block content %}
+<div class="curs curs--recursos">
+<section class="pagehead">
+  {{ spiral() }}
+  <div class="wrap pagehead__in">
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1 class="pagehead__title">{{ page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+  </div>
+</section>
+
+<section class="band" id="enero"><div class="wrap"><div class="split rec-grup">
+  <div class="rec-main">
+    <p class="rec-tag">{{ g.tag }}</p>
+    <h2>{{ g.h }}</h2>
+    <p>{{ g.p1 }}</p>
+    {% if g.pend_acces %}<p><span class="tbc">{{ g.pend_acces }}</span></p>{% endif %}
+    <p class="actions actions--left">
+      <a class="btn btn--primary" href="{{ enroll_grup }}" rel="noopener">{{ g.btn }}</a>
+      {% if g.btn2 %}<a class="btn btn--outline" href="{{ g.btn2.href|u }}">{{ g.btn2.text }}</a>{% endif %}
+    </p>
+    {% if g.pend_btn2 %}<p><span class="tbc">{{ g.pend_btn2 }}</span></p>{% endif %}
+  </div>
+  <aside class="rec-aside" aria-labelledby="rec-aside-h">
+    <h3 id="rec-aside-h" class="sr-only">{{ g.aside.aria }}</h3>
+    <p class="rec-chips">{% for c in g.aside.chips %}<span class="badge">{{ c }}</span>{% endfor %}</p>
+    {% if g.aside.pend %}<p><span class="tbc">{{ g.aside.pend }}</span></p>{% endif %}
+    <ol class="rec-list">
+      {% for it in page.cursos['items'] %}
+      <li><span class="rec-list__t">{{ it.title }}</span><span class="rec-list__d">{{ it.dates }}</span></li>
+      {% endfor %}
+    </ol>
+  </aside>
+</div></div></section>
+
+<section class="band band--soft" id="cursos"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ page.cursos.h }}</h2><p class="band__intro">{{ page.cursos.intro }}</p></div>
+  <ol class="steps steps--4 cursos-list">
+    {% for c in cu.cursos %}
+    {% set it = page.cursos['items'][loop.index0] %}
+    <li class="step step--img">
+      <div class="cillu">{{ illu(c.n, 'o') }}</div>
+      <div class="step__n" aria-hidden="true">{{ c.n }}</div>
+      <div class="step__body">
+        <span class="badge">{{ c.sessions_anunci or c.sessions }} {{ page.cursos.sessions }}</span>
+        <h3>{{ it.title }}</h3>
+        <p>{{ it.desc }}</p>
+        <p class="actions actions--left rec-card__btn"><a class="btn btn--primary btn--sm" href="{{ cu.enroll_base ~ c.enroll }}" rel="noopener">{{ page.cursos.btn }}<span class="sr-only"> «{{ it.title }}»</span></a></p>
+        <a class="more" href="{{ ('/' ~ c.path ~ '/')|u }}">{{ page.cursos.more }} <span class="sr-only">«{{ it.title }}»</span><span aria-hidden="true">→</span></a>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ page.com.h }}</h2></div>
+  <ol class="steps steps--3">
+    {% for s in page.com.steps %}
+    <li class="step"><div class="step__n" aria-hidden="true">{{ loop.index }}</div><h3>{{ s.h }}</h3><p>{{ s.p }}</p></li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+<section class="band band--soft band--slim"><div class="wrap">
+  <p class="rec-slim">{{ page.slim }}</p>
+</div></section>
+
+<section class="band band--dark"><div class="wrap"><div class="cta">
+  <h2>{{ page.banda.h }}</h2>
+  <p>{{ page.banda.p }}</p>
+  <p class="actions"><a class="btn btn--light" href="{{ enroll_grup }}" rel="noopener">{{ page.banda.btn }}</a></p>
+</div></div></section>
+</div>
+{% endblock %}

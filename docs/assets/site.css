@@ -1513,3 +1513,26 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
   .sess .s-breath__ring{animation:none;opacity:.8}
   .sess .s-card,.sess .s-btn{transition:none}
 }
+
+/* ===== Pàgina d'aterratge «Recursos gratuïts» (recursos.html; capçalera mínima i grup de gener amb targeta lateral). Tot dins «.curs» o «.topbar__min». ===== */
+.topbar__min{display:flex;align-items:center;gap:12px;margin-left:auto;flex:none}
+.topbar__contact{white-space:nowrap}
+.topbar__contact-s{display:none}
+@media (max-width:560px){.topbar__contact-l{display:none}.topbar__contact-s{display:inline}.topbar__min{gap:8px}.topbar__contact{padding:.7em 1em}}
+.curs--recursos .pagehead__title{text-wrap:balance}
+.curs .rec-tag{display:inline-block;margin-bottom:14px;background:var(--c900);color:#fff;font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:8px 13px;border-radius:999px}
+.curs .rec-main h2{font-size:clamp(26px,3vw,36px);margin-bottom:16px;text-wrap:balance}
+.curs .rec-main p+p{margin-top:12px}
+.curs .rec-main .actions{margin-top:26px}
+.curs .rec-aside{background:#fff;border:1px solid var(--c100);border-radius:14px;box-shadow:14px 14px 0 var(--c100);padding:28px}
+.curs .rec-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.curs .rec-chips .badge{margin:0}
+.curs .rec-list{list-style:none;margin:0;padding:0;counter-reset:rec;display:grid;gap:16px}
+.curs .rec-list li{position:relative;padding-left:48px;counter-increment:rec;display:grid;gap:3px}
+.curs .rec-list li::before{content:counter(rec);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;background:var(--c100);color:var(--c800);display:grid;place-items:center;font:600 15px/1 var(--sans)}
+.curs .rec-list__t{font:500 17px/1.35 var(--serif);color:var(--ink)}
+.curs .rec-list__d{font:500 14px/1.4 var(--sans);color:var(--muted)}
+.curs .rec-card__btn{margin-top:auto;padding-top:14px}
+.curs .step--img .rec-card__btn+.more{margin-top:0;padding-top:10px}
+.curs .rec-slim{text-align:center;font-size:17px;color:var(--muted);max-width:760px;margin:0 auto}
+@media (max-width:640px){.curs .rec-aside{box-shadow:8px 8px 0 var(--c100);padding:22px 20px}.curs .rec-card__btn .btn{width:100%}}

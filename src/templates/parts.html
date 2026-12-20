@@ -199,6 +199,7 @@
 {# Pàgina «Atenció Plena (mindfulness)» (lot D): targetes amb o sense foto, portes d'entrada, targetes fosques i equip amb formació desplegable.
    variant: doors | packs | course | text | dark | team. Cada targeta: title, text, who, tag, href, label, btn (botó en lloc d'enllaç), src (foto existent), bio (HTML). #}
 {% macro tcards(b) -%}
+{% set ui = (chrome or ES_CHROME).ui %}
 <ul class="tc tc--{{ b.variant }}">
 {% for it in b["items"] %}
 <li class="tc__i reveal{% if it.src %} tc__i--img{% endif %}">
@@ -208,7 +209,7 @@
     <h3 class="tc__t">{% if it.href %}<a href="{{ it.href|u }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}</h3>
     {% if it.text %}<p class="tc__p">{{ it.text }}</p>{% endif %}
     {% if it.who %}<p class="tc__who">{{ it.who }}</p>{% endif %}
-    {% if it.bio %}<details class="bio bio--fold"><summary class="bio__btn"><span class="bio__more">Veure la formació completa</span><span class="bio__less">Amagar la formació</span></summary><div class="bio__full">{{ it.bio|fix }}</div></details>{% endif %}
+    {% if it.bio %}<details class="bio bio--fold"><summary class="bio__btn"><span class="bio__more">{{ ui.bio_more }}</span><span class="bio__less">{{ ui.bio_less }}</span></summary><div class="bio__full">{{ it.bio|fix }}</div></details>{% endif %}
     {% if it.href and it.label %}{% if it.btn %}<a class="btn btn--primary tc__btn" href="{{ it.href|u }}">{{ it.label }}</a>{% else %}<a class="more" href="{{ it.href|u }}">{{ it.label }} {{ icon('arrow') }}</a>{% endif %}{% endif %}
   </div>
 </li>

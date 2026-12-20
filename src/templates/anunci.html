@@ -115,10 +115,11 @@
   </div></div>
 </div></div></section>
 
-<section class="band band--slim"><div class="wrap">
+{% if not page.sense_xlinks %}<section class="band band--slim"><div class="wrap">
   <p class="xlinks"><a href="{{ page.other.href|u }}">{{ page.other.text }}</a></p>
   <p class="xlinks"><a href="{{ '/ca/atencio-plena-mindfulness/'|u }}">Totes les propostes d'Atenció Plena (mindfulness) de L'Espiral</a></p>
 </div></section>
+{% endif %}
 
 <section class="band band--dark"><div class="wrap"><div class="cta">
   <h2>{{ page.banda_h or a.banda.h }}</h2>

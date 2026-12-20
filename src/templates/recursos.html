@@ -20,7 +20,22 @@
   </div>
 </section>
 
-<section class="band" id="enero"><div class="wrap"><div class="split rec-grup">
+<section class="band band--stone rec-ctx" id="context"><div class="wrap">
+  <div class="rec-ctx__in">
+    <h2 class="band__title">{{ page.ctx.h }}</h2>
+    <p class="rec-ctx__p">{{ page.ctx.p }}</p>
+    <p class="rec-chips rec-chips--c">{% for c in page.ctx.chips %}<span class="badge">{{ c }}</span>{% endfor %}</p>
+    <p class="rec-ctx__note">{{ page.ctx.note }}</p>
+  </div>
+  <h3 class="rec-ctx__h3">{{ page.ctx.h3 }}</h3>
+  <ul class="rec-ctx__cards">
+    {% for c in page.ctx.cards %}
+    <li><a class="rec-ctx__card" href="{{ c.href }}"><span class="rec-ctx__ct">{{ c.h }}</span><span class="rec-ctx__cp">{{ c.p }}</span><span class="more">{{ c.a }} <span aria-hidden="true">↓</span></span></a></li>
+    {% endfor %}
+  </ul>
+</div></section>
+
+<section class="band" id="{{ g.id }}"><div class="wrap"><div class="split rec-grup">
   <div class="rec-main">
     <p class="rec-tag">{{ g.tag }}</p>
     <h2>{{ g.h }}</h2>
@@ -73,14 +88,9 @@
   </ol>
 </div></section>
 
-<section class="band band--soft band--slim"><div class="wrap">
-  <p class="rec-slim">{{ page.slim }}</p>
-</div></section>
-
 <section class="band band--dark"><div class="wrap"><div class="cta">
   <h2>{{ page.banda.h }}</h2>
   <p>{{ page.banda.p }}</p>
-  <p class="actions"><a class="btn btn--light" href="{{ enroll_grup }}" rel="noopener">{{ page.banda.btn }}</a></p>
 </div></div></section>
 </div>
 {% endblock %}

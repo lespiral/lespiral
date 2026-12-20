@@ -14,11 +14,11 @@
   "href": "/ca/contacte/"
  },
  "kicker": "L'Espiral · En línia",
- "lead": "Hem rebut el teu missatge. Ens posarem en contacte amb tu abans de 24 hores. Mentre esperes, pots entrar a aquests cursos en línia, que són gratuïts.",
+ "lead": "Hem rebut el teu missatge. Ens posarem en contacte amb tu abans de 24 hores.",
  "grup": {
   "tag": "Comença l'1 de gener de 2027",
-  "h": "Els quatre cursos junts: el grup de gener",
-  "p1": "Quatre cursos de Mindfulness (gestió psicoemocional) seguits, en aquest ordre: quan acaba un curs, comença el següent. Cada dia s'obre una sessió nova a les 9 h i, si un dia no pots, la sessió t'espera. Són 101 sessions, de l'1 de gener a l'11 d'abril de 2027.",
+  "h": "El grup de gener: els quatre cursos seguits",
+  "p1": "Un grup que fa els quatre cursos un darrere l'altre, per aquest ordre: quan acaba un curs, comença el següent. Hi ha una sessió nova cada dia a les 9 h i, si un dia no pots, la sessió t'espera. Són 101 sessions, de l'1 de gener a l'11 d'abril de 2027.",
   "btn": "Inscripció gratuïta",
   "btn2": {
    "text": "Veure el grup de gener",
@@ -30,11 +30,12 @@
     "Gratuït",
     "En català · En línia"
    ]
-  }
+  },
+  "id": "gener"
  },
  "cursos": {
-  "h": "Els quatre cursos, per separat",
-  "intro": "Si prefereixes començar per un de sol, t'hi pots apuntar directament. Tots són gratuïts i en línia.",
+  "h": "O tria un sol curs",
+  "intro": "Són quatre cursos independents, cadascun amb el seu tema. Pots inscriure't directament al que et vingui més de gust.",
   "sessions": "sessions",
   "btn": "Inscripció gratuïta",
   "more": "Veure el curs",
@@ -78,10 +79,36 @@
    }
   ]
  },
- "slim": "Els cursos són una pràctica personal i no substitueixen la psicoteràpia.",
  "banda": {
   "h": "Apunta-t'hi quan et vagi bé",
-  "p": "És gratuït. Mentrestant, ens posarem en contacte amb tu abans de 24 hores.",
-  "btn": "Inscripció gratuïta al grup de gener"
- }
+  "p": "És gratuït. Mentrestant, ens posarem en contacte amb tu abans de 24 hores."
+ },
+ "ctx": {
+  "h": "Mentre esperes, pots començar a practicar",
+  "p": "A L'Espiral fem psicoteràpia i mindfulness. Mentre ens posem en contacte amb tu, et deixem uns cursos de Mindfulness (gestió psicoemocional) per si et ve de gust començar a practicar a casa, al teu ritme.",
+  "chips": [
+   "Gratuïts",
+   "En línia",
+   "En català"
+  ],
+  "note": "Els cursos són una pràctica personal i no substitueixen la psicoteràpia. No cal que facis res abans que parlem.",
+  "h3": "Pots començar de dues maneres",
+  "cards": [
+   {
+    "h": "Fer-los tots seguits",
+    "p": "Un grup que comença l'1 de gener de 2027: els quatre cursos un darrere l'altre, amb una sessió nova cada dia a les 9 h.",
+    "a": "Veure el grup de gener",
+    "href": "#gener"
+   },
+   {
+    "h": "Triar un sol curs",
+    "p": "Quatre cursos independents, cadascun amb el seu tema. Pots començar pel que et cridi més l'atenció.",
+    "a": "Veure els quatre cursos",
+    "href": "#cursos"
+   }
+  ]
+ },
+ "_pendents": [
+  "Frase «Una sola inscripció et dona accés als quatre»: no escrita"
+ ]
 }

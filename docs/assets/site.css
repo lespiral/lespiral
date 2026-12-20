@@ -1536,3 +1536,18 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 .curs .step--img .rec-card__btn+.more{margin-top:0;padding-top:10px}
 .curs .rec-slim{text-align:center;font-size:17px;color:var(--muted);max-width:760px;margin:0 auto}
 @media (max-width:640px){.curs .rec-aside{box-shadow:8px 8px 0 var(--c100);padding:22px 20px}.curs .rec-card__btn .btn{width:100%}}
+
+/* «Recursos gratuïts», 2a ronda: secció de context i dues targetes d'entrada */
+.curs .rec-ctx__in{max-width:760px;margin:0 auto;text-align:center}
+.curs .rec-ctx__in .band__title{margin-bottom:18px}
+.curs .rec-ctx__p{font-size:18px}
+.curs .rec-chips--c{justify-content:center;margin:20px 0 14px}
+.curs .rec-ctx__note{font-size:15px;color:var(--muted)}
+.curs .rec-ctx__h3{text-align:center;font-size:clamp(21px,2.3vw,26px);margin:44px 0 22px}
+.curs .rec-ctx__cards{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px}
+.curs .rec-ctx__card{display:flex;flex-direction:column;gap:8px;height:100%;background:#fff;border:1px solid #e9e7e4;border-radius:var(--radius-lg);padding:24px 26px;text-decoration:none;color:var(--text);transition:box-shadow .3s,border-color .3s}
+.curs .rec-ctx__card:hover{box-shadow:var(--shadow-hover);border-color:var(--c200)}
+.curs .rec-ctx__ct{font:500 21px/1.25 var(--serif);color:var(--ink)}
+.curs .rec-ctx__cp{font-size:16px}
+.curs .rec-ctx__card .more{margin-top:auto;padding-top:10px}
+@media (max-width:640px){.curs .rec-ctx__cards{grid-template-columns:1fr}}

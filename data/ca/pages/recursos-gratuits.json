@@ -19,20 +19,17 @@
   "tag": "Comença l'1 de gener de 2027",
   "h": "Els quatre cursos junts: el grup de gener",
   "p1": "Quatre cursos de Mindfulness (gestió psicoemocional) seguits, en aquest ordre: quan acaba un curs, comença el següent. Cada dia s'obre una sessió nova a les 9 h i, si un dia no pots, la sessió t'espera. Són 101 sessions, de l'1 de gener a l'11 d'abril de 2027.",
-  "pend_acces": "[PENDENT: confirmar que la inscripció 3982220 dona accés als quatre cursos; no s'escriu fins aleshores]",
   "btn": "Inscripció gratuïta",
   "btn2": {
    "text": "Veure el grup de gener",
    "href": "/atencio-plena-grup-gener-2027/"
   },
-  "pend_btn2": null,
   "aside": {
    "aria": "Els quatre cursos del grup de gener",
    "chips": [
     "Gratuït",
     "En català · En línia"
-   ],
-   "pend": null
+   ]
   }
  },
  "cursos": {

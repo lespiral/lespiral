@@ -19,7 +19,7 @@ la web (/lespiral/ a l'adreça de proves de GitHub, / amb el domini).
 
 Amb --nomes, només es generen aquestes pàgines (per revisar-les abans de fer la resta).
 """
-import email.utils, html, json, math, re, shutil, sys, time
+import copy as _copy, email.utils, html, json, math, re, shutil, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -184,7 +184,17 @@ def load_json(f):
 
 
 pages = [p for p in (load_json(f) for f in sorted((DATA / "pages").rglob("*.json"))) if p]
-articles = [a for a in (load_json(f) for f in sorted((DATA / "articles").glob("*.json"))) if a]
+# Còpia exacta d'una pàgina en una altra adreça (p. ex. per provar-la): el seu JSON només porta "path", "copy_of" (l'adreça de
+# l'original) i les excepcions ("robots", "no_sitemap", "canonical_to"). Tota la resta (text, imatges, botons, imatge per compartir)
+# es llegeix de l'original a cada build: la còpia no se'n pot separar. Per treure-la, n'hi ha prou d'esborrar el seu JSON.
+_orig = {p["path"]: p for p in pages if not p.get("copy_of")}
+for _i, _p in enumerate(pages):
+    if _p.get("copy_of"):
+        if _p["copy_of"] not in _orig:
+            errors.append(f"data/pages: «{_p['path']}» és còpia de «{_p['copy_of']}», que no és cap pàgina (o ja és una còpia)")
+            continue
+        pages[_i] = {**_copy.deepcopy(_orig[_p["copy_of"]]), **_p}
+articles =[a for a in (load_json(f) for f in sorted((DATA / "articles").glob("*.json"))) if a]
 articles.sort(key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
 for a in articles:
     a["date_text"] = fecha(a["published"], a.get("lang", "es"))
@@ -602,7 +612,8 @@ def render(template, path, **ctx):
         ctx.setdefault("alt_lang", {"current": "ca", "es": "/" + es_p + "/" if es_p else "/", "ca": "/" + path + "/"})
         if path not in {a["path"] for a in ca_articles}:
             ctx.setdefault("es_path", es_p)
-    out = env.get_template(template).render(path=path, canonical=None if is_file else canonical(path), **ctx)
+    canon_to = ctx.pop("canonical_to", None)     # còpia d'una pàgina: el canònic apunta a l'original
+    out = env.get_template(template).render(path=path, canonical=None if is_file else canonical(canon_to or path), **ctx)
     dest = OUT / path if is_file else OUT / path / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(out, encoding="utf-8")
@@ -641,8 +652,8 @@ for p in pages:
     if p.get("template") in ("curs", "anunci", "guia"):
         # Pàgines dels cursos d'Atenció Plena (curs.html) i d'anunci dels quatre cursos (anunci.html): només WebPage + BreadcrumbList, en català
         out = render(p["template"] + ".html", p["path"], page=p, lang=lang, head=False, paged=None, page_title=p.get("seo_title") or p["title"],
-                     description=p.get("description"), og_type="website", og_image=p.get("og_image"),
-                     ld=json_ld_curs(p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
+                     description=p.get("description"), og_type="website", og_image=p.get("og_image"), canonical_to=p.get("canonical_to"),
+                     ld=json_ld_curs(p.get("canonical_to") or p["path"], ld_titol(p)[0], p.get("crumb") or p["title"], ld_titol(p)[1], lang, p.get("published"), p.get("modified")))
         pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
         continue
     if p.get("ld_simple"):

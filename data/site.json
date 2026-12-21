@@ -60,7 +60,8 @@
   "form": {
     "_nota": "Formulari de contacte (/contacto-3/ i /ca/contacte/). endpoint: adreça de l'aplicació web de Google Apps Script «Formularis de les webs». Noms dels camps segons el codi del script (versió 5).",
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
-    "web": "lespiral.cat"
+    "web": "lespiral.cat",
+    "actiu": true
   },
   "maps": {
     "_nota": "reviews_on: true mostra les ressenyes noves (apartat «Opiniones de Google» antic retirat); false torna a l'apartat antic. A cada ressenya, on: false la retira. Textos literals de Google, no es corregeixen.",

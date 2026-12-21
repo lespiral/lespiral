@@ -305,7 +305,7 @@
   {% elif b.t == 'ressenyes' %}{{ reviews() }}
   {% elif b.t == 'articles' %}{{ articles_block(b, page, paged) }}
   {% elif b.t == 'contacte' %}{{ contact_box() }}
-  {% elif b.t == 'formulari' %}{{ contact_form() }}
+  {% elif b.t == 'formulari' %}{% if site.form.actiu %}{{ contact_form() }}{% endif %}
   {% elif b.t == 'mapa' %}{{ map_box() }}
   {% elif b.t == 'mapes' %}{{ maps_cards() }}
   {% elif b.t == 'centres' %}{{ centres_block(b) }}

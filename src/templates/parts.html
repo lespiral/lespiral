@@ -120,9 +120,9 @@
     <p class="cform__status" aria-live="polite"></p>
     <p class="cform__send"><button type="submit" class="btn btn--primary">{{ 'Envia el missatge' if ca else 'Enviar mensaje' }}</button></p>
     {% if ca %}
-    <p class="cform__legal">Fem servir les teves dades només per respondre't. Més informació i els teus drets a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
+    <p class="cform__legal">Fem servir les teves dades per respondre't. Més informació i els teus drets a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
     {% else %}
-    <p class="cform__legal">Usamos sus datos solo para responderle. Más información y sus derechos en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
+    <p class="cform__legal">Usamos sus datos para responderle. Más información y sus derechos en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
     {% endif %}
   </form>
   <p class="cform__done" role="status" tabindex="-1" hidden></p>

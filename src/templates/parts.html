@@ -74,6 +74,58 @@
 </div>
 {%- endmacro %}
 
+{# Formulari de contacte (decidit el 21/12/2026). Textos: document «Formulari de contacte - proposta i prompts», secció 2;
+   privacitat: «textos de privacitat per a les 8 webs», apartat 2.C (ESBORRANY fins que l'advocada el validi).
+   Sense JavaScript el formulari queda amagat i surten el telèfon i el correu. El títol no és cap encapçalament (SEO congelat). #}
+{% macro contact_form() -%}
+{% set ca = (chrome or ES_CHROME).is_ca %}
+{% set c = site.contact %}
+{% set privacy = ('/politica-de-privacidad/'|cah if ca else '/politica-de-privacidad/')|u %}
+{% set fields = [
+  ('nom', 'Nom' if ca else 'Nombre', 'text', 'name', true, 'Escriu el teu nom.' if ca else 'Escribe tu nombre.'),
+  ('correu', 'Correu electrònic' if ca else 'Correo electrónico', 'email', 'email', true, 'Escriu un correu vàlid, com nom@exemple.cat.' if ca else 'Escribe un correo válido, como nombre@ejemplo.com.'),
+  ('telefon', 'Telèfon' if ca else 'Teléfono', 'tel', 'tel', false, ''),
+  ('missatge', 'Missatge' if ca else 'Mensaje', 'textarea', 'off', true, 'Escriu el missatge.' if ca else 'Escribe tu mensaje.')] %}
+<div class="cform">
+  <p class="cform__title" id="cform-title">{{ 'Escriu-nos' if ca else 'Escríbenos' }}</p>
+  <p class="cform__nojs">{{ 'Truca\'ns al' if ca else 'Llámanos al' }} <a href="tel:{{ c.phone_tel }}">{{ c.phone }}</a> {{ 'o escriu-nos a' if ca else 'o escríbenos a' }} <a href="mailto:{{ c.email }}">{{ c.email }}</a>.</p>
+  <form class="cform__form" method="post" novalidate hidden aria-labelledby="cform-title"
+    data-endpoint="{{ site.form.endpoint }}"
+    data-sending="{{ 'Enviant…' if ca else 'Enviando…' }}"
+    data-ok="{{ 'Missatge enviat. T\'hem enviat un correu de confirmació a {correu}. Si no el veus, mira la carpeta de correu brossa.' if ca else 'Mensaje enviado. Te hemos enviado un correo de confirmación a {correo}. Si no lo ves, mira la carpeta de spam.' }}"
+    data-e-dades="{{ 'Revisa els camps marcats.' if ca else 'Revisa los campos marcados.' }}"
+    data-e-privacitat="{{ 'Marca la casella de privacitat per poder enviar.' if ca else 'Marca la casilla de privacidad para poder enviar.' }}"
+    data-e-limit="{{ ('Hem rebut massa enviaments seguits. Torna-ho a provar d\'aquí a una estona o truca\'ns al ' if ca else 'Hemos recibido demasiados envíos seguidos. Vuelve a probarlo dentro de un rato o llámanos al ') ~ c.phone ~ '.' }}"
+    data-e-servidor="{{ ('Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca\'ns al ' ~ c.phone ~ ' o escriu-nos a ' ~ c.email ~ '.') if ca else ('Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al ' ~ c.phone ~ ' o escríbenos a ' ~ c.email ~ '.') }}">
+    <p class="cform__intro">{{ 'Deixa\'ns el teu missatge i et respondrem per correu.' if ca else 'Déjanos tu mensaje y te responderemos por correo.' }}</p>
+    {% for name, label, type, auto, required, error in fields %}
+    <div class="cform__field">
+      <label for="cf-{{ name }}">{{ label }}{% if not required %} <span class="cform__opt">{{ '(opcional)' }}</span>{% endif %}</label>
+      {% if type == 'textarea' %}<textarea id="cf-{{ name }}" name="{{ name }}" rows="6"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}></textarea>
+      {% else %}<input id="cf-{{ name }}" name="{{ name }}" type="{{ type }}" autocomplete="{{ auto }}"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}>{% endif %}
+      {% if error %}<p class="cform__error" id="cf-{{ name }}-error" hidden></p>{% endif %}
+    </div>
+    {% endfor %}
+    <div class="cform__trap" aria-hidden="true"><label for="cf-empresa">Empresa</label><input id="cf-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off"></div>
+    <input type="hidden" name="web" value="{{ site.form.web }}">
+    <input type="hidden" name="lang" value="{{ 'ca' if ca else 'es' }}">
+    <input type="hidden" name="pagina" value="{{ '/' ~ path ~ '/' }}">
+    <div class="cform__field cform__field--check">
+      <label class="cform__check"><input id="cf-privacitat" name="privacitat" type="checkbox" value="1" required data-error="{{ 'Marca la casella de privacitat per poder enviar.' if ca else 'Marca la casilla de privacidad para poder enviar.' }}"><span>{{ 'He llegit i accepto la' if ca else 'He leído y acepto la' }} <a href="{{ privacy }}">{{ 'política de privacitat' if ca else 'política de privacidad' }}</a>.</span></label>
+      <p class="cform__error" id="cf-privacitat-error" hidden></p>
+    </div>
+    <p class="cform__status" aria-live="polite"></p>
+    <p class="cform__send"><button type="submit" class="btn btn--primary">{{ 'Envia el missatge' if ca else 'Enviar mensaje' }}</button></p>
+    {% if ca %}
+    <p class="cform__legal">Responsable: Aleix Boronat Monfort. Fem servir les seves dades només per respondre-li, perquè ens ho demana (art. 6.1.b RGPD). Google ens presta el correu i el formulari, i pot tractar dades fora de la UE amb les garanties del RGPD. Pot veure, corregir o esborrar les seves dades escrivint a <a href="mailto:{{ c.email }}">{{ c.email }}</a>. Més informació a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
+    {% else %}
+    <p class="cform__legal">Responsable: Aleix Boronat Monfort. Usamos sus datos solo para responderle, porque nos lo pide (art. 6.1.b RGPD). Google nos presta el correo y el formulario, y puede tratar datos fuera de la UE con las garantías del RGPD. Puede ver, corregir o borrar sus datos escribiendo a <a href="mailto:{{ c.email }}">{{ c.email }}</a>. Más información en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
+    {% endif %}
+  </form>
+  <p class="cform__done" role="status" tabindex="-1" hidden></p>
+</div>
+{%- endmacro %}
+
 {# Tres mapes (L'Espiral del Prat, d'Osona i de Barcelona), igual que espiralosona.com. Segueixen l'aviso de consentiment de la web (src/site.js): els iframes no tenen «src» i no es carrega res de Google fins que la persona accepta l'aviso. Mentrestant: «Abrir en Google Maps». #}
 {% macro reviews_carousel(l) -%}
 {% set ui = (chrome or ES_CHROME).ui %}
@@ -249,6 +301,7 @@
   {% elif b.t == 'ressenyes' %}{{ reviews() }}
   {% elif b.t == 'articles' %}{{ articles_block(b, page, paged) }}
   {% elif b.t == 'contacte' %}{{ contact_box() }}
+  {% elif b.t == 'formulari' %}{{ contact_form() }}
   {% elif b.t == 'mapa' %}{{ map_box() }}
   {% elif b.t == 'mapes' %}{{ maps_cards() }}
   {% elif b.t == 'centres' %}{{ centres_block(b) }}

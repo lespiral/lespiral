@@ -1551,3 +1551,28 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 .curs .rec-ctx__cp{font-size:16px}
 .curs .rec-ctx__card .more{margin-top:auto;padding-top:10px}
 @media (max-width:640px){.curs .rec-ctx__cards{grid-template-columns:1fr}}
+
+/* Formulari de contacte */
+.cform{max-width:640px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:32px 34px}
+.cform [hidden]{display:none}
+.cform__title{font:500 28px/1.25 var(--serif);color:var(--ink);margin:0 0 8px}
+.cform__intro{margin:0 0 20px}
+.cform__field{margin:0 0 16px}
+.cform__field>label{display:block;font-weight:500;color:var(--ink);margin:0 0 6px}
+.cform__opt{font-weight:400;color:var(--muted)}
+.cform input[type=text],.cform input[type=email],.cform input[type=tel],.cform textarea{box-sizing:border-box;width:100%;min-height:46px;padding:10px 12px;font:400 16px/1.5 var(--sans);color:var(--ink);background:#fff;border:1px solid #8a837d;border-radius:7px}
+.cform textarea{resize:vertical;min-height:130px}
+.cform input:focus-visible,.cform textarea:focus-visible,.cform button:focus-visible{outline:3px solid var(--c500);outline-offset:2px}
+.cform [aria-invalid=true]{border-color:#b42318}
+.cform__field>label.cform__check{display:flex;gap:12px;align-items:flex-start;min-height:44px;cursor:pointer;font-weight:400}
+.cform__check input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--c700)}
+.cform__error{color:#b42318;font-size:14px;margin:6px 0 0}
+.cform__status{color:#b42318;font-weight:500;margin:0 0 12px}
+.cform__status:empty{margin:0}
+.cform__send{margin:0}
+.cform .btn{min-height:48px}
+.cform .btn[aria-disabled=true]{opacity:.65;cursor:default;transform:none}
+.cform__legal{font-size:13px;line-height:1.55;color:var(--muted);margin:18px 0 0}
+.cform__done{font-weight:500;color:var(--ink);margin:12px 0 0}
+.cform__trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media (max-width:640px){.cform{padding:24px 18px}.cform .btn{width:100%}}

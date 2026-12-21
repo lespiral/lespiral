@@ -146,3 +146,86 @@
     p.parentNode.insertBefore(b, p.nextSibling);
   });
 })();
+
+/* Formulari de contacte (/contacto-3/ i /ca/contacte/): envia a Google Apps Script. No desa res al navegador. */
+(function () {
+  var form = document.querySelector('.cform__form');
+  if (!form || !window.fetch || !window.URLSearchParams) return;   // sense això queden el telèfon i el correu
+  var box = form.parentNode, status = form.querySelector('.cform__status'), btn = form.querySelector('button[type=submit]');
+  var done = box.querySelector('.cform__done'), label = btn.textContent, loaded = Date.now(), busy = false;
+  box.querySelector('.cform__nojs').hidden = true;
+  form.hidden = false;
+
+  function txt(k) { return form.getAttribute('data-' + k); }
+  function mark(el, msg) {
+    var p = document.getElementById(el.id + '-error');
+    if (!p) return;
+    p.textContent = msg || '';
+    p.hidden = !msg;
+    if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', p.id); }
+    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+  }
+  function valid(el) {
+    if (el.type === 'checkbox') return el.checked;
+    var v = el.value.trim();
+    return el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v !== '';
+  }
+  function check() {
+    var bad = [];
+    Array.prototype.forEach.call(form.querySelectorAll('[data-error]'), function (el) {
+      var ok = valid(el);
+      mark(el, ok ? '' : el.getAttribute('data-error'));
+      if (!ok) bad.push(el);
+    });
+    return bad;
+  }
+  form.addEventListener('input', function (e) {
+    if (e.target.getAttribute('aria-invalid') && valid(e.target)) mark(e.target, '');
+  });
+
+  function fail(code) {
+    busy = false;
+    btn.removeAttribute('aria-disabled');
+    btn.textContent = label;
+    status.textContent = txt('e-' + code) || txt('e-servidor');
+  }
+  function send() {
+    var data = new URLSearchParams();
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!el.name || (el.type === 'checkbox' && !el.checked)) return;
+      data.append(el.name, el.value.trim());
+    });
+    data.append('t', String(Math.floor((Date.now() - loaded) / 1000)));
+    var url = txt('endpoint');
+    if (url.indexOf('https://') !== 0) return fail('servidor');
+    var stop = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (stop) stop.abort(); }, 30000);
+    fetch(url, { method: 'POST', body: data, credentials: 'omit', signal: stop ? stop.signal : undefined })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        clearTimeout(timer);
+        if (!r || r.ok !== true) return fail(r && r.error);
+        var mail = form.elements.correu.value.trim();
+        done.textContent = txt('ok').replace(/\{corre[uo]\}/, function () { return mail; });
+        form.hidden = true;
+        done.hidden = false;
+        done.focus();
+      })
+      .catch(function () { clearTimeout(timer); fail('servidor'); });
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    status.textContent = '';
+    var bad = check();
+    if (bad.length) {
+      status.textContent = txt(bad.length === 1 && bad[0].type === 'checkbox' ? 'e-privacitat' : 'e-dades');
+      bad[0].focus();
+      return;
+    }
+    busy = true;
+    btn.setAttribute('aria-disabled', 'true');   // no «disabled»: el focus del teclat no es perd
+    btn.textContent = txt('sending');
+    setTimeout(send, Math.max(0, 3000 - (Date.now() - loaded)));   // el servei ignora el que arriba abans de 3 s
+  });
+})();

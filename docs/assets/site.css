@@ -1560,6 +1560,7 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 .cform__field{margin:0 0 16px}
 .cform__field>label{display:block;font-weight:500;color:var(--ink);margin:0 0 6px}
 .cform__opt{font-weight:400;color:var(--muted)}
+.cform__help{font-size:14px;color:var(--muted);margin:0 0 6px}
 .cform input[type=text],.cform input[type=email],.cform input[type=tel],.cform textarea{box-sizing:border-box;width:100%;min-height:46px;padding:10px 12px;font:400 16px/1.5 var(--sans);color:var(--ink);background:#fff;border:1px solid #8a837d;border-radius:7px}
 .cform textarea{resize:vertical;min-height:130px}
 .cform input:focus-visible,.cform textarea:focus-visible,.cform button:focus-visible{outline:3px solid var(--c500);outline-offset:2px}

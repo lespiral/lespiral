@@ -84,7 +84,7 @@
 {% set fields = [
   ('nom', 'Nom' if ca else 'Nombre', 'text', 'name', true, 'Escriu el teu nom.' if ca else 'Escribe tu nombre.'),
   ('email', 'Correu electrònic' if ca else 'Correo electrónico', 'email', 'email', true, 'Escriu un correu vàlid, com nom@exemple.cat.' if ca else 'Escribe un correo válido, como nombre@ejemplo.com.'),
-  ('telefon', 'Telèfon' if ca else 'Teléfono', 'tel', 'tel', false, ''),
+  ('telefon', 'Telèfon' if ca else 'Teléfono', 'tel', 'tel', true, 'Escriu el teu telèfon.' if ca else 'Escribe tu teléfono.'),
   ('missatge', 'Missatge' if ca else 'Mensaje', 'textarea', 'off', true, 'Escriu el missatge.' if ca else 'Escribe tu mensaje.')] %}
 <div class="cform">
   <p class="cform__title" id="cform-title">{{ 'Escriu-nos' if ca else 'Escríbenos' }}</p>
@@ -101,8 +101,9 @@
     {% for name, label, type, auto, required, error in fields %}
     <div class="cform__field">
       <label for="cf-{{ name }}">{{ label }}{% if not required %} <span class="cform__opt">{{ '(opcional)' }}</span>{% endif %}</label>
+      {% if name == 'telefon' %}<p class="cform__help" id="cf-telefon-help">{{ "Per si cal trucar-te per respondre't." if ca else 'Por si hace falta llamarte para responderte.' }}</p>{% endif %}
       {% if type == 'textarea' %}<textarea id="cf-{{ name }}" name="{{ name }}" rows="6"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}></textarea>
-      {% else %}<input id="cf-{{ name }}" name="{{ name }}" type="{{ type }}" autocomplete="{{ auto }}"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}>{% endif %}
+      {% else %}<input id="cf-{{ name }}" name="{{ name }}" type="{{ type }}" autocomplete="{{ auto }}"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}{% if name == 'telefon' %} data-error-invalid="{{ 'Escriu un telèfon vàlid, amb un mínim de 9 xifres.' if ca else 'Escribe un teléfono válido, con al menos 9 cifras.' }}" data-help="cf-telefon-help" aria-describedby="cf-telefon-help"{% endif %}>{% endif %}
       {% if error %}<p class="cform__error" id="cf-{{ name }}-error" hidden></p>{% endif %}
     </div>
     {% endfor %}

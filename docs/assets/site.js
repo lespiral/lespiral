@@ -162,25 +162,34 @@
     if (!p) return;
     p.textContent = msg || '';
     p.hidden = !msg;
-    if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', p.id); }
-    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+    var help = el.getAttribute('data-help');
+    if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    var ids = [help, msg ? p.id : null].filter(Boolean).join(' ');
+    if (ids) el.setAttribute('aria-describedby', ids); else el.removeAttribute('aria-describedby');
   }
   function valid(el) {
     if (el.type === 'checkbox') return el.checked;
     var v = el.value.trim();
+    if (el.type === 'tel') {   // de 9 a 15 xifres; admet espais, +, guions, punts i parèntesis
+      var n = v.replace(/\D/g, '').length;
+      return /^[0-9+\s().-]+$/.test(v) && n >= 9 && n <= 15;
+    }
     return el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v !== '';
+  }
+  function message(el) {   // si hi ha text però no val, el missatge de «no vàlid» (telèfon)
+    return (el.value.trim() && el.getAttribute('data-error-invalid')) || el.getAttribute('data-error');
   }
   function check() {
     var bad = [];
     Array.prototype.forEach.call(form.querySelectorAll('[data-error]'), function (el) {
       var ok = valid(el);
-      mark(el, ok ? '' : el.getAttribute('data-error'));
+      mark(el, ok ? '' : message(el));
       if (!ok) bad.push(el);
     });
     return bad;
   }
   form.addEventListener('input', function (e) {
-    if (e.target.getAttribute('aria-invalid') && valid(e.target)) mark(e.target, '');
+    if (e.target.getAttribute('aria-invalid')) mark(e.target, valid(e.target) ? '' : message(e.target));
   });
 
   function fail(code) {

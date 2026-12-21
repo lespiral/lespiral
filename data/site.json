@@ -58,8 +58,8 @@
     "hours": [["Lunes a viernes", "8:00–21:00"], ["Sábado", "10:00–14:00"]]
   },
   "form": {
-    "_nota": "Formulari de contacte (/contacto-3/ i /ca/contacte/). endpoint: adreça de l'aplicació web de Google Apps Script «Formularis de les webs». Mentre digui [PENDENT] no es pot publicar.",
-    "endpoint": "[PENDENT: adreça del servei]",
+    "_nota": "Formulari de contacte (/contacto-3/ i /ca/contacte/). endpoint: adreça de l'aplicació web de Google Apps Script «Formularis de les webs». Noms dels camps segons el codi del script (versió 5).",
+    "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "web": "lespiral.cat"
   },
   "maps": {

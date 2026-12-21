@@ -205,7 +205,7 @@
       .then(function (r) {
         clearTimeout(timer);
         if (!r || r.ok !== true) return fail(r && r.error);
-        var mail = form.elements.correu.value.trim();
+        var mail = form.elements.email.value.trim();
         done.textContent = txt('ok').replace(/\{corre[uo]\}/, function () { return mail; });
         form.hidden = true;
         done.hidden = false;

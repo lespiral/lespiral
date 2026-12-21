@@ -75,7 +75,7 @@
 {%- endmacro %}
 
 {# Formulari de contacte (decidit el 21/12/2026). Textos: document «Formulari de contacte - proposta i prompts», secció 2;
-   privacitat: «textos de privacitat per a les 8 webs», apartat 2.C (ESBORRANY fins que l'advocada el validi).
+   textos de privacitat: «decisions Begonya i Anna 21-12-2026» (aprovats per l'advocada per telèfon).
    Sense JavaScript el formulari queda amagat i surten el telèfon i el correu. El títol no és cap encapçalament (SEO congelat). #}
 {% macro contact_form() -%}
 {% set ca = (chrome or ES_CHROME).is_ca %}
@@ -83,7 +83,7 @@
 {% set privacy = ('/politica-de-privacidad/'|cah if ca else '/politica-de-privacidad/')|u %}
 {% set fields = [
   ('nom', 'Nom' if ca else 'Nombre', 'text', 'name', true, 'Escriu el teu nom.' if ca else 'Escribe tu nombre.'),
-  ('correu', 'Correu electrònic' if ca else 'Correo electrónico', 'email', 'email', true, 'Escriu un correu vàlid, com nom@exemple.cat.' if ca else 'Escribe un correo válido, como nombre@ejemplo.com.'),
+  ('email', 'Correu electrònic' if ca else 'Correo electrónico', 'email', 'email', true, 'Escriu un correu vàlid, com nom@exemple.cat.' if ca else 'Escribe un correo válido, como nombre@ejemplo.com.'),
   ('telefon', 'Telèfon' if ca else 'Teléfono', 'tel', 'tel', false, ''),
   ('missatge', 'Missatge' if ca else 'Mensaje', 'textarea', 'off', true, 'Escriu el missatge.' if ca else 'Escribe tu mensaje.')] %}
 <div class="cform">
@@ -114,12 +114,15 @@
       <label class="cform__check"><input id="cf-privacitat" name="privacitat" type="checkbox" value="1" required data-error="{{ 'Marca la casella de privacitat per poder enviar.' if ca else 'Marca la casilla de privacidad para poder enviar.' }}"><span>{{ 'He llegit i accepto la' if ca else 'He leído y acepto la' }} <a href="{{ privacy }}">{{ 'política de privacitat' if ca else 'política de privacidad' }}</a>.</span></label>
       <p class="cform__error" id="cf-privacitat-error" hidden></p>
     </div>
+    <div class="cform__field cform__field--check">
+      <label class="cform__check"><input id="cf-novetats" name="novetats" type="checkbox" value="1"><span>{{ "Vull rebre per correu informació de cursos i activitats de L'Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui." if ca else "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera." }} <span class="cform__opt">(opcional)</span></span></label>
+    </div>
     <p class="cform__status" aria-live="polite"></p>
     <p class="cform__send"><button type="submit" class="btn btn--primary">{{ 'Envia el missatge' if ca else 'Enviar mensaje' }}</button></p>
     {% if ca %}
-    <p class="cform__legal">Responsable: Aleix Boronat Monfort. Fem servir les seves dades només per respondre-li, perquè ens ho demana (art. 6.1.b RGPD). Google ens presta el correu i el formulari, i pot tractar dades fora de la UE amb les garanties del RGPD. Pot veure, corregir o esborrar les seves dades escrivint a <a href="mailto:{{ c.email }}">{{ c.email }}</a>. Més informació a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
+    <p class="cform__legal">Fem servir les teves dades només per respondre't. Més informació i els teus drets a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
     {% else %}
-    <p class="cform__legal">Responsable: Aleix Boronat Monfort. Usamos sus datos solo para responderle, porque nos lo pide (art. 6.1.b RGPD). Google nos presta el correo y el formulario, y puede tratar datos fuera de la UE con las garantías del RGPD. Puede ver, corregir o borrar sus datos escribiendo a <a href="mailto:{{ c.email }}">{{ c.email }}</a>. Más información en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
+    <p class="cform__legal">Usamos sus datos solo para responderle. Más información y sus derechos en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
     {% endif %}
   </form>
   <p class="cform__done" role="status" tabindex="-1" hidden></p>

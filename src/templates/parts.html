@@ -97,11 +97,11 @@
     data-e-privacitat="{{ 'Marca la casella de privacitat per poder enviar.' if ca else 'Marca la casilla de privacidad para poder enviar.' }}"
     data-e-limit="{{ ('Hem rebut massa enviaments seguits. Torna-ho a provar d\'aquí a una estona o truca\'ns al ' if ca else 'Hemos recibido demasiados envíos seguidos. Vuelve a probarlo dentro de un rato o llámanos al ') ~ c.phone ~ '.' }}"
     data-e-servidor="{{ ('Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca\'ns al ' ~ c.phone ~ ' o escriu-nos a ' ~ c.email ~ '.') if ca else ('Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al ' ~ c.phone ~ ' o escríbenos a ' ~ c.email ~ '.') }}">
-    <p class="cform__intro">{{ 'Deixa\'ns el teu missatge i et respondrem per correu.' if ca else 'Déjanos tu mensaje y te responderemos por correo.' }}</p>
+    <p class="cform__intro">{{ 'Deixa\'ns el teu missatge i et respondrem.' if ca else 'Déjanos tu mensaje y te responderemos.' }}</p>
     {% for name, label, type, auto, required, error in fields %}
     <div class="cform__field">
       <label for="cf-{{ name }}">{{ label }}{% if not required %} <span class="cform__opt">{{ '(opcional)' }}</span>{% endif %}</label>
-      {% if name == 'telefon' %}<p class="cform__help" id="cf-telefon-help">{{ "Per si cal trucar-te per respondre't." if ca else 'Por si hace falta llamarte para responderte.' }}</p>{% endif %}
+      {% if name == 'telefon' %}<p class="cform__help" id="cf-telefon-help">{{ "Per si cal trucar-te o escriure't per WhatsApp per respondre't." if ca else 'Por si hace falta llamarte o escribirte por WhatsApp para responderte.' }}</p>{% endif %}
       {% if type == 'textarea' %}<textarea id="cf-{{ name }}" name="{{ name }}" rows="6"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}></textarea>
       {% else %}<input id="cf-{{ name }}" name="{{ name }}" type="{{ type }}" autocomplete="{{ auto }}"{% if required %} required{% endif %}{% if error %} data-error="{{ error }}"{% endif %}{% if name == 'telefon' %} data-error-invalid="{{ 'Escriu un telèfon vàlid, amb un mínim de 9 xifres.' if ca else 'Escribe un teléfono válido, con al menos 9 cifras.' }}" data-help="cf-telefon-help" aria-describedby="cf-telefon-help"{% endif %}>{% endif %}
       {% if error %}<p class="cform__error" id="cf-{{ name }}-error" hidden></p>{% endif %}
@@ -121,9 +121,9 @@
     <p class="cform__status" aria-live="polite"></p>
     <p class="cform__send"><button type="submit" class="btn btn--primary">{{ 'Envia el missatge' if ca else 'Enviar mensaje' }}</button></p>
     {% if ca %}
-    <p class="cform__legal">Fem servir les teves dades per respondre't. Més informació i els teus drets a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
+    <p class="cform__legal">Fem servir les teves dades per respondre't per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la <a href="{{ privacy }}">Política de privacitat</a>.</p>
     {% else %}
-    <p class="cform__legal">Usamos tus datos para responderte. Más información y tus derechos en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
+    <p class="cform__legal">Usamos tus datos para responderte por correo y, si hace falta, por teléfono o WhatsApp. Más información y tus derechos en la <a href="{{ privacy }}">Política de privacidad</a>.</p>
     {% endif %}
   </form>
   <p class="cform__done" role="status" tabindex="-1" hidden></p>

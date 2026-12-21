@@ -9,7 +9,7 @@
  "lang": "ca",
  "h1_inventari": "Personalizar Cookies",
  "og_title": "Personalitzar Galetes - L'Espiral",
- "html": "<p>Aquest web no fa servir galetes d'anàlisi ni de publicitat. L'únic que vostè pot decidir és si es carrega el mapa de Google de la pàgina de contacte. Si l'accepta, el seu navegador es connecta a Google, que rep la seva adreça IP i pot fer servir galetes. La seva elecció es guarda al seu navegador, només per recordar-la. Més informació a la <a href=\"/politica-de-cookies/\">Política de Galetes</a>.</p>\n<div class=\"consent__btns consent__btns--page\">\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"accept\">Acceptar el mapa</button>\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"reject\">Rebutjar el mapa</button>\n</div>\n<p class=\"consent__status\" data-consent-status aria-live=\"polite\"></p>",
+ "html": "<p>Aquest web no fa servir galetes d'anàlisi ni de publicitat. L'únic que pots decidir és si es carrega el mapa de Google de la pàgina de contacte. Si l'acceptes, el teu navegador es connecta a Google, que rep la teva adreça IP i pot fer servir galetes. La teva elecció es guarda al teu navegador, només per recordar-la. Més informació a la <a href=\"/politica-de-cookies/\">Política de Galetes</a>.</p>\n<div class=\"consent__btns consent__btns--page\">\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"accept\">Acceptar el mapa</button>\n<button type=\"button\" class=\"btn consent__btn\" data-consent=\"reject\">Rebutjar el mapa</button>\n</div>\n<p class=\"consent__status\" data-consent-status aria-live=\"polite\"></p>",
  "robots": "noindex, follow",
  "es": "personalizar-cookies"
 }

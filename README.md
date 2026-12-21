@@ -54,7 +54,12 @@ Les pàgines fetes amb Elementor es guarden com a seccions → columnes → bloc
 
 Blocs: `h` (encapçalament; `tag` és h1–h6 o p), `text` (HTML), `img` (`src` és el camí dins de wp-content/uploads,
 `alt`), `btn`, `list`, `panel` (requadre: `white`, `light` o `dark`), `row` (columnes dins d'una columna),
-`ressenyes`, `articles`, `contacte` (telèfon, WhatsApp i correu, decisió 5) i `mapa`.
+`ressenyes`, `articles`, `contacte` (telèfon, WhatsApp i correu) i `mapa`.
+
+Formulari de contacte: des del 21/12/2026 substitueix la decisió 5 («sense formulari»). Surt sota el bloc
+`contacte` a `/contacto-3/` i `/ca/contacte/` (plantilla a `src/templates/parts.html`, adreça del servei a
+`data/site.json` › `form`). Envia a l'script de Google Apps Script «Formularis de les webs», que no és en
+aquest repositori. Si canvien els camps o el text de les caselles, cal revisar també la política de privacitat.
 Una franja amb `bg` té la foto de fons; la primera, si té foto o l'H1, és la capçalera.
 El títol i la descripció per a Google (`seo_title`, `description`) són els que mostrava el WordPress (inventari).
 

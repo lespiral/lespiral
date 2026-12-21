@@ -211,7 +211,7 @@
   },
   "consent": {
     "aria": "Aviso sobre el mapa de Google",
-    "text": "Si acepta, verá aquí el mapa de Google: su navegador se conectará a Google (recibe su dirección IP y puede usar cookies). Si no, puede ver la dirección y abrir Google Maps con el enlace «Cómo llegar».",
+    "text": "Si aceptas, verás aquí el mapa de Google: tu navegador se conectará a Google (recibe tu dirección IP y puede usar cookies). Si no, puedes ver la dirección y abrir Google Maps con el enlace «Cómo llegar».",
     "link": "Política de cookies",
     "accept": "Aceptar",
     "reject": "Rechazar",

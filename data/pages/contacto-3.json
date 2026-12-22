@@ -19,12 +19,8 @@
      {
       "t": "h",
       "tag": "h1",
-      "html": "Contacta con"
-     },
-     {
-      "t": "img",
-      "src": "2023/05/espi.png",
-      "alt": "L'Espiral"
+      "html": "Contacta con",
+      "hidden": true
      },
      {
       "t": "contacte"

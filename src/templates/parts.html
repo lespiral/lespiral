@@ -16,7 +16,7 @@
 {% macro heading(b, extra='') -%}
 {% set tag = b.tag if b.tag in ('h1','h2','h3','h4','h5','h6') else 'p' %}
 {% set short = tag == 'p' and (b.html|plain|length) <= 70 %}
-<{{ tag }} class="b-h b-{{ tag }}{% if short %} b-p--short{% endif %}{% if extra %} {{ extra }}{% endif %}">{% if b.href %}<a href="{{ b.href|u }}"{% if b.new_tab %} target="_blank" rel="noopener"{% elif b.href.startswith('http') %} rel="noopener"{% endif %}>{{ b.html|fix }}</a>{% else %}{{ b.html|fix }}{% endif %}</{{ tag }}>
+<{{ tag }} class="b-h b-{{ tag }}{% if short %} b-p--short{% endif %}{% if extra %} {{ extra }}{% endif %}{% if b.hidden %} sr-only{% endif %}">{% if b.href %}<a href="{{ b.href|u }}"{% if b.new_tab %} target="_blank" rel="noopener"{% elif b.href.startswith('http') %} rel="noopener"{% endif %}>{{ b.html|fix }}</a>{% else %}{{ b.html|fix }}{% endif %}</{{ tag }}>
 {%- endmacro %}
 
 {# Il·lustracions pròpies (SVG) de la targeta «Grupo especial» de la portada: figures humanes abstractes, colors de la paleta; l'alt va a l'SVG (role="img") i el text del pas és HTML real #}

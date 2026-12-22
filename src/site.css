@@ -606,6 +606,8 @@ main{padding-top:var(--topbar)}
 .single>.b-h2:first-child,.single>.b-h3:first-child{text-align:center;max-width:880px;margin-left:auto;margin-right:auto}
 .single>.b-h2:first-child::after{content:"";display:block;width:72px;height:3px;border-radius:3px;background:var(--c300);margin:20px auto 6px}
 .single>.b-h2:first-child+*{margin-top:30px}
+/* Contacte: el títol va alineat a l'esquerra, com els botons de sota */
+.page-contacto-3 .single>.b-h1{max-width:none;margin-left:0;margin-right:0}
 .single>.actions{justify-content:center}
 .band--photo-img .single{text-align:center}
 .band--photo-img .single>.b-h2:first-child::after{background:var(--c400)}

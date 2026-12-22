@@ -24,34 +24,6 @@
      {
       "t": "contacte"
      }
-    ],
-    [
-     {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Si necessites ajuda som al teu costat."
-       },
-       {
-        "t": "list",
-        "items": [
-         {
-          "html": "626 62 71 24",
-          "href": "tel:626627124",
-          "icon": "phone"
-         }
-        ]
-       },
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
-       }
-      ]
-     }
     ]
    ]
   },
@@ -97,5 +69,6 @@
    ]
   }
  ],
- "es": "contacto-3"
+ "es": "contacto-3",
+ "no_head": true
 }

@@ -24,34 +24,6 @@
      {
       "t": "contacte"
      }
-    ],
-    [
-     {
-      "t": "panel",
-      "tone": "dark",
-      "blocks": [
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Si necesitas ayuda estamos a tu lado."
-       },
-       {
-        "t": "list",
-        "items": [
-         {
-          "html": "626 62 71 24",
-          "href": "tel:626627124",
-          "icon": "phone"
-         }
-        ]
-       },
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Experimentarás un cambio, no únicamente en el área de conflicto que te traiga a nosotros, sino en todas las esferas de tu vida."
-       }
-      ]
-     }
     ]
    ]
   },
@@ -96,5 +68,6 @@
     ]
    ]
   }
- ]
+ ],
+ "no_head": true
 }

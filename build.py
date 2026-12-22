@@ -456,7 +456,7 @@ def row_kind(cols):
 
 def first_section_is_head(p):
     s = (p.get("sections") or [None])[0]
-    if not s:
+    if not s or p.get("no_head"):  # no_head: la primera franja no és una capçalera (títol dins d'una franja normal)
         return False
     blocks = [b for c in s["cols"] for b in c]
     # La capçalera: la primera franja si té foto de fons, o si és d'una sola columna i porta l'H1

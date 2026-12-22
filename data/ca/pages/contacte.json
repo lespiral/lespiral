@@ -32,26 +32,6 @@
     ],
     [
      {
-      "t": "formulari"
-     },
-     {
-      "t": "panel",
-      "tone": "white",
-      "blocks": [
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "ADREÇA <br> L'Espiral Jaume Casanovas 177, Local 2 08820 El Prat de Llobregat"
-       },
-       {
-        "t": "h",
-        "tag": "p",
-        "html": "Correu electrònic : lespiral@lespiral.cat",
-        "href": "mailto:lespiral@lespiral.cat"
-       }
-      ]
-     },
-     {
       "t": "panel",
       "tone": "dark",
       "blocks": [
@@ -74,6 +54,38 @@
         "t": "h",
         "tag": "p",
         "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "formulari"
+     }
+    ]
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "t": "panel",
+      "tone": "white",
+      "blocks": [
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "ADREÇA <br> L'Espiral Jaume Casanovas 177, Local 2 08820 El Prat de Llobregat"
+       },
+       {
+        "t": "h",
+        "tag": "p",
+        "html": "Correu electrònic : lespiral@lespiral.cat",
+        "href": "mailto:lespiral@lespiral.cat"
        }
       ]
      }

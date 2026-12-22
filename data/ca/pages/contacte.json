@@ -32,6 +32,9 @@
     ],
     [
      {
+      "t": "formulari"
+     },
+     {
       "t": "panel",
       "tone": "white",
       "blocks": [
@@ -73,15 +76,6 @@
         "html": "Experimentaràs un canvi, no únicament en l'àrea de conflicte que et porti a nosaltres, sinó en totes les esferes de la teva vida."
        }
       ]
-     }
-    ]
-   ]
-  },
-  {
-   "cols": [
-    [
-     {
-      "t": "formulari"
      }
     ]
    ]

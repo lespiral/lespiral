@@ -929,7 +929,10 @@ if ONLY is None:
         '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"\t<sitemap>\n\t\t<loc>{SITE_URL}post-sitemap.xml</loc>\n\t\t<lastmod>{last_post}</lastmod>\n\t</sitemap>\n"
         f"\t<sitemap>\n\t\t<loc>{SITE_URL}page-sitemap.xml</loc>\n\t\t<lastmod>{last_page}</lastmod>\n\t</sitemap>\n"
-        "</sitemapindex>\n", encoding="utf-8")
+        # Contes de Hara en castellà (23/12/2026, «publica» de l'Aleix): mapa a part (static/sitemap-cuentos.xml) dins de l'índex
+        + (f"\t<sitemap>\n\t\t<loc>{SITE_URL}sitemap-cuentos.xml</loc>\n\t\t<lastmod>2026-12-23</lastmod>\n\t</sitemap>\n"
+           if (STATIC / "sitemap-cuentos.xml").exists() else "")
+        + "</sitemapindex>\n", encoding="utf-8")
 
 if ONLY is None and sessions_es:
     # Mapa a part: només les adreces en castellà de les sessions (no és a sitemap_index.xml ni a robots.txt ni hi ha cap enllaç)

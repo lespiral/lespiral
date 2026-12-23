@@ -182,6 +182,8 @@ if not LIVE:
         rel = p.relative_to(DOCS).as_posix()
         if rel.startswith(own) or rel == "sitemap-atencion-plena-40-dias.xml":
             continue
+        if rel.startswith("cuentos-de-hara/"):  # els 40 contes en castellà enllacen la seva sessió en castellà (23/12/2026); es comprova a part, més avall
+            continue
         if rel.startswith("ca/contes-de-hara/"):  # els 40 contes en català enllacen la seva sessió (23/12/2026); es comprova a part, més avall
             continue
         t = p.read_text(encoding="utf-8", errors="replace")
@@ -214,6 +216,26 @@ if not LIVE:
             fail(f"{len(leaks)} fitxers fora dels contes i les sessions mencionen els contes: {leaks[:8]}")
         if not fails:
             print(f"Contes en català: {len(contes)}, cada un amb la seva sessió; ningú més els enllaça.")
+
+# Contes de Hara en castellà (indexables): cada conte enllaça exactament una sessió en castellà que existeix i cap pàgina /ca/; són al mapa del web
+if not LIVE:
+    cs = sorted((DOCS / "cuentos-de-hara").glob("*/index.html"))
+    if cs:
+        if len(cs) != 40:
+            fail(f"contes en castellà: n'hi ha {len(cs)} i n'hi hauria d'haver 40")
+        for c in cs:
+            t = c.read_text(encoding="utf-8", errors="replace")
+            ls = re.findall(r'href="(/atencion-plena-40-dias/[^"]+/)"', t)
+            if len(ls) != 1 or not (DOCS / ls[0].strip("/") / "index.html").exists():
+                fail(f"{c.parent.name}: l'enllaç a la sessió en castellà no és vàlid ({ls})")
+            if re.search(r'href="(https://lespiral\.cat)?/ca/', t) or "noindex" in t or "hreflang" in t:
+                fail(f"{c.parent.name}: enllaça una pàgina /ca/ o porta noindex/hreflang")
+        idx = (DOCS / "sitemap_index.xml").read_text(encoding="utf-8")
+        mp = (DOCS / "sitemap-cuentos.xml").read_text(encoding="utf-8")
+        if "sitemap-cuentos.xml" not in idx or mp.count("<loc>") != 40:
+            fail("el mapa dels contes en castellà no és a sitemap_index.xml o no té 40 adreces")
+        if not fails:
+            print(f"Contes en castellà: {len(cs)}, indexables, cada un amb la seva sessió; mapa sitemap-cuentos.xml dins de sitemap_index.xml.")
 
 if fails:
     print(f"\n{len(fails)} problemes")

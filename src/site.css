@@ -1792,6 +1792,10 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 .sess.pausa .s-courses__t{font:500 17px/1.35 var(--serif);color:var(--ink)}
 .sess.pausa .s-courses__d{font:500 14px/1.4 var(--sans);color:var(--muted)}
 .sess.pausa #curs{scroll-margin-top:84px}
+/* Banda curta d'inscripció (sense titular), entre la metàfora i «Eines per a la vida diària» */
+.sess.pausa .s-quick{background:#fff;border-bottom:1px solid var(--c100);padding:26px 0}
+.sess.pausa .s-quick__in{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 28px;text-align:center}
+.sess.pausa .s-quick p{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink);text-wrap:balance}
 @media (max-width:900px){
   .sess.pausa .s-hara__grid,.sess.pausa .s-grup{grid-template-columns:1fr;gap:28px}
   /* mòbil i tauleta: la imatge és una franja a dalt (la Hara sencera, al 68% horitzontal) que es fon amb el blau fosc; el text va a sota */
@@ -1812,6 +1816,9 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
   .sess.pausa .s-pl-bar{gap:10px}
   .sess.pausa .s-courses{padding:22px 20px;box-shadow:8px 8px 0 var(--c100)}
   .sess.pausa .s-grup__act .s-btn{width:100%}
+  .sess.pausa .s-quick{padding:22px 0}
+  .sess.pausa .s-quick__in{flex-direction:column;gap:16px}
+  .sess.pausa .s-quick .s-btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){.sess.pausa .s-pl-wave i{animation:none!important}.sess.pausa .s-pl-play{transition:none}}
 /* Capçalera mínima sense pestanya d'idioma (pàgines «Fer una pausa»): al mòbil el subtítol del logo es retalla amb «…» abans de tocar el botó */

@@ -332,6 +332,7 @@ ul{margin:0;padding:0;list-style:none}
 .pl-msg{margin-top:14px;min-height:1.4em;font-size:15px;color:var(--muted);text-align:center}
 .player.is-off .pl-ctrl,.player.is-off .pl-bar,.player.is-off .pl-foot{opacity:.45;pointer-events:none}
 .player__tip{padding:16px 26px;background:var(--c50);border-top:1px solid var(--c100);font-size:15px;color:var(--muted);text-align:center}
+.player__lang{max-width:760px;margin:16px auto 0;text-align:center;font-size:15px;color:var(--muted)}
 /* Enlace a la sesión del curso */
 .pair{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--c50);border:1px solid var(--c200);border-radius:var(--radius-lg);padding:28px 30px}
 .pair__main{display:flex;gap:18px;align-items:flex-start}
@@ -399,7 +400,7 @@ ul{margin:0;padding:0;list-style:none}
           <audio id="aud" preload="metadata" controlslist="nodownload noplaybackrate" src="/assets/audio/cuento-3-volver-a-los-sentidos.mp3"></audio>
           <div class="pl-ctrl">
             <button type="button" class="pl-skip" id="pl-back" aria-label="Retroceder 15 segundos">−15</button>
-            <button type="button" class="pl-play" id="pl-play" aria-label="Reproducir el cuento">
+            <button type="button" class="pl-play" id="pl-play" aria-label="Reproducir el cuento (audio en catalán)">
               <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
               <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
             </button>
@@ -418,6 +419,7 @@ ul{margin:0;padding:0;list-style:none}
         </div>
         <p class="player__tip">Busca un momento tranquilo, ponte cómoda o cómodo y deja que el cuento te acompañe. Puedes pausarlo cuando quieras.</p>
       </div>
+      <p class="player__lang">Este cuento está narrado en catalán.</p>
     </div>
   </section>
 
@@ -543,8 +545,8 @@ ul{margin:0;padding:0;list-style:none}
   function off(t){ box.classList.add('is-off'); box.classList.remove('is-playing'); msg.textContent=t; play.setAttribute('aria-disabled','true'); }
   a.addEventListener('loadedmetadata',paint);
   a.addEventListener('timeupdate',paint);
-  a.addEventListener('play',function(){ box.classList.add('is-playing'); play.setAttribute('aria-label','Pausar el cuento'); });
-  a.addEventListener('pause',function(){ box.classList.remove('is-playing'); play.setAttribute('aria-label','Reproducir el cuento'); });
+  a.addEventListener('play',function(){ box.classList.add('is-playing'); play.setAttribute('aria-label','Pausar el cuento (audio en catalán)'); });
+  a.addEventListener('pause',function(){ box.classList.remove('is-playing'); play.setAttribute('aria-label','Reproducir el cuento (audio en catalán)'); });
   a.addEventListener('ended',function(){ box.classList.remove('is-playing'); a.currentTime=0; paint(); msg.textContent='Fin del cuento. Gracias por escuchar.'; });
   a.addEventListener('error',function(){ off('El audio de este cuento estará disponible muy pronto.'); });
   play.addEventListener('click',function(){ msg.textContent=''; if(a.paused){ var p=a.play(); if(p&&p.catch) p.catch(function(){ off('No se ha podido reproducir el audio. Prueba de nuevo en unos instantes.'); }); } else a.pause(); });

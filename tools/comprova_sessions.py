@@ -181,11 +181,38 @@ if not LIVE:
         rel = p.relative_to(DOCS).as_posix()
         if rel.startswith(own) or rel == "sitemap-atencion-plena-40-dias.xml":
             continue
+        if rel.startswith("ca/contes-de-hara/"):  # els 40 contes en català enllacen la seva sessió (23/12/2026); es comprova a part, més avall
+            continue
         t = p.read_text(encoding="utf-8", errors="replace")
         if "atencion-plena-40-dias" in t or "atencio-plena-40-dies" in t or "sitemap-atencion-plena" in t:
             leaks.append(rel)
     if leaks:
         fail(f"{len(leaks)} fitxers fora de les sessions les mencionen: {leaks[:8]}")
+
+# Contes de Hara en català: cada conte enllaça exactament una sessió que existeix; cap altra pàgina (fora de les sessions) enllaça els contes
+if not LIVE:
+    contes = sorted((DOCS / "ca" / "contes-de-hara").glob("*/index.html"))
+    if contes:
+        if len(contes) != 40:
+            fail(f"contes en català: n'hi ha {len(contes)} i n'hi hauria d'haver 40")
+        for c in contes:
+            t = c.read_text(encoding="utf-8", errors="replace")
+            ls = re.findall(r'href="(/ca/atencio-plena-40-dies/[^"]+/)"', t)
+            if len(ls) != 1 or not (DOCS / ls[0].strip("/") / "index.html").exists():
+                fail(f"{c.parent.name}: l'enllaç a la sessió no és vàlid ({ls})")
+        leaks = []
+        for p in DOCS.rglob("*"):
+            if p.suffix not in (".html", ".xml", ".json", ".txt", ".js") or not p.is_file():
+                continue
+            rel = p.relative_to(DOCS).as_posix()
+            if rel.startswith(("ca/contes-de-hara/", "ca/atencio-plena-40-dies/")):
+                continue
+            if "contes-de-hara" in p.read_text(encoding="utf-8", errors="replace"):
+                leaks.append(rel)
+        if leaks:
+            fail(f"{len(leaks)} fitxers fora dels contes i les sessions mencionen els contes: {leaks[:8]}")
+        if not fails:
+            print(f"Contes en català: {len(contes)}, cada un amb la seva sessió; ningú més els enllaça.")
 
 if fails:
     print(f"\n{len(fails)} problemes")

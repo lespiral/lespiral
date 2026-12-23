@@ -349,6 +349,49 @@ for s in sessions_es + sessions_ca:
 _sess_es_by_n = {s["n"]: s["path"] for s in sessions_es}
 _sess_ca_by_n = {s["n"]: s["path"] for s in sessions_ca}
 
+# ---------------------------------------------------------------- contes de Hara en català (data/ca/contes/*.json)
+# 40 pàgines a /ca/contes-de-hara/conte-N-nom/. Decidit per l'Aleix el 23/12/2026: NO indexables («noindex, follow»), fora de tots els mapes del web
+# i dels feeds, sense hreflang amb el castellà i sense enllaços des de la resta del web (només l'enllaç sessió ↔ conte). La versió en català que es
+# posiciona és la d'espiralosona.com. L'àudio i la capçalera són els mateixos fitxers que els de les pàgines en castellà (/assets/audio/ i capcalera-cuento-…).
+CONTE_PREFIX = "ca/contes-de-hara/"
+contes_ca = []
+for f in sorted((CA_DIR / "contes").glob("*.json")) if (CA_DIR / "contes").exists() else []:
+    c = load_json(f)
+    if not c:
+        continue
+    c["_file"] = f.relative_to(ROOT).as_posix()
+    contes_ca.append(c)
+for c in contes_ca:
+    for k in ("n", "path", "title", "description", "og_title", "og_description", "og_image", "og_image_alt", "html", "wa_msg", "media_title"):
+        if not c.get(k):
+            errors.append(f"{c['_file']}: falta «{k}»")
+    if not str(c.get("path", "")).startswith(CONTE_PREFIX):
+        errors.append(f"{c['_file']}: l'adreça {c.get('path')!r} ha de començar per {CONTE_PREFIX}")
+    if c.get("path") in paths:
+        errors.append(f"{c['_file']}: l'adreça {c.get('path')!r} coincideix amb una altra pàgina")
+    if c.get("html", "").count("<h1") != 1:
+        errors.append(f"{c['_file']}: ha de tenir un sol H1")
+    if re.search(r"hreflang|/cuentos-de-hara/|\[PENDENT|\[PER CONFIRMAR", c.get("html", "")):
+        errors.append(f"{c['_file']}: no pot portar hreflang, enllaços als contes en castellà ni marques pendents")
+    if len(re.findall(r'href="/ca/atencio-plena-40-dies/', c.get("html", ""))) != 1:
+        errors.append(f"{c['_file']}: ha d'enllaçar exactament una sessió")
+    c["path_url"] = "/" + c["path"] + "/"
+_cp = [c["path"] for c in contes_ca]
+if len(_cp) != len(set(_cp)) or (contes_ca and len(contes_ca) != 40):
+    errors.append(f"contes: n'hi ha d'haver 40 i sense repetir (n'hi ha {len(contes_ca)})")
+_sess_paths_set = {s["path"] for s in sessions_ca}
+for c in contes_ca:
+    # cada conte enllaça una sessió en català que existeix, i aquesta sessió enllaça el seu conte
+    for h in re.findall(r'href="(/ca/atencio-plena-40-dies/[^"]+/)"', c["html"]):
+        if h.strip("/") not in _sess_paths_set:
+            errors.append(f"{c['_file']}: enllaça la sessió {h}, que no existeix")
+        else:
+            _s = next(x for x in sessions_ca if x["path"] == h.strip("/"))
+            if f'href="/{c["path"]}/"' not in _s["html"]:
+                errors.append(f"{c['_file']}: la sessió {h} no enllaça aquest conte")
+for c in contes_ca:
+    c["wa_msg"] = c["wa_msg"].strip()
+
 
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
 def internal_targets():
@@ -747,6 +790,14 @@ for s in sessions_es + sessions_ca:
     alt = {"current": s["lang"], "es": "/" + _sess_es_by_n[s["n"]] + "/", "ca": "/" + _sess_ca_by_n[s["n"]] + "/"} if s["n"] in _sess_es_by_n and s["n"] in _sess_ca_by_n else None
     out = render("sessio.html", s["path"], page=s, lang=s["lang"], page_title=s["title"], description=s["description"], og_type="article",
                  og_image=s["og_image"], ld=None, **({"alt_lang": alt} if alt else {}), **({"robots_meta": SESS_ROBOTS_CA, "chrome": CA_CHROME} if ca else {}))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+
+# Contes de Hara en català (conte.html): «noindex, follow»; cap llistat, mapa ni feed; sense pestanya d'idioma
+for c in contes_ca:
+    if not want(c["path"]):
+        continue
+    out = render("conte.html", c["path"], page=c, lang="ca", page_title=c["title"], description=c["description"], og_type="article",
+                 og_image=c["og_image"], ld=None, robots_meta=CA_ROBOTS, chrome=CA_CHROME)
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara

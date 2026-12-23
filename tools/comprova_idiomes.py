@@ -50,7 +50,7 @@ def fail(msg):
 # Parelles: de data/ca/**/*.json (camp «es» = l'original en castellà)
 pairs = {}
 for f in sorted((ROOT / "data" / "ca").rglob("*.json")):
-    if f.name == "chrome.json":
+    if f.name == "chrome.json" or f.parent.name == "contes":  # els contes de Hara en català no tenen parella en castellà (noindex, sense hreflang)
         continue
     d = json.loads(f.read_text(encoding="utf-8"))
     pairs[d["path"]] = d["es"]

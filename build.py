@@ -557,7 +557,7 @@ CA_UI = {"call": "Truca", "directions": "Com arribar-hi (Google Maps)", "open_ma
          "bio_more": "Veure la formació completa", "bio_less": "Amagar la formació", "steps_aria": "Els tres passos",
          "reviews_button": "Llegeix les nostres opinions a Google", "reviews_label": "Opinió de Google"}
 ES_CHROME = {"ui": ES_UI, "is_ca": False, "tagline": site["tagline"], "skip": "Ir al contenido", "brand_aria_tail": ", inicio",
-             "menu_open": "Abrir el menú", "menu_close": "Cerrar el menú", "nav_aria": "Menú principal", "lang_aria": "Idioma",
+             "menu_open": "Abrir el menú", "menu_close": "Cerrar el menú", "submenu_aria": "Submenú de", "nav_aria": "Menú principal", "lang_aria": "Idioma",
              "mbar_aria": "Contacto rápido", "mbar_call": "Llamar", "wa_float_aria": "Escríbenos por WhatsApp",
              "cta": site["cta"], "nav": site["nav"], "consent": site["consent"],
              "footer": {**site["footer"], "h_web": "La web", "h_contact": "Contacto", "h_projects": "Otros proyectos", "h_legal": "Legal"},

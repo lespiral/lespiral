@@ -20,6 +20,25 @@
     });
   }
 
+  // Menú del mòbil: els submenús van plegats i es despleguen amb la fletxa de cada apartat
+  Array.prototype.forEach.call(document.querySelectorAll('.menu__toggle'), function (t) {
+    t.addEventListener('click', function () {
+      var li = t.closest('.menu__item');
+      var open = li.classList.toggle('is-open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  // En tancar el menú principal, els submenús tornen a quedar plegats
+  if (bar && btn) {
+    btn.addEventListener('click', function () {
+      if (bar.classList.contains('is-open')) return;
+      Array.prototype.forEach.call(document.querySelectorAll('.menu__item.is-open'), function (li) {
+        li.classList.remove('is-open');
+        var t = li.querySelector('.menu__toggle'); if (t) t.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
   // Els blocs apareixen suaument quan arriben a la pantalla (amb «reduir moviment», ja hi són)
   var els = document.querySelectorAll('.reveal');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

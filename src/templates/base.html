@@ -65,7 +65,8 @@
           <li class="menu__item{% if n.children %} has-sub{% endif %}">
             <a href="{{ n.href|u }}"{% if active %} aria-current="page"{% endif %}>{{ n.title }}{% if n.children %}{{ icon('caret', 'menu__caret') }}{% endif %}</a>
             {% if n.children %}
-            <ul class="menu__sub">
+            <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="submenu-{{ loop.index }}" aria-label="{{ L.submenu_aria }} {{ n.title }}">{{ icon('caret') }}</button>
+            <ul class="menu__sub" id="submenu-{{ loop.index }}">
               {% for c in n.children %}<li><a href="{{ c.href|u }}"{% if c.href == here %} aria-current="page"{% endif %}>{{ c.title }}</a></li>{% endfor %}
             </ul>
             {% endif %}

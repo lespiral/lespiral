@@ -393,6 +393,32 @@ for c in contes_ca:
     c["wa_msg"] = c["wa_msg"].strip()
 
 
+# ---------------------------------------------------------------- pàgines d'aterratge «Fer una pausa» (anuncis d'Instagram, 23/12/2026)
+# data/pausa/ca.json: /ca/mindfulness-en-catala/ («noindex, follow», fora del menú, del peu i de tots els mapes; no passa per ca_pages ni té pestanya).
+# data/pausa/es.json: /meditacion-guiada-hacer-una-pausa/ (indexable, canònic a ella mateixa; només al mapa apart sitemap-atencion-plena-40-dias.xml).
+# Sense hreflang entre les dues; cap enllaç des de la resta del web (es comprova més avall).
+pausa_pages = []
+for _l in ("es", "ca"):
+    _f = DATA / "pausa" / f"{_l}.json"
+    if _f.exists():
+        _p = load_json(_f)
+        _p["_file"] = _f.relative_to(ROOT).as_posix()
+        for k in ("path", "title", "description", "og_title", "og_description", "og_image", "og_image_alt", "html", "header"):
+            if not _p.get(k):
+                errors.append(f"{_p['_file']}: falta «{k}»")
+        if _p.get("html", "").count("<h1") != 1:
+            errors.append(f"{_p['_file']}: ha de tenir un sol H1")
+        if _p.get("path") in paths or _p.get("path") in _sess_paths:
+            errors.append(f"{_p['_file']}: l'adreça {_p.get('path')!r} coincideix amb una altra pàgina")
+        if _l == "es" and (re.search(r'href="/ca/', _p.get("html", "")) or _p.get("robots")):
+            errors.append(f"{_p['_file']}: la pàgina en castellà ha de ser indexable i no enllaçar /ca/")
+        if _l == "ca" and _p.get("robots") != "noindex, follow":
+            errors.append(f"{_p['_file']}: la pàgina en català ha de portar «noindex, follow»")
+        _p["lang"] = _l
+        pausa_pages.append(_p)
+pausa_es = [p for p in pausa_pages if p["lang"] == "es"]
+
+
 # Comprovacions: les adreces internes de les dades porten a una pàgina que existeix
 def internal_targets():
     out = set()
@@ -800,6 +826,15 @@ for c in contes_ca:
                  og_image=c["og_image"], ld=None, robots_meta=CA_ROBOTS, chrome=CA_CHROME)
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
+# Pàgines d'aterratge «Fer una pausa» (pausa.html): ES indexable (mapa apart), CA «noindex, follow». Sense pestanya d'idioma ni hreflang.
+for pg in pausa_pages:
+    if not want(pg["path"]):
+        continue
+    ca = pg["lang"] == "ca"
+    out = render("pausa.html", pg["path"], page=pg, lang=pg["lang"], page_title=pg["title"], description=pg["description"], og_type="article",
+                 og_image=pg["og_image"], ld=None, **({"robots_meta": CA_ROBOTS, "chrome": CA_CHROME} if ca else {}))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara
 arch = site["archives"]
 groups = [("category/" + arch["category"]["slug"], arch["category"]["name"], [a for a in articles if arch["category"]["slug"] in a.get("categories", [])], None)]
@@ -903,6 +938,7 @@ if ONLY is None and sessions_es:
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"\t<url>\n\t\t<loc>{escape(canonical(s['path']))}</loc>\n\t\t<lastmod>{_today}</lastmod>\n\t</url>\n"
                  for s in sorted(sessions_es, key=lambda s: s["n"]))
+        + "".join(f"\t<url>\n\t\t<loc>{escape(canonical(p['path']))}</loc>\n\t\t<lastmod>{p.get('modified') or _today}</lastmod>\n\t</url>\n" for p in pausa_es)
         + "</urlset>\n", encoding="utf-8")
 
 (OUT / "assets").mkdir(exist_ok=True)

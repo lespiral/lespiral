@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{# Pàgines d'aterratge «Fer una pausa» (anuncis d'Instagram): data/pausa/ca.json (català, «noindex, follow», fora del menú, del peu i de qualsevol mapa)
+   i data/pausa/es.json (castellà, indexable; només al mapa apart sitemap-atencion-plena-40-dias.xml). Sense hreflang ni pestanya ES | CA.
+   El cos (page.html) és el text del pla v4 (23-12-2026) amb els components de la sessió 1 i del conte 1. Estils dins «.sess» (src/site.css), classes «s-…».
+   Capçalera mínima: logo i botó cap a la inscripció (#curs). Sense enllaços des de la resta del web. #}
+{% set minimal_header = true %}
+{% block content %}
+<div class="sess pausa">
+{{ page.html|fix }}
+</div>
+<script>
+/* Reproductors (meditació i conte): només reprodueixen des d'aquesta pàgina, sense botó de descàrrega ni dades de seguiment */
+(function(){
+  function fmt(s){ if(!isFinite(s)||s<0) return '--:--'; var m=Math.floor(s/60), x=Math.floor(s%60); return m+':'+(x<10?'0':'')+x; }
+  var rates=[1,1.25,0.85];
+  Array.prototype.forEach.call(document.querySelectorAll('[data-player]'), function(box){
+    var a=box.querySelector('audio'), q=function(s){return box.querySelector(s);};
+    var play=q('[data-act=play]'), back=q('[data-act=back]'), fwd=q('[data-act=fwd]'), spd=q('[data-act=speed]');
+    var seek=q('[data-el=seek]'), cur=q('[data-el=cur]'), dur=q('[data-el=dur]'), msg=q('[data-el=msg]');
+    var ri=0, dragging=false, lp=box.dataset.lPlay, lpa=box.dataset.lPause, word=box.dataset.speed;
+    function paint(){
+      var d=a.duration, t=a.currentTime;
+      cur.textContent=fmt(t);
+      if(isFinite(d)&&d>0){ dur.textContent=fmt(Math.round(d)); if(!dragging) seek.value=Math.round(t/d*1000); }
+      seek.style.setProperty('--p',(seek.value/10)+'%');
+    }
+    function off(t){ box.classList.add('is-off'); box.classList.remove('is-playing'); msg.textContent=t; play.setAttribute('aria-disabled','true'); }
+    a.addEventListener('loadedmetadata',paint);
+    a.addEventListener('timeupdate',paint);
+    a.addEventListener('play',function(){ box.classList.add('is-playing'); play.setAttribute('aria-label',lpa); });
+    a.addEventListener('pause',function(){ box.classList.remove('is-playing'); play.setAttribute('aria-label',lp); });
+    a.addEventListener('ended',function(){ box.classList.remove('is-playing'); a.currentTime=0; paint(); msg.textContent=box.dataset.end; });
+    a.addEventListener('error',function(){ off(box.dataset.fail); });
+    play.addEventListener('click',function(){
+      msg.textContent='';
+      if(a.paused){
+        /* només sona un àudio alhora */
+        Array.prototype.forEach.call(document.querySelectorAll('[data-player] audio'), function(o){ if(o!==a) o.pause(); });
+        var p=a.play(); if(p&&p.catch) p.catch(function(){ off(box.dataset.fail); });
+      } else a.pause();
+    });
+    back.addEventListener('click',function(){ a.currentTime=Math.max(0,a.currentTime-15); });
+    fwd.addEventListener('click',function(){ if(isFinite(a.duration)) a.currentTime=Math.min(a.duration,a.currentTime+15); });
+    seek.addEventListener('input',function(){ dragging=true; if(isFinite(a.duration)) a.currentTime=seek.value/1000*a.duration; seek.style.setProperty('--p',(seek.value/10)+'%'); cur.textContent=fmt(a.currentTime); });
+    seek.addEventListener('change',function(){ dragging=false; });
+    spd.addEventListener('click',function(){ ri=(ri+1)%rates.length; a.playbackRate=rates[ri]; spd.textContent=word+' '+String(rates[ri]).replace('.',',')+'×'; });
+    box.addEventListener('contextmenu',function(e){ e.preventDefault(); });
+  });
+})();
+</script>
+{% endblock %}

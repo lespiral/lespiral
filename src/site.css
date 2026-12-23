@@ -1726,3 +1726,93 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 
 /* Sessions en català: la part en cursiva del títol (H1) sempre a la línia de sota (23/12/2026). Només català; el castellà no canvia. */
 html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em}
+
+/* ===== Pàgines d'aterratge «Fer una pausa» (pausa.html): reproductor, secció de la Hara, grup de gener. Tot dins «.sess», classes «s-…». ===== */
+.sess.pausa .s-btn--primary{background:var(--c700);color:#fff}
+.sess.pausa .s-btn--primary:hover{background:var(--c800);color:#fff;transform:translateY(-1px);box-shadow:var(--shadow-hover)}
+.sess.pausa .s-band--player{padding-top:56px;padding-bottom:56px}
+.sess.pausa .s-player{max-width:760px;margin:0 auto;background:var(--paper);border:1px solid var(--c200);border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow:hidden;color:var(--text,var(--ink))}
+.sess.pausa .s-player__head{display:flex;align-items:center;gap:16px;padding:22px 26px;background:linear-gradient(160deg,var(--c700),var(--c800));color:#fff}
+.sess.pausa .s-player__ico{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.16)}
+.sess.pausa .s-player__ico svg{width:26px;height:26px}
+.sess.pausa .s-player__head h2,.sess.pausa .s-player__head h3{color:#fff;font-size:clamp(22px,2.6vw,28px)}
+.sess.pausa .s-player__head p{font-size:15px;color:var(--c100);margin-top:2px}
+.sess.pausa .s-player__body{padding:30px 26px 26px}
+.sess.pausa .s-pl-ctrl{display:flex;align-items:center;justify-content:center;gap:22px}
+.sess.pausa .s-pl-play{width:76px;height:76px;border-radius:50%;border:0;background:var(--c700);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 22px rgba(31,90,166,.35);transition:transform .15s ease,background .15s ease}
+.sess.pausa .s-pl-play:hover{background:var(--c800);transform:scale(1.04)}
+.sess.pausa .s-pl-play svg{width:32px;height:32px}
+.sess.pausa .s-pl-play .i-pause{display:none}
+.sess.pausa .s-player.is-playing .s-pl-play .i-play{display:none}
+.sess.pausa .s-player.is-playing .s-pl-play .i-pause{display:block}
+.sess.pausa .s-pl-skip{width:52px;height:52px;border-radius:50%;border:1px solid var(--c300);background:#fff;color:var(--c700);font:600 14px/1 var(--sans);cursor:pointer;display:grid;place-items:center;transition:background .15s ease}
+.sess.pausa .s-pl-skip:hover{background:var(--c50)}
+.sess.pausa .s-pl-bar{display:flex;align-items:center;gap:14px;margin-top:26px}
+.sess.pausa .s-pl-time{flex:none;min-width:46px;font:500 14.5px/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.sess.pausa .s-pl-time--r{text-align:right}
+.sess.pausa .s-pl-seek{flex:1;min-width:0;-webkit-appearance:none;appearance:none;height:8px;border-radius:8px;background:linear-gradient(to right,var(--c600) var(--p,0%),var(--c100) var(--p,0%));outline-offset:6px;cursor:pointer;margin:0}
+.sess.pausa .s-pl-seek::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--c700);box-shadow:0 1px 4px rgba(16,42,79,.3)}
+.sess.pausa .s-pl-seek::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--c700)}
+.sess.pausa .s-pl-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+.sess.pausa .s-pl-speed{border:1px solid var(--c300);background:#fff;color:var(--c700);border-radius:999px;padding:9px 16px;min-height:40px;font:600 14px/1 var(--sans);cursor:pointer}
+.sess.pausa .s-pl-speed:hover{background:var(--c50)}
+.sess.pausa .s-pl-wave{display:flex;align-items:flex-end;gap:4px;height:26px}
+.sess.pausa .s-pl-wave i{display:block;width:4px;height:6px;border-radius:3px;background:var(--c300)}
+.sess.pausa .s-player.is-playing .s-pl-wave i{background:var(--c500);animation:s-wave 1s ease-in-out infinite}
+.sess.pausa .s-pl-wave i:nth-child(2){animation-delay:.15s}.sess.pausa .s-pl-wave i:nth-child(3){animation-delay:.3s}.sess.pausa .s-pl-wave i:nth-child(4){animation-delay:.45s}.sess.pausa .s-pl-wave i:nth-child(5){animation-delay:.6s}
+@keyframes s-wave{0%,100%{height:6px}50%{height:24px}}
+.sess.pausa .s-pl-msg{margin-top:14px;min-height:1.4em;font-size:15px;color:var(--muted);text-align:center}
+.sess.pausa .s-player.is-off .s-pl-ctrl,.sess.pausa .s-player.is-off .s-pl-bar,.sess.pausa .s-player.is-off .s-pl-foot{opacity:.45;pointer-events:none}
+.sess.pausa .s-player__tip{padding:16px 26px;background:var(--c50);border-top:1px solid var(--c100);font-size:15px;color:var(--muted);text-align:center}
+/* Secció de la Hara: imatge de fons (decorativa) amb capa blau fosc; la Hara és al 68% horitzontal i no es talla al mòbil */
+.sess.pausa .s-hara{position:relative;overflow:hidden;color:var(--c100);padding:80px 0;background:#0c2040;isolation:isolate}
+.sess.pausa .s-hara__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;z-index:-2}
+.sess.pausa .s-hara::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,32,64,.80) 0%,rgba(12,32,64,.78) 45%,rgba(12,32,64,.55) 78%,rgba(12,32,64,.62) 100%)}
+.sess.pausa .s-hara__in{position:relative}
+.sess.pausa .s-hara__top{max-width:600px;margin:0}
+.sess.pausa .s-hara__head{margin:0 0 28px}
+.sess.pausa .s-hara__head>*+*{margin-top:12px}
+.sess.pausa .s-hara .s-kicker{color:var(--c300)}
+.sess.pausa .s-hara h2{color:#fff;text-wrap:balance;font-size:clamp(28px,3.6vw,40px)}
+.sess.pausa .s-hara__intro{font-size:18px;color:var(--c100)}
+.sess.pausa .s-hara__intro strong{color:#fff}
+.sess.pausa .s-hara__grid{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start;max-width:1000px;margin:40px 0 0}
+.sess.pausa .s-hara__box{background:rgba(12,32,64,.62);border:1px solid rgba(198,218,242,.28);border-radius:var(--radius-lg);padding:28px 30px;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.sess.pausa .s-hara__box>*+*{margin-top:14px}
+.sess.pausa .s-hara__box strong{color:#fff}
+.sess.pausa .s-hara .s-diary .s-kicker{color:var(--c700)}
+/* Grup de gener */
+.sess.pausa .s-grup{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.sess.pausa .s-grup__main>*+*{margin-top:14px}
+.sess.pausa .s-grup h2{font-size:clamp(26px,3.2vw,36px);text-wrap:balance}
+.sess.pausa .s-grup__act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px!important}
+.sess.pausa .s-courses{list-style:none;margin:0;padding:26px;counter-reset:sc;display:grid;gap:16px;background:#fff;border:1px solid var(--c100);border-radius:14px;box-shadow:14px 14px 0 var(--c100)}
+.sess.pausa .s-courses li{position:relative;padding-left:48px;counter-increment:sc;display:grid;gap:3px}
+.sess.pausa .s-courses li::before{content:counter(sc);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;background:var(--c100);color:var(--c800);display:grid;place-items:center;font:600 15px/1 var(--sans)}
+.sess.pausa .s-courses__t{font:500 17px/1.35 var(--serif);color:var(--ink)}
+.sess.pausa .s-courses__d{font:500 14px/1.4 var(--sans);color:var(--muted)}
+.sess.pausa #curs{scroll-margin-top:84px}
+@media (max-width:900px){
+  .sess.pausa .s-hara__grid,.sess.pausa .s-grup{grid-template-columns:1fr;gap:28px}
+  /* mòbil i tauleta: la imatge és una franja a dalt (la Hara sencera, al 68% horitzontal) que es fon amb el blau fosc; el text va a sota */
+  .sess.pausa .s-hara{padding-top:340px}
+  .sess.pausa .s-hara__bg{bottom:auto;height:400px;object-position:68% 50%}
+  .sess.pausa .s-hara::before{bottom:auto;height:400px;background:linear-gradient(180deg,rgba(12,32,64,.55) 0%,rgba(12,32,64,.55) 40%,#0c2040 100%)}
+  .sess.pausa .s-hara__top{max-width:none}
+  .sess.pausa .s-hara__head{text-align:center}
+  .sess.pausa .s-hara__grid{margin-top:28px}
+}
+@media (max-width:560px){
+  .sess.pausa .s-hara{padding-bottom:56px}
+  .sess.pausa .s-hara__box{padding:22px 20px}
+  .sess.pausa .s-player__head{padding:18px}
+  .sess.pausa .s-player__body{padding:26px 18px 22px}
+  .sess.pausa .s-player__tip{padding:14px 18px}
+  .sess.pausa .s-pl-ctrl{gap:16px}
+  .sess.pausa .s-pl-bar{gap:10px}
+  .sess.pausa .s-courses{padding:22px 20px;box-shadow:8px 8px 0 var(--c100)}
+  .sess.pausa .s-grup__act .s-btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.sess.pausa .s-pl-wave i{animation:none!important}.sess.pausa .s-pl-play{transition:none}}
+/* Capçalera mínima sense pestanya d'idioma (pàgines «Fer una pausa»): al mòbil el subtítol del logo es retalla amb «…» abans de tocar el botó */
+@media (max-width:520px){.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand{flex:1 1 auto;min-width:0}.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand__text{min-width:0;overflow:hidden}.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand__sub{overflow:hidden;text-overflow:ellipsis}}

@@ -99,7 +99,8 @@
           },
           {
                 "title": "L'Espiral d'Osona",
-                "map": "Ronda de Francesc Camprodon 25, 08500 Vic",
+                "text": "Ronda de Francesc Camprodon, 25, 08500 Vic",
+                "map": "L'Espiral d'Osona - Centre de Psicoteràpia",
                 "zoom": 16,
                 "more": "https://www.google.com/maps/place/L%27Espiral+d%27Osona+-+Centre+de+Psicoter%C3%A0pia/@41.3300846,0.8747551,9z/data=!4m12!1m2!2m1!1sL%27Espiral+d%27Osona+Vic!3m8!1s0x12a49fad23c421f3:0x8914ded22a71c37b!8m2!3d41.3300846!4d2.0942375!9m1!1b1!15sChVMJ0VzcGlyYWwgZCdPc29uYSBWaWNaFyIVbCBlc3BpcmFsIGQgb3NvbmEgdmljkgEMcHN5Y2hvbG9naXN04AEA!16s%2Fg%2F11f6nqlkhd",
                 "reviews": [

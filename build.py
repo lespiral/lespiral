@@ -832,7 +832,7 @@ for pg in pausa_pages:
         continue
     ca = pg["lang"] == "ca"
     out = render("pausa.html", pg["path"], page=pg, lang=pg["lang"], page_title=pg["title"], description=pg["description"], og_type="article",
-                 og_image=pg["og_image"], ld=None, **({"robots_meta": CA_ROBOTS, "chrome": CA_CHROME} if ca else {}))
+                 og_desc=pg.get("og_description"), og_image=pg["og_image"], ld=None, **({"robots_meta": CA_ROBOTS, "chrome": CA_CHROME} if ca else {}))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara

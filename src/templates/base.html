@@ -13,7 +13,8 @@
   <meta property="og:locale" content="{{ 'ca_ES' if lang == 'ca' else site.locale }}">
   <meta property="og:type" content="{{ og_type or 'article' }}">
   <meta property="og:title" content="{{ (page and page.og_title) or (article and article.og_title) or page_title }}">
-  {% if description %}<meta property="og:description" content="{{ description }}">{% endif %}
+  {% set ogd = og_desc or description %}
+  {% if ogd %}<meta property="og:description" content="{{ ogd }}">{% endif %}
   {% if canonical %}<meta property="og:url" content="{{ canonical }}">{% endif %}
   <meta property="og:site_name" content="{{ site.name }}">
   {% if og_image %}<meta property="og:image" content="{{ site.site_url.rstrip('/') ~ og_image }}">{% endif %}
@@ -22,7 +23,7 @@
   {% if og_image and page and page.og_image_alt %}<meta property="og:image:alt" content="{{ page.og_image_alt }}">{% endif %}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ (page and page.og_title) or (article and article.og_title) or page_title }}">
-  {% if description %}<meta name="twitter:description" content="{{ description }}">{% endif %}
+  {% if ogd %}<meta name="twitter:description" content="{{ ogd }}">{% endif %}
   {% if og_image %}<meta name="twitter:image" content="{{ site.site_url.rstrip('/') ~ og_image }}">{% endif %}
   {# Etiquetes de geolocalització (abans, del plugin de l'agència), amb el punt de la fitxa de Google (decisió 13) #}
   <meta name="geo.region" content="{{ site.geo.region }}">

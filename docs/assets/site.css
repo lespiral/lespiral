@@ -1796,6 +1796,11 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 .sess.pausa .s-quick{background:#fff;border-bottom:1px solid var(--c100);padding:26px 0}
 .sess.pausa .s-quick__in{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 28px;text-align:center}
 .sess.pausa .s-quick p{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink);text-wrap:balance}
+/* Compartir per WhatsApp: just sota el reproductor (només pregunta i botó) i després del conte de Hara (amb etiqueta); reutilitza .s-btn--wa i .s-share */
+.sess.pausa .s-sharemini{max-width:760px;margin:26px auto 0;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px 24px;text-align:center}
+.sess.pausa .s-sharemini p{margin:0;font:500 19px/1.4 var(--serif);color:var(--ink);text-wrap:balance}
+.sess.pausa .s-share p.s-kicker{margin:0 0 8px;color:var(--c700)}
+.sess.pausa .s-share h2{text-wrap:balance}
 @media (max-width:900px){
   .sess.pausa .s-hara__grid,.sess.pausa .s-grup{grid-template-columns:1fr;gap:28px}
   /* mòbil i tauleta: la imatge és una franja a dalt (la Hara sencera, al 68% horitzontal) que es fon amb el blau fosc; el text va a sota */
@@ -1819,6 +1824,8 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
   .sess.pausa .s-quick{padding:22px 0}
   .sess.pausa .s-quick__in{flex-direction:column;gap:16px}
   .sess.pausa .s-quick .s-btn{width:100%}
+  .sess.pausa .s-sharemini{flex-direction:column;gap:14px;margin-top:22px}
+  .sess.pausa .s-sharemini .s-btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){.sess.pausa .s-pl-wave i{animation:none!important}.sess.pausa .s-pl-play{transition:none}}
 /* Capçalera mínima sense pestanya d'idioma (pàgines «Fer una pausa»): al mòbil el subtítol del logo es retalla amb «…» abans de tocar el botó */

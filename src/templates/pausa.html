@@ -25,7 +25,9 @@
       seek.style.setProperty('--p',(seek.value/10)+'%');
     }
     function off(t){ box.classList.add('is-off'); box.classList.remove('is-playing'); msg.textContent=t; play.setAttribute('aria-disabled','true'); }
-    a.addEventListener('loadedmetadata',paint);
+{% if 'data-pending' in page.html %}    /* àudio encara no disponible (data-pending): el reproductor es queda desactivat, sense cap reproducció */
+    if(box.dataset.pending){ off(box.dataset.pending); return; }
+{% endif %}    a.addEventListener('loadedmetadata',paint);
     a.addEventListener('timeupdate',paint);
     a.addEventListener('play',function(){ box.classList.add('is-playing'); play.setAttribute('aria-label',lpa); });
     a.addEventListener('pause',function(){ box.classList.remove('is-playing'); play.setAttribute('aria-label',lp); });

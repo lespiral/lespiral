@@ -1766,7 +1766,7 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 .sess.pausa .s-player__tip{padding:16px 26px;background:var(--c50);border-top:1px solid var(--c100);font-size:15px;color:var(--muted);text-align:center}
 /* Secció de la Hara: imatge de fons (decorativa) amb capa blau fosc; la Hara és al 68% horitzontal i no es talla al mòbil */
 .sess.pausa .s-hara{position:relative;overflow:hidden;color:var(--c100);padding:80px 0;background:#0c2040;isolation:isolate}
-.sess.pausa .s-hara__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;z-index:-2}
+.sess.pausa .s-hara__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--hxd,68%) 50%;z-index:-2}
 .sess.pausa .s-hara::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,32,64,.80) 0%,rgba(12,32,64,.78) 45%,rgba(12,32,64,.55) 78%,rgba(12,32,64,.62) 100%)}
 .sess.pausa .s-hara__in{position:relative}
 .sess.pausa .s-hara__top{max-width:600px;margin:0}
@@ -1805,7 +1805,7 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
   .sess.pausa .s-hara__grid,.sess.pausa .s-grup{grid-template-columns:1fr;gap:28px}
   /* mòbil i tauleta: la imatge és una franja a dalt (la Hara sencera, al 68% horitzontal) que es fon amb el blau fosc; el text va a sota */
   .sess.pausa .s-hara{padding-top:340px}
-  .sess.pausa .s-hara__bg{bottom:auto;height:400px;object-position:68% 50%}
+  .sess.pausa .s-hara__bg{bottom:auto;height:400px;object-position:var(--hx,68%) 50%}
   .sess.pausa .s-hara::before{bottom:auto;height:400px;background:linear-gradient(180deg,rgba(12,32,64,.55) 0%,rgba(12,32,64,.55) 40%,#0c2040 100%)}
   .sess.pausa .s-hara__top{max-width:none}
   .sess.pausa .s-hara__head{text-align:center}

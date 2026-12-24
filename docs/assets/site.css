@@ -1830,3 +1830,20 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 @media (prefers-reduced-motion:reduce){.sess.pausa .s-pl-wave i{animation:none!important}.sess.pausa .s-pl-play{transition:none}}
 /* Capçalera mínima sense pestanya d'idioma (pàgines «Fer una pausa»): al mòbil el subtítol del logo es retalla amb «…» abans de tocar el botó */
 @media (max-width:520px){.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand{flex:1 1 auto;min-width:0}.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand__text{min-width:0;overflow:hidden}.topbar__in:has(.topbar__min):not(:has(.langtab)) .brand__sub{overflow:hidden;text-overflow:ellipsis}}
+
+/* Bloc d'acompanyament al final de les landings «Fer una pausa» (com «Si vols acompanyament, som a Vic» d'espiralosona.com) */
+.sess.pausa .s-help{border-top:1px solid var(--c100)}
+.sess.pausa .s-help .s-band__head{margin-bottom:30px}
+.sess.pausa .s-links{list-style:none;margin:0 auto;padding:0;max-width:640px;display:grid;gap:14px}
+.sess.pausa .s-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:1px solid var(--c200);border-radius:var(--radius-lg);padding:18px 22px;font:600 16.5px/1.35 var(--sans);color:var(--c800);text-decoration:none;transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease}
+.sess.pausa .s-links a svg{flex:none;color:var(--c500)}
+.sess.pausa .s-links a:hover{border-color:var(--c400);color:var(--c900);transform:translateY(-1px);box-shadow:var(--shadow-hover)}
+.sess.pausa .s-help__act{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:34px 0 0}
+.sess.pausa .s-help__addr{margin:24px auto 0;max-width:640px;text-align:center;font-size:15.5px;line-height:1.6;color:var(--muted)}
+.sess.pausa .s-help__addr a{color:var(--c700);text-decoration:underline}
+@media (max-width:560px){
+  .sess.pausa .s-help__act{flex-direction:column}
+  .sess.pausa .s-help__act .s-btn{width:100%}
+  .sess.pausa .s-links a{padding:16px 18px}
+}
+@media (prefers-reduced-motion:reduce){ .sess.pausa .s-links a{transition:none} }

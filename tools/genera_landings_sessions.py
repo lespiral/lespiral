@@ -57,6 +57,10 @@ LANG = {
         "pq0": "Coneixes algú a qui li aniria bé fer una pausa?", "hara0": "Un conte de Hara · Setmana 1", "haran": "Un conte de Hara · Setmana {n}",
         "curs0": "Aquesta pausa és la primera sessió d'un curs gratuït", "cursn": "Aquesta pràctica és la sessió {n} d'un curs gratuït",
         "cuento_box": "Al conte, escoltaràs que",
+        # missatge del botó de WhatsApp: el del dia 1 i el de cada dia (mateix to, només canvia el tema)
+        "wa0": "T'envio això: una meditació curta i un conte per fer una pausa.",
+        "wan": {2: "per deixar anar la tensió", 3: "per tornar als sentits", 4: "per tractar-te amb amabilitat", 5: "per ancorar-te en la respiració"},
+        "wafmt": "T'envio això: una meditació curta i un conte {t}.",
     },
     "es": {
         "base": "data/pausa/es.json", "sessions": "data/sessions/es/sesion-{:02d}.json", "out": "data/pausa/es-sessio-{}.json",
@@ -74,12 +78,15 @@ LANG = {
         "pq0": "¿Conoces a alguien a quien le iría bien hacer una pausa?", "hara0": "Un cuento de Hara · Semana 1", "haran": "Un cuento de Hara · Semana {n}",
         "curs0": "Esta pausa es la primera sesión de un curso gratuito", "cursn": "Esta práctica es la sesión {n} de un curso gratuito",
         "cuento_box": "En el cuento, escucharás que",
+        "wa0": "Te envío esto: una meditación corta y un cuento (en catalán) para hacer una pausa.",
+        "wan": {2: "para soltar la tensión", 3: "para volver a los sentidos", 4: "para tratarte con amabilidad", 5: "para anclarte en la respiración"},
+        "wafmt": "Te envío esto: una meditación corta y un cuento (en catalán) {t}.",
         # títol, descripció i og del castellà (indexable): PROPOSTA (Per confirmar)
         "meta": {
-            2: ("Meditación guiada de 12 minutos para soltar la tensión", "soltar la tensión", "los dos vasos de agua", "Aprende a soltar la tensión", "og-landing-sesion-2-relajacion-consciente-es.jpg"),
-            3: ("Meditación guiada de 11 minutos para volver a los sentidos", "volver a los sentidos y llegar al presente", "el puente hacia el aquí y el ahora", "Aprende a volver a los sentidos", "og-landing-sesion-3-volver-a-los-sentidos-es.jpg"),
-            4: ("Meditación guiada de 14 minutos para tratarte con amabilidad", "tratarte con amabilidad", "el niño que aprende a caminar", "Aprende a tratarte con amabilidad", "og-landing-sesion-4-una-actitud-amable-es.jpg"),
-            5: ("Meditación guiada de 10 minutos para anclarte en la respiración", "anclarte en la respiración", "el barco y el ancla", "Aprende a anclarte en la respiración", "og-landing-sesion-5-atencion-a-la-respiracion-es.jpg"),
+            2: ("Meditación guiada de 12 minutos para soltar la tensión", "soltar la tensión", "la metáfora de los dos vasos de agua", "Aprende a soltar la tensión", "og-landing-sesion-2-relajacion-consciente-es.jpg"),
+            3: ("Meditación guiada de 11 minutos para volver a los sentidos", "volver a los sentidos y llegar al presente", "la metáfora del puente hacia el aquí y el ahora", "Aprende a volver a los sentidos", "og-landing-sesion-3-volver-a-los-sentidos-es.jpg"),
+            4: ("Meditación guiada de 14 minutos para tratarte con amabilidad", "tratarte con amabilidad", "la metáfora del niño que aprende a caminar", "Aprende a tratarte con amabilidad", "og-landing-sesion-4-una-actitud-amable-es.jpg"),
+            5: ("Meditación guiada de 10 minutos para anclarte en la respiración", "anclarte en la respiración", "la metáfora del barco y el ancla", "Aprende a anclarte en la respiración", "og-landing-sesion-5-atencion-a-la-respiracion-es.jpg"),
         },
     },
 }
@@ -211,6 +218,9 @@ def genera(n, lang):
     preg = re.search(r'<h2 id="compartir">(.*?)</h2>', sh, re.S).group(1)
     h = un(h, re.escape(T["pq0"]), preg, count=2)
     h = un(h, re.escape(quote(url1, safe="")), quote(url, safe=""), flags=0, count=2)
+    wa_old, wa_new = quote(T["wa0"], safe=""), quote(T["wafmt"].format(t=T["wan"][n]), safe="")
+    assert h.count(wa_old) == 2, ("missatge de WhatsApp del dia 1 no trobat 2 vegades", h.count(wa_old))
+    h = h.replace(wa_old, wa_new)
 
     # 4. «El punt de partida», metàfora i «El que es practica avui» de la sessió
     h = un(h, r'<section class="s-band" aria-labelledby="per-que">.*?</section>',
@@ -261,7 +271,7 @@ def genera(n, lang):
         assert f"{mins} minutos" in tit, (tit, mins)
         d.update({
             "title": f"{tit} · L'Espiral",
-            "description": f"Meditación guiada en catalán para {per}: audio de {mins} minutos, la metáfora de {meta} y un cuento de Hara.",
+            "description": f"Meditación guiada en catalán para {per}: audio de {mins} minutos, {meta} y un cuento de Hara.",
             "og_title": og_t, "og_image": f"/assets/img/{og_f}",
             "og_image_alt": base["og_image_alt"].replace("Aprende a hacer una pausa", og_t),
         })

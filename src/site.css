@@ -1847,3 +1847,44 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
   .sess.pausa .s-links a{padding:16px 18px}
 }
 @media (prefers-reduced-motion:reduce){ .sess.pausa .s-links a{transition:none} }
+
+/* Navegació entre les 5 landings de pràctiques (25/12/2026): bloc «Després de la meditació» sota el reproductor, tira dels 5 dies i línia «Dia anterior / Dia següent» abans de «Si vols continuar». */
+.sess.pausa .s-nav{padding:60px 0 64px;text-align:center}
+.sess.pausa .s-nav__in{max-width:720px;margin:0 auto}
+.sess.pausa .s-nav .s-kicker{margin:0 0 10px}
+.sess.pausa .s-nav h2{font-size:clamp(24px,3vw,32px);line-height:1.22;text-wrap:balance;margin:0 0 20px}
+.sess.pausa .s-nav__txt p{font-size:17.5px;line-height:1.6;color:var(--text);text-wrap:pretty}
+.sess.pausa .s-nav__txt p+p{margin-top:10px}
+.sess.pausa .s-days{list-style:none;margin:34px auto 0;padding:0;display:flex;justify-content:center;gap:10px 14px}
+.sess.pausa .s-days li{flex:1 1 0;min-width:0;max-width:132px}
+.sess.pausa .s-days__i{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 4px;text-decoration:none;color:var(--c800);border-radius:var(--radius)}
+.sess.pausa .s-days__n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:600 17px/1 var(--sans);background:#fff;border:1.5px solid var(--c300);color:var(--c800);transition:background .15s ease,border-color .15s ease,color .15s ease}
+.sess.pausa .s-days__t{font:500 14.5px/1.3 var(--sans);text-wrap:balance}
+.sess.pausa a.s-days__i:hover .s-days__n{background:var(--c100);border-color:var(--c500)}
+.sess.pausa a.s-days__i:hover .s-days__t{text-decoration:underline;text-underline-offset:3px}
+.sess.pausa .s-days__i.is-now{color:var(--c700);font-weight:600}
+.sess.pausa .s-days__i.is-now .s-days__n{background:var(--c700);border-color:var(--c700);color:#fff}
+.sess.pausa .s-days__i.is-now .s-days__t{font-weight:600;color:var(--c700)}
+.sess.pausa .s-days__now{display:none}
+.sess.pausa .s-nav__act{margin:30px 0 0}
+.sess.pausa .s-nav__act .s-btn{max-width:100%;text-align:center}
+.sess.pausa .s-prevnext{border-top:1px solid var(--c100);border-bottom:1px solid var(--c100);background:#fff;padding:20px 0}
+.sess.pausa .s-prevnext__in{display:flex;align-items:center;justify-content:space-between;gap:10px 28px;flex-wrap:wrap}
+.sess.pausa .s-prevnext a{font:500 15.5px/1.4 var(--sans);color:var(--c700);text-decoration:none}
+.sess.pausa .s-prevnext a:hover{text-decoration:underline;text-underline-offset:3px;color:var(--c900)}
+.sess.pausa .s-prevnext__next{margin-left:auto;text-align:right}
+@media (max-width:640px){
+  .sess.pausa .s-nav{padding:46px 0 50px}
+  .sess.pausa .s-nav__txt p{font-size:16.5px}
+  .sess.pausa .s-days{gap:6px;margin-top:28px}
+  .sess.pausa .s-days li{flex:0 0 auto;max-width:none}
+  .sess.pausa .s-days__i{padding:4px}
+  .sess.pausa .s-days__n{width:46px;height:46px}
+  .sess.pausa .s-days__t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .sess.pausa .s-days__now{display:block;margin:12px 0 0;font:600 15px/1.35 var(--sans);color:var(--c700)}
+  .sess.pausa .s-nav__act .s-btn{width:100%}
+  .sess.pausa .s-prevnext__in{flex-direction:column;align-items:stretch;gap:12px}
+  .sess.pausa .s-prevnext a{display:block;padding:6px 0}
+  .sess.pausa .s-prevnext__next{margin-left:0;text-align:left}
+}
+@media (prefers-reduced-motion:reduce){.sess.pausa .s-days__n{transition:none}}

@@ -398,8 +398,11 @@ for c in contes_ca:
 # data/pausa/es.json: /meditacion-guiada-hacer-una-pausa/ (indexable, canònic a ella mateixa; només al mapa apart sitemap-atencion-plena-40-dias.xml).
 # Sense hreflang entre les dues; cap enllaç des de la resta del web (es comprova més avall).
 pausa_pages = []
-# + data/pausa/ca-sessio-N.json: les landings de les sessions 2 a 5 (català, «noindex, follow», mateixes regles que la de la sessió 1)
-for _l, _f in [("es", DATA / "pausa" / "es.json"), ("ca", DATA / "pausa" / "ca.json")] + [("ca", _x) for _x in sorted((DATA / "pausa").glob("ca-sessio-*.json"))]:
+# + data/pausa/ca-sessio-N.json: les landings dels dies 2 a 5 en català («noindex, follow», mateixes regles que la del dia 1)
+# + data/pausa/es-sessio-N.json: les dels dies 2 a 5 en castellà (indexables, al mateix mapa apart que la del dia 1). Les 5 d'un idioma només s'enllacen entre elles.
+for _l, _f in ([("es", DATA / "pausa" / "es.json"), ("ca", DATA / "pausa" / "ca.json")]
+               + [("es", _x) for _x in sorted((DATA / "pausa").glob("es-sessio-*.json"))]
+               + [("ca", _x) for _x in sorted((DATA / "pausa").glob("ca-sessio-*.json"))]):
     if _f.exists():
         _p = load_json(_f)
         _p["_file"] = _f.relative_to(ROOT).as_posix()

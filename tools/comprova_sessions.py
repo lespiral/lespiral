@@ -10,7 +10,7 @@ Comprova (decisió del 18/12/2026, document 12):
     cap enllaç a una altra sessió (només la pestanya ES | CA cap a la seva parella), botó de WhatsApp i de copiar.
  CA (/ca/atencio-plena-40-dies/sessio-N-…/): existeix, lang="ca", robots «noindex, nofollow», canònic a si mateixa, 1 H1, sense hreflang,
     cap enllaç a una altra sessió, el botó de cursos gratuïts porta a /atencio-plena-mindfulness/ (en castellà) o /ca/atencio-plena-mindfulness/ (en català), i la miniatura és la mateixa que en castellà.
- Globals: el mapa a part només té les 40 adreces en castellà (i la pàgina d'aterratge en castellà «Fer una pausa»); cap sessió (ES ni CA) surt a sitemap_index, page-sitemap, post-sitemap ni robots.txt;
+ Globals: el mapa a part només té les 40 adreces en castellà (i les 5 landings en castellà dels dies 1 a 5); cap sessió (ES ni CA) surt a sitemap_index, page-sitemap, post-sitemap ni robots.txt;
     robots.txt no bloqueja /ca/ ni les sessions; cap altra pàgina del web enllaça cap sessió (només en mode docs/).
 Surt amb codi 1 si alguna cosa falla.
 """
@@ -148,8 +148,11 @@ if st != 200:
 else:
     locs = re.findall(r"<loc>([^<]*)</loc>", sm)
     # + la pàgina d'aterratge en castellà «Fer una pausa» (23/12/2026): és indexable i només s'ofereix a Google per aquest mapa apart
-    if sorted(locs) != sorted([BASE + u for u in es_urls] + [BASE + "/meditacion-guiada-hacer-una-pausa/"]):
-        fail(f"mapa a part: ha de tenir exactament les 40 adreces en castellà i la pàgina d'aterratge /meditacion-guiada-hacer-una-pausa/ (en té {len(locs)})")
+    # + les 4 landings dels dies 2 a 5 (25/12/2026, adreces PER CONFIRMAR amb l'Aleix)
+    _land_es = ["/meditacion-guiada-hacer-una-pausa/", "/meditacion-guiada-relajacion-consciente/", "/meditacion-guiada-volver-a-los-sentidos/",
+                "/meditacion-guiada-una-actitud-amable/", "/meditacion-guiada-atencion-a-la-respiracion/"]
+    if sorted(locs) != sorted([BASE + u for u in es_urls] + [BASE + u for u in _land_es]):
+        fail(f"mapa a part: ha de tenir exactament les 40 adreces en castellà i les 5 landings en castellà (dia 1 a 5) (en té {len(locs)})")
     if any("/ca/" in l for l in locs):
         fail("mapa a part: hi ha adreces en català")
 # Cap altre mapa ni robots.txt

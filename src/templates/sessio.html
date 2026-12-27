@@ -3,8 +3,9 @@
    El contingut (page.html) és el text aprovat per l'Aleix, tal com va arribar: no es toca res. Els estils van dins «.sess» (src/site.css)
    perquè cap pàgina existent canviï. Sense enllaços des de la resta del web ni entre sessions; fora del mapa principal (build.py). #}
 {% block content %}
-<div class="sess">
+<div class="sess amb-camins">
 {{ page.html|fix }}
+{% include "bloc_camins.html" %}
 </div>
 <script>
 /* Botons de compartir: usen l'adreça real de la pàgina; sense dades de seguiment */

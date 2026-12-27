@@ -1600,48 +1600,49 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 .sess.cnt .s-pagehead__kicker--serie{display:flex;flex-direction:column;gap:6px;align-items:inherit;line-height:1.35}
 .sess.cnt .s-pagehead h1 em{display:block;font-size:.52em;line-height:1.2;margin-top:.4em;font-weight:400}
 .sess.cnt .s-pagehead__kicker--serie .s-serie__n{font-size:.82em;letter-spacing:.16em;opacity:.7}
-.sess.cnt .s-elara{background:#e9f1e2;padding:72px 0;border-top:1px solid #d3e3c8}
-.sess.cnt .s-elara__in{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}
-.sess.cnt .s-elara .s-kicker{color:#3f6b3a;margin:0 0 10px}
-.sess.cnt .s-elara h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 16px;color:#0e2f55}
-.sess.cnt .s-elara p{font-size:17.5px;line-height:1.6;margin:0 0 14px;color:#1b2b3c}
-.sess.cnt .s-elara__who{display:flex;align-items:center;gap:12px;margin:18px 0 20px;font-size:15px;color:#4a5866}
-.sess.cnt .s-elara__who img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #fff}
-.sess.cnt .s-elara__who strong{color:#1b2b3c;font-weight:600}
-.sess.cnt .s-elara__steps{background:#fff;border:1px solid #d3e3c8;border-radius:16px;padding:24px 24px 18px;list-style:none;margin:0}
-.sess.cnt .s-elara__steps h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#3f6b3a;margin:0 0 14px;font-family:var(--sans);font-weight:600}
-.sess.cnt .s-elara__steps ol{list-style:none;margin:0;padding:0;counter-reset:st}
-.sess.cnt .s-elara__steps li{counter-increment:st;display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #edf3e8;font-size:16.5px;color:#1b2b3c}
-.sess.cnt .s-elara__steps li:first-child{border-top:0}
-.sess.cnt .s-elara__steps li::before{content:counter(st);flex:0 0 30px;height:30px;border-radius:50%;background:#b8d4a6;color:#0e2f55;font-weight:600;display:grid;place-items:center;font-size:14px}
-.sess.cnt .s-elara__steps .s-src{font-size:13.5px;color:#4a5866;margin:12px 0 0}
-.sess.cnt .s-elara .s-btn--line{border-color:#3f6b3a;color:#2d5229}
+.sess.amb-camins .s-elara>.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.sess.cnt .s-elara,.sess.amb-camins .s-elara{background:#e9f1e2;padding:72px 0;border-top:1px solid #d3e3c8}
+.sess.cnt .s-elara__in,.sess.amb-camins .s-elara__in{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}
+.sess.cnt .s-elara .s-kicker,.sess.amb-camins .s-elara .s-kicker{color:#3f6b3a;margin:0 0 10px}
+.sess.cnt .s-elara h2,.sess.amb-camins .s-elara h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 16px;color:#0e2f55}
+.sess.cnt .s-elara p,.sess.amb-camins .s-elara p{font-size:17.5px;line-height:1.6;margin:0 0 14px;color:#1b2b3c}
+.sess.cnt .s-elara__who,.sess.amb-camins .s-elara__who{display:flex;align-items:center;gap:12px;margin:18px 0 20px;font-size:15px;color:#4a5866}
+.sess.cnt .s-elara__who img,.sess.amb-camins .s-elara__who img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.sess.cnt .s-elara__who strong,.sess.amb-camins .s-elara__who strong{color:#1b2b3c;font-weight:600}
+.sess.cnt .s-elara__steps,.sess.amb-camins .s-elara__steps{background:#fff;border:1px solid #d3e3c8;border-radius:16px;padding:24px 24px 18px;list-style:none;margin:0}
+.sess.cnt .s-elara__steps h3,.sess.amb-camins .s-elara__steps h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#3f6b3a;margin:0 0 14px;font-family:var(--sans);font-weight:600}
+.sess.cnt .s-elara__steps ol,.sess.amb-camins .s-elara__steps ol{list-style:none;margin:0;padding:0;counter-reset:st}
+.sess.cnt .s-elara__steps li,.sess.amb-camins .s-elara__steps li{counter-increment:st;display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #edf3e8;font-size:16.5px;color:#1b2b3c}
+.sess.cnt .s-elara__steps li:first-child,.sess.amb-camins .s-elara__steps li:first-child{border-top:0}
+.sess.cnt .s-elara__steps li::before,.sess.amb-camins .s-elara__steps li::before{content:counter(st);flex:0 0 30px;height:30px;border-radius:50%;background:#b8d4a6;color:#0e2f55;font-weight:600;display:grid;place-items:center;font-size:14px}
+.sess.cnt .s-elara__steps .s-src,.sess.amb-camins .s-elara__steps .s-src{font-size:13.5px;color:#4a5866;margin:12px 0 0}
+.sess.cnt .s-elara .s-btn--line,.sess.amb-camins .s-elara .s-btn--line{border-color:#3f6b3a;color:#2d5229}
 @media(max-width:900px){
-.sess.cnt .s-elara{padding:48px 0}
-.sess.cnt .s-elara__in{grid-template-columns:1fr;gap:28px}
-.sess.cnt .s-elara .s-btn{width:100%}
+.sess.cnt .s-elara,.sess.amb-camins .s-elara{padding:48px 0}
+.sess.cnt .s-elara__in,.sess.amb-camins .s-elara__in{grid-template-columns:1fr;gap:28px}
+.sess.cnt .s-elara .s-btn,.sess.amb-camins .s-elara .s-btn{width:100%}
 }
-.sess.cnt .s-elara__steps strong{font-weight:600}
-.sess.cnt .s-elara__url{margin:10px 0 0!important;font-size:15px!important}
-.sess.cnt .s-elara__url a{color:#2d5229;text-decoration:underline;text-underline-offset:3px}
+.sess.cnt .s-elara__steps strong,.sess.amb-camins .s-elara__steps strong{font-weight:600}
+.sess.cnt .s-elara__url,.sess.amb-camins .s-elara__url{margin:10px 0 0!important;font-size:15px!important}
+.sess.cnt .s-elara__url a,.sess.amb-camins .s-elara__url a{color:#2d5229;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){
-.sess.cnt .s-elara__url{text-align:center}
+.sess.cnt .s-elara__url,.sess.amb-camins .s-elara__url{text-align:center}
 }
-.sess.cnt .s-puente{background:#fbfaf6;color:#1f2a37;padding:64px 0 60px;text-align:center;border-top:1px solid #e6e9ee}
-.sess.cnt .s-puente__in{max-width:760px;margin:0 auto;padding:0 20px}
-.sess.cnt .s-puente__in::before{content:"";display:block;width:84px;height:4px;margin:0 auto 26px;border-radius:2px;background:linear-gradient(90deg,#173a6b 0 50%,#3f6b3a 50% 100%)}
-.sess.cnt .s-puente h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 22px;color:#173a6b}
-.sess.cnt .s-puente p{font-size:18px;line-height:1.65;margin:0 0 16px;color:#2c3a4a}
-.sess.cnt .s-puente p:last-child{margin-bottom:0}
+.sess.cnt .s-puente,.sess.amb-camins .s-puente{background:#fbfaf6;color:#1f2a37;padding:64px 0 60px;text-align:center;border-top:1px solid #e6e9ee}
+.sess.cnt .s-puente__in,.sess.amb-camins .s-puente__in{max-width:760px;margin:0 auto;padding:0 20px}
+.sess.cnt .s-puente__in::before,.sess.amb-camins .s-puente__in::before{content:"";display:block;width:84px;height:4px;margin:0 auto 26px;border-radius:2px;background:linear-gradient(90deg,#173a6b 0 50%,#3f6b3a 50% 100%)}
+.sess.cnt .s-puente h2,.sess.amb-camins .s-puente h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 22px;color:#173a6b}
+.sess.cnt .s-puente p,.sess.amb-camins .s-puente p{font-size:18px;line-height:1.65;margin:0 0 16px;color:#2c3a4a}
+.sess.cnt .s-puente p:last-child,.sess.amb-camins .s-puente p:last-child{margin-bottom:0}
 @media(max-width:900px){
-.sess.cnt .s-puente{padding:44px 0}
-.sess.cnt .s-puente p{font-size:17px}
+.sess.cnt .s-puente,.sess.amb-camins .s-puente{padding:44px 0}
+.sess.cnt .s-puente p,.sess.amb-camins .s-puente p{font-size:17px}
 }
-.sess.cnt .s-elara .s-btn--two{display:inline-flex;flex-direction:column;align-items:center;gap:2px;padding:12px 30px;text-align:center}
-.sess.cnt .s-btn__l1{font-weight:600;font-size:16.5px}
-.sess.cnt .s-btn__l2{font-size:14.5px;opacity:.9}
-.sess.cnt .s-btn__l3{font-size:13.5px;margin-top:6px;padding-top:6px;border-top:1px solid #cfe0c5;width:100%;color:#3f6b3a}
-.sess.cnt .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sess.cnt .s-elara .s-btn--two,.sess.amb-camins .s-elara .s-btn--two{display:inline-flex;flex-direction:column;align-items:center;gap:2px;padding:12px 30px;text-align:center}
+.sess.cnt .s-btn__l1,.sess.amb-camins .s-btn__l1{font-weight:600;font-size:16.5px}
+.sess.cnt .s-btn__l2,.sess.amb-camins .s-btn__l2{font-size:14.5px;opacity:.9}
+.sess.cnt .s-btn__l3,.sess.amb-camins .s-btn__l3{font-size:13.5px;margin-top:6px;padding-top:6px;border-top:1px solid #cfe0c5;width:100%;color:#3f6b3a}
+.sess.cnt .sr-only,.sess.amb-camins .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sess.cnt .s-pagehead--img{padding:56px 0 340px;background:var(--c950)}
 .sess.cnt .s-pagehead--img .s-pagehead__in{z-index:2}
 .sess.cnt .s-pagehead__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}

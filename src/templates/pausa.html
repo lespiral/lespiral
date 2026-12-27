@@ -5,8 +5,9 @@
    Capçalera mínima: logo i botó cap a la inscripció (#curs). Sense enllaços des de la resta del web. #}
 {% set minimal_header = true %}
 {% block content %}
-<div class="sess pausa">
+<div class="sess pausa amb-camins">
 {{ page.html|fix }}
+{% include "bloc_camins.html" %}
 </div>
 <script>
 /* Reproductors (meditació i conte): només reprodueixen des d'aquesta pàgina, sense botó de descàrrega ni dades de seguiment */

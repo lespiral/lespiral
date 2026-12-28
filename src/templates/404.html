@@ -17,7 +17,7 @@
 <section class="band band--white">
   <div class="wrap">
     <div class="band__head"><p class="band__title">Últimos artículos</p></div>
-    <ul class="posts">{% for a in articles[:3] %}{{ post_card(a) }}{% endfor %}</ul>
+    <ul class="posts">{% for a in (articles|rejectattr('nomes_llistats')|list)[:3] %}{{ post_card(a) }}{% endfor %}</ul>
   </div>
 </section>
 <section class="band band--soft">

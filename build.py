@@ -792,8 +792,9 @@ for i, a in enumerate(articles):
     if not want(a["path"]):
         continue
     lang = a.get("lang", "es")
-    newer = articles[i - 1] if i > 0 else None
-    older = articles[i + 1] if i + 1 < len(articles) else None
+    # «nomes_llistats»: surt als llistats, mapa i feeds, però no als blocs de recents ni a la navegació dels altres articles
+    newer = next((x for x in reversed(articles[:i]) if not x.get("nomes_llistats")), None)
+    older = next((x for x in articles[i + 1:] if not x.get("nomes_llistats")), None)
     out = render("article.html", a["path"], article=a, lang=lang, page_title=a.get("seo_title") or a["title"],
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=newer, older=older,
                  ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], lang,
@@ -806,7 +807,7 @@ for a in ca_articles:
         continue
     out = render("article.html", a["path"], article=a, lang="ca", page_title=a.get("seo_title") or a["title"],
                  description=a.get("description"), og_type="article", og_image=a.get("og_image"), newer=None, older=None,
-                 robots_meta=CA_ROBOTS, chrome=CA_CHROME, ca_recent=[x for x in ca_articles if x["path"] != a["path"]],
+                 robots_meta=CA_ROBOTS, chrome=CA_CHROME, ca_recent=[x for x in ca_articles if x["path"] != a["path"] and not x.get("nomes_llistats")],
                  ld=json_ld("article", a["path"], ld_titol(a)[0], ld_titol(a)[1], "ca", a["published"], a.get("modified"), a.get("image"), a.get("keyword"), a["title"]))
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 

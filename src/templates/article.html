@@ -24,7 +24,7 @@
     </div>
   </div>
 </article>
-{% set recent = ca_recent if cac else articles|rejectattr('path', 'equalto', article.path)|list %}
+{% set recent = ca_recent if cac else articles|rejectattr('path', 'equalto', article.path)|rejectattr('nomes_llistats')|list %}
 {% if recent %}
 <section class="band band--soft" aria-labelledby="h-recents">
   <div class="wrap">

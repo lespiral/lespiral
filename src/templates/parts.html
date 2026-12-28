@@ -201,7 +201,7 @@
 {% macro post_card(a, excerpt=none, alt=false) -%}
 <li class="post reveal">
   <a class="post__link" href="{{ a.url|u }}">
-    {% if a.image %}<span class="post__img">{{ image(a.image, a.title if alt else '', '(max-width: 700px) 100vw, 400px') }}</span>{% endif %}
+    {% if a.image %}<span class="post__img">{{ image(a.card_image or a.image, a.title if alt else '', '(max-width: 700px) 100vw, 400px') }}</span>{% endif %}
     <span class="post__body">
       <time class="post__date" datetime="{{ a.published }}">{{ a.date_text }}</time>
       <span class="post__title">{{ a.title }}</span>

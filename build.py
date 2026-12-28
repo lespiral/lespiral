@@ -195,7 +195,7 @@ for _i, _p in enumerate(pages):
             continue
         pages[_i] = {**_copy.deepcopy(_orig[_p["copy_of"]]), **_p}
 articles =[a for a in (load_json(f) for f in sorted((DATA / "articles").glob("*.json"))) if a]
-articles.sort(key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+articles.sort(key=lambda a: (a["published"], a.get("ordre", 0), a.get("ordre", 0), a.get("ordre", 0), a.get("wp_id", 0)), reverse=True)
 for a in articles:
     a["date_text"] = fecha(a["published"], a.get("lang", "es"))
     a["summary"] = plain(a["html"], 28)
@@ -278,7 +278,7 @@ for a in ca_articles:
     a["date_text"] = fecha(a["published"], "ca")
     a["summary"] = plain(a["html"], 28)
     a["url"] = "/" + a["path"] + "/"
-ca_articles.sort(key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+ca_articles.sort(key=lambda a: (a["published"], a.get("ordre", 0), a.get("ordre", 0), a.get("ordre", 0), a.get("wp_id", 0)), reverse=True)
 
 
 def ca_deep(o):
@@ -661,7 +661,7 @@ for p in pages:
 for p in ca_pages:
     assign_bands(p)
 # Llistat d'articles en català (per a /ca/articles/): les traduccions i l'article que ja era en català
-ca_list = sorted(ca_articles + [a for a in articles if a.get("lang") == "ca"], key=lambda a: (a["published"], a.get("wp_id", 0)), reverse=True)
+ca_list = sorted(ca_articles + [a for a in articles if a.get("lang") == "ca"], key=lambda a: (a["published"], a.get("ordre", 0), a.get("ordre", 0), a.get("ordre", 0), a.get("wp_id", 0)), reverse=True)
 env.globals.update(ca_list=ca_list)
 
 PAGES_DONE = []

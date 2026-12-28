@@ -166,6 +166,13 @@
   });
 })();
 
+/* Alta al butlletí (formulari públic de Brevo), per al formulari de contacte i per al bloc dels articles.
+   no-cors: no es pot llegir la resposta; la promesa només falla si la petició no surt. Brevo envia el correu de confirmació. */
+window.espiralSubscribe = function (url, mail, signal) {
+  var d = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
+  return fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: d, signal: signal });
+};
+
 /* Formulari de contacte (/contacto-3/ i /ca/contacte/): envia a Google Apps Script (i, si es marca la casella, el correu a Brevo). No desa res al navegador. */
 (function () {
   var form = document.querySelector('.cform__form');
@@ -217,10 +224,6 @@
     btn.textContent = label;
     status.textContent = txt('e-' + code) || txt('e-servidor');
   }
-  function subscribe(url, mail) {   // no-cors: no es pot llegir la resposta; Brevo envia el correu de confirmació
-    var d = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
-    fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: d }).catch(function () {});
-  }
   function send() {
     var data = new URLSearchParams();
     Array.prototype.forEach.call(form.elements, function (el) {
@@ -241,7 +244,7 @@
         done.textContent = txt('ok').replace(/\{corre[uo]\}/, function () { return mail; });
         var news = document.getElementById('cf-butlleti');   // casella opcional: només el correu, al formulari públic de Brevo
         if (news && news.checked) {
-          subscribe(news.getAttribute('data-brevo'), mail);
+          window.espiralSubscribe(news.getAttribute('data-brevo'), mail).catch(function () {});
           done.textContent += ' ' + news.getAttribute('data-ok');
         }
         form.hidden = true;
@@ -264,5 +267,69 @@
     btn.setAttribute('aria-disabled', 'true');   // no «disabled»: el focus del teclat no es perd
     btn.textContent = txt('sending');
     setTimeout(send, Math.max(0, 3000 - (Date.now() - loaded)));   // el servei ignora el que arriba abans de 3 s
+  });
+})();
+
+/* Bloc de butlletí al final dels articles. Res de Brevo fins que es prem el botó; no desa res al navegador. */
+(function () {
+  var form = document.querySelector('.news__form');
+  if (!form || !window.fetch || !window.URLSearchParams) return;   // sense això queda l'enllaç al formulari de Brevo
+  var box = form.closest('.news'), ask = box.querySelector('.news__ask'), done = box.querySelector('.news__done');
+  var mail = form.querySelector('input[type=email]'), consent = form.querySelector('input[type=checkbox]');
+  var trap = form.querySelector('.news__trap input'), btn = form.querySelector('button[type=submit]');
+  var status = form.querySelector('.news__status'), fail = form.querySelector('.news__fail');
+  var label = btn.textContent, busy = false;
+  box.querySelector('.news__nojs').hidden = true;
+  form.hidden = false;
+
+  function valid(el) {
+    return el.type === 'checkbox' ? el.checked : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim());
+  }
+  function mark(el, msg) {
+    var p = document.getElementById(el.id + '-error');
+    p.textContent = msg || '';
+    p.hidden = !msg;
+    if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', p.id); }
+    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+  }
+  form.addEventListener('input', function (e) {
+    if (e.target.getAttribute('aria-invalid') && valid(e.target)) mark(e.target, '');
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    var bad = [mail, consent].filter(function (el) {
+      var ok = valid(el);
+      mark(el, ok ? '' : el.getAttribute('data-error'));
+      return !ok;
+    });
+    fail.hidden = true;
+    status.textContent = '';
+    if (bad.length) { bad[0].focus(); return; }
+    if (trap.value) return;   // camp trampa: no s'envia res
+    busy = true;
+    btn.setAttribute('aria-disabled', 'true');
+    btn.textContent = form.getAttribute('data-sending');
+    var address = mail.value.trim();
+    var stop = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (stop) stop.abort(); }, 30000);
+    window.espiralSubscribe(form.getAttribute('data-brevo'), address, stop ? stop.signal : undefined)
+      .then(function () {
+        clearTimeout(timer);
+        done.querySelector('.news__mail').textContent = address;
+        ask.hidden = true;
+        done.hidden = false;
+        box.setAttribute('aria-labelledby', 'nl-done');
+        document.getElementById('nl-done').focus();
+      })
+      .catch(function () {
+        clearTimeout(timer);
+        busy = false;
+        btn.removeAttribute('aria-disabled');
+        btn.textContent = label;
+        status.textContent = fail.textContent;
+        status.classList.add('sr-only');
+        fail.hidden = false;
+      });
   });
 })();

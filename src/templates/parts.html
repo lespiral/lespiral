@@ -367,3 +367,41 @@
 </section>
 {% endif %}
 {%- endmacro %}
+
+{# Bloc de butlletí al final dels articles (disseny de «Gestor de disseny», 28/12/2026). L'idioma és el de l'article.
+   Reutilitza els formularis públics de Brevo de data/site.json (form.butlleti). Res de Brevo es carrega abans de prémer el botó. #}
+{% macro news_block(ca) -%}
+{% set url = site.form.butlleti.ca if ca else site.form.butlleti.es %}
+{% set privacy = ('/ca/politica-de-privacitat/' if ca else '/politica-de-privacidad/')|u %}
+<section class="news" aria-labelledby="nl-title">
+  <p class="news__kicker">{{ 'Butlletí' if ca else 'Boletín' }}</p>
+  <div class="news__ask">
+    <h2 class="news__t" id="nl-title">{{ "Vols que t'avisem quan hi hagi coses noves?" if ca else '¿Quieres que te avisemos cuando haya algo nuevo?' }}</h2>
+    <p class="news__p">{{ "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis." if ca else 'Te enviamos artículos y actividades por correo, como máximo una vez a la semana. Puedes darte de baja cuando quieras.' }}</p>
+    <p class="news__nojs"><a href="{{ url }}" target="_blank" rel="noopener">{{ "Apunta't al butlletí" if ca else 'Apúntate al boletín' }}&nbsp;↗</a></p>
+    <form class="news__form" method="post" novalidate hidden data-brevo="{{ url }}"
+      data-sending="{{ 'Enviant…' if ca else 'Enviando…' }}">
+      <div class="news__field">
+        <label for="nl-email">{{ 'Correu electrònic' if ca else 'Correo electrónico' }}</label>
+        <input id="nl-email" type="email" autocomplete="email" required data-error="{{ 'Escriu un correu vàlid, com ara nom@exemple.com.' if ca else 'Escribe un correo válido, como nombre@ejemplo.com.' }}">
+        <p class="news__error" id="nl-email-error" hidden></p>
+      </div>
+      <div class="news__trap" aria-hidden="true"><label for="nl-empresa">Empresa</label><input id="nl-empresa" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="news__field">
+        <label class="news__check"><input id="nl-consent" type="checkbox" autocomplete="off" required data-error="{{ 'Marca la casella per poder apuntar-te.' if ca else 'Marca la casilla para poder apuntarte.' }}"><span>{{ "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana)." if ca else "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana)." }}</span></label>
+        <p class="news__error" id="nl-consent-error" hidden></p>
+      </div>
+      <p class="news__status" aria-live="polite"></p>
+      <p class="news__send"><button type="submit" class="btn btn--outline">{{ "Apunta'm al butlletí" if ca else 'Apuntarme al boletín' }}</button></p>
+      <p class="news__fail" hidden>{{ "No hem pogut enviar-ho. Torna-ho a provar o" if ca else 'No hemos podido enviarlo. Vuelve a probarlo o' }} <a href="{{ url }}" target="_blank" rel="noopener">{{ "apunta't des d'aquest enllaç" if ca else 'apúntate desde este enlace' }}&nbsp;↗</a></p>
+      <p class="news__legal">{% if ca %}Responsable: Aleix Boronat Monfort. Fem servir el teu correu només per enviar-te el butlletí, amb l'eina Brevo, perquè hi consents. Pots donar-te de baixa des de cada correu i exercir els teus drets a {{ site.contact.email }}. <a href="{{ privacy }}">Política de privacitat</a>{% else %}Responsable: Aleix Boronat Monfort. Usamos tu correo solo para enviarte el boletín, con la herramienta Brevo, porque lo consientes. Puedes darte de baja desde cada correo y ejercer tus derechos en {{ site.contact.email }}. <a href="{{ privacy }}">Política de privacidad</a>{% endif %}</p>
+    </form>
+  </div>
+  <div class="news__done" hidden>
+    <h2 class="news__t" id="nl-done" tabindex="-1">{{ "Falta un pas: confirma l'alta des del teu correu" if ca else 'Falta un paso: confirma el alta desde tu correo' }}</h2>
+    <p class="news__p">{% if ca %}Obre el correu de confirmació que enviem a <strong class="news__mail"></strong>. Fins que no el confirmis, no rebràs el butlletí.{% else %}Abre el correo de confirmación que enviamos a <strong class="news__mail"></strong>. Hasta que no lo confirmes, no recibirás el boletín.{% endif %}</p>
+    <p class="news__p">{{ 'Pot trigar uns minuts. Mira també la carpeta de correu brossa.' if ca else 'Puede tardar unos minutos. Mira también la carpeta de spam.' }}</p>
+    <p class="news__link"><a href="{{ url }}" target="_blank" rel="noopener">{{ "Si no arriba, apunta't des d'aquest enllaç" if ca else 'Si no llega, apúntate desde este enlace' }}&nbsp;↗</a></p>
+  </div>
+</section>
+{%- endmacro %}

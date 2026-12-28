@@ -61,7 +61,12 @@
     "_nota": "Formulari de contacte (/contacto-3/ i /ca/contacte/). endpoint: adreça de l'aplicació web de Google Apps Script «Formularis de les webs». Noms dels camps segons el codi del script (versió 5).",
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "web": "lespiral.cat",
-    "actiu": true
+    "actiu": true,
+    "_butlleti": "Formularis públics del butlletí a Brevo (sense clau API). site.js només hi envia el correu si es marca la casella i el missatge s'ha enviat bé. La confirmació per correu la fa Brevo.",
+    "butlleti": {
+      "ca": "https://c0c05098.sibforms.com/v2/serve/MUIFAGaFR6V7yFVfIwqpxWw2DaPJRZVae1JEAr5Ggumlp-H09-QT9qUTXCcBeBNXPvxxG_yo_jqREmXVWaj5fXMs2vHUZxUyIm6GTioOe5eli58BrugRhhKIyMLft_xn9bs0gyrqC3w7zMXHjxmp84qXHccNQ1Egw_uzSrcebydqoKSl9Qo5O49CHCtxRRMK0aKlw-KCK4Wv4YsgNg==",
+      "es": "https://c0c05098.sibforms.com/v2/serve/MUIFAOlvDLtJJJu2G6RJOKZGiUBkuTuGU8SeUMkYP5WVUthXms1kcJG3mDdHdQMYD7N7wQ_DpQDC0bdULEDauES4mzV5CjuL_TkpJwm24prfVeRaZ302V6YdxyM1JmMdgXARpMPnI0mS8_xUOAUhhjvIUsY0zHbnnyVOWrpSIyUX3J1yiloBe7BYYwTHCGztt01xKkRPic22OW85Uw=="
+    }
   },
   "maps": {
     "_nota": "reviews_on: true mostra les ressenyes noves (apartat «Opiniones de Google» antic retirat); false torna a l'apartat antic. A cada ressenya, on: false la retira. Textos literals de Google, no es corregeixen.",

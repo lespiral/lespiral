@@ -166,7 +166,7 @@
   });
 })();
 
-/* Formulari de contacte (/contacto-3/ i /ca/contacte/): envia a Google Apps Script. No desa res al navegador. */
+/* Formulari de contacte (/contacto-3/ i /ca/contacte/): envia a Google Apps Script (i, si es marca la casella, el correu a Brevo). No desa res al navegador. */
 (function () {
   var form = document.querySelector('.cform__form');
   if (!form || !window.fetch || !window.URLSearchParams) return;   // sense això queden el telèfon i el correu
@@ -217,6 +217,10 @@
     btn.textContent = label;
     status.textContent = txt('e-' + code) || txt('e-servidor');
   }
+  function subscribe(url, mail) {   // no-cors: no es pot llegir la resposta; Brevo envia el correu de confirmació
+    var d = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
+    fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: d }).catch(function () {});
+  }
   function send() {
     var data = new URLSearchParams();
     Array.prototype.forEach.call(form.elements, function (el) {
@@ -235,6 +239,11 @@
         if (!r || r.ok !== true) return fail(r && r.error);
         var mail = form.elements.email.value.trim();
         done.textContent = txt('ok').replace(/\{corre[uo]\}/, function () { return mail; });
+        var news = document.getElementById('cf-butlleti');   // casella opcional: només el correu, al formulari públic de Brevo
+        if (news && news.checked) {
+          subscribe(news.getAttribute('data-brevo'), mail);
+          done.textContent += ' ' + news.getAttribute('data-ok');
+        }
         form.hidden = true;
         done.hidden = false;
         done.focus();

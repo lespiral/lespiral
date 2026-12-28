@@ -519,7 +519,7 @@
       "html": "Últims articles de psicologia"
      },
      {
-      "t": "articles",
+      "t": "articles", "portada": true,
       "n": 3,
       "row": true,
       "all": {

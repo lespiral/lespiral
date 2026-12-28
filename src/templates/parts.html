@@ -245,7 +245,7 @@
   {{ pagination(page.path, k, total) }}
   {% if b.cta %}{{ talk_cta() }}{% endif %}
 {% elif b.row %}
-  <ul class="posts posts--row" tabindex="0" aria-label="{{ ui.last_aria }}">{% for a in (arts|rejectattr('nomes_llistats')|list)[:b.n] %}{{ post_card(a, none, b.alt) }}{% endfor %}</ul>
+  <ul class="posts posts--row" tabindex="0" aria-label="{{ ui.last_aria }}">{% for a in (arts if b.portada else arts|rejectattr('nomes_llistats')|list)[:b.n] %}{{ post_card(a, none, b.alt) }}{% endfor %}</ul>
   {% if b.all %}<p class="morelink morelink--m"><a class="btn btn--outline" href="{{ b.all.href|u }}">{{ b.all.text }} {{ icon('arrow') }}</a></p>{% endif %}
 {% else %}
   <ul class="posts">{% for a in (arts|rejectattr('nomes_llistats')|list)[:b.n] %}{{ post_card(a) }}{% endfor %}</ul>

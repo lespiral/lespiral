@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% from "curs_svg.html" import spiral, ic %}
+{# Presentació del curs «40 setmanes de la transformació de Hara» (/ca/curs-40-setmanes-hara/). Textos a data/curs-40-hara.json.
+   Components de les pàgines de curs (tot dins «.curs»); els estils nous, «.h40-*». Sense formulari: no recull dades. #}
+{% block content %}
+{% set h = page.how %}
+<div class="curs curs--h40">
+<section class="pagehead">
+  {{ spiral() }}
+  <div class="wrap pagehead__in">
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1 class="pagehead__title">{{ page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+    <p class="micro">{{ page.micro }}</p>
+    <div class="actions">
+      <a class="btn btn--light" href="#demanar">{{ h.h }}</a>
+      <a class="btn btn--ghost" href="#sessions">Què hi trobaràs</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sessions"><div class="wrap"><div class="split split--img-left">
+  <img class="h40-cover" src="{{ page.image.src|u }}" width="{{ page.image.width }}" height="{{ page.image.height }}" alt="{{ page.image.alt }}">
+  <div><h2>{{ page.intro.h }}</h2><p>{{ page.intro.p }}</p></div>
+</div></div></section>
+
+<section class="band band--soft"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ page.facts.h }}</h2></div>
+  <div class="tiles">
+    {% for f in page.facts['items'] %}<div class="tile h40-fact"><div class="tile__i">{{ ic(f.icon) }}</div><p class="tile__l">{{ f.l }}</p><p class="tile__v">{{ f.v }}</p><p>{{ f.p }}</p></div>{% endfor %}
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ page.path_h }}</h2><p class="band__intro">{{ page.path_intro }}</p></div>
+  <ol class="h40-list">
+    {% for c in page.chapters %}<li><span class="h40-n" aria-hidden="true">{{ loop.index }}</span>{{ c }}</li>{% endfor %}
+  </ol>
+</div></section>
+
+<section class="band band--soft" id="demanar"><div class="wrap">
+  <div class="band__head"><h2 class="band__title">{{ h.h }}</h2></div>
+  <ol class="steps steps--3">
+    {% for s in h.steps %}<li class="step"><div class="step__n" aria-hidden="true">{{ loop.index }}</div><h3>{{ s.h }}</h3><p>{{ s.p }}{% if s.strong %} <strong>{{ s.strong }}</strong>{% endif %}</p></li>{% endfor %}
+  </ol>
+  <p class="h40-alert"><strong>{{ h.alert_strong }}</strong><br>{{ h.alert }}</p>
+  <p class="actions">
+    <a class="btn btn--primary" href="{{ h.signup }}" rel="noopener">{{ h.btn1 }}</a>
+    <a class="btn btn--wa" href="{{ site.contact.whatsapp }}?text={{ h.wa_msg|urlencode }}" rel="noopener">{{ h.btn2 }}</a>
+  </p>
+  <p class="h40-link">{{ h.link_label }} <a href="{{ h.signup }}" rel="noopener">{{ h.signup|replace('https://', '') }}</a></p>
+</div></section>
+
+<section class="band"><div class="wrap"><div class="h40-center">
+  <div class="band__head"><h2 class="band__title">{{ page.teacher.h }}</h2></div>
+  <h3>{{ page.teacher.name }}</h3>
+  <p>{{ page.teacher.p }}</p>
+</div></div></section>
+
+<section class="band band--soft"><div class="wrap"><div class="h40-center">
+  <div class="band__head"><h2 class="band__title">{{ page.help.h }}</h2></div>
+  <p>{{ page.help.p }}</p>
+  <p class="actions">
+    <a class="btn btn--primary" href="{{ page.help.btn1.href|u }}">{{ page.help.btn1.text }}</a>
+    <a class="btn btn--outline" href="{{ page.help.btn2.href|u }}">{{ page.help.btn2.text }}</a>
+  </p>
+  <p class="h40-call">Truca'ns al <a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a> o escriu-nos, i t'orientem.</p>
+  <p class="h40-urgent">{{ page.help.urgent }}</p>
+</div></div></section>
+</div>
+{% endblock %}

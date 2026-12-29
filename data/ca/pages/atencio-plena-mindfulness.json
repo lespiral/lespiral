@@ -144,6 +144,10 @@
         "label": "Inscripció gratuïta"
        }
       ]
+     },
+     {
+      "t": "text",
+      "html": "<p style=\"text-align:center\"><a href=\"/ca/curs-40-setmanes-hara/\">Curs gratuït de 40 setmanes d'Atenció Plena</a></p>"
      }
     ]
    ]

@@ -598,6 +598,10 @@ def simple_autop(t):
     return "".join(f"<p>{x.strip()}</p>" for x in re.split(r"\n\s*\n", t or "") if x.strip())
 
 
+curs40 = load_json(DATA / "curs-40-hara.json")
+curs40.update(og_image_width=curs40["image"]["width"], og_image_height=curs40["image"]["height"], og_image_alt=curs40["image"]["alt"])
+paths.add(curs40["path"])
+
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html", "xml"]), trim_blocks=True, lstrip_blocks=True)
 env.filters.update(cah=ca_href, u=u, fix=fix_html, plain=plain, fecha=fecha, row_kind=row_kind, group_buttons=group_buttons, wpautop=simple_autop)
 env.globals.update(cursos_ap=load_json(DATA / "cursos-atencio-plena.json"), anunci_ap=load_json(DATA / "anunci-atencio-plena.json"), icon=icon, img_info=img_info, site=site, noindex=NOINDEX, base=BASE, version=str(int(time.time())),
@@ -837,6 +841,17 @@ for pg in pausa_pages:
     ca = pg["lang"] == "ca"
     out = render("pausa.html", pg["path"], page=pg, lang=pg["lang"], page_title=pg["title"], description=pg["description"], og_type="article",
                  og_desc=pg.get("og_description"), og_image=pg["og_image"], ld=None, **({"robots_meta": CA_ROBOTS, "chrome": CA_CHROME} if ca else {}))
+    pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
+
+# Presentació del curs «40 setmanes de la transformació de Hara» (curs40.html; textos a data/curs-40-hara.json). Pàgina nova
+# només en català: «noindex, follow», fora de mapes i feeds, sense hreflang ni pestanya d'idioma. Només WebPage.
+if want(curs40["path"]):
+    url40 = canonical(curs40["path"])
+    ld40 = Markup(json.dumps({"@context": "https://schema.org", "@type": "WebPage", "@id": url40 + "#webpage", "url": url40,
+                              "name": curs40["seo_title"], "description": curs40["description"], "inLanguage": "ca",
+                              "datePublished": curs40["published"], "dateModified": curs40["modified"]}, ensure_ascii=False).replace("</", "<\\/"))
+    out = render("curs40.html", curs40["path"], page=curs40, lang="ca", page_title=curs40["seo_title"], description=curs40["description"],
+                 og_type="website", og_image=curs40["image"]["src"], ld=ld40, robots_meta=CA_ROBOTS, chrome=CA_CHROME)
     pending += out.count("[PENDENT") + out.count("[PER CONFIRMAR")
 
 # Arxius: /category/articulos/ (10 per pàgina) i /tag/<etiqueta>/, amb paginació, com ara

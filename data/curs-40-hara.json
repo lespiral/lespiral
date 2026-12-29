@@ -1,0 +1,106 @@
+{
+ "path": "ca/curs-40-setmanes-hara",
+ "lang": "ca",
+ "seo_title": "Curs gratuït d'Atenció Plena: 40 setmanes amb Hara | L'Espiral",
+ "description": "Curs gratuït i en línia d'Atenció Plena en català, per a les nostres comunitats de WhatsApp. Una sessió cada dilluns des del 4 de gener de 2027.",
+ "published": "2026-12-29",
+ "modified": "2026-12-29",
+ "title": "Atenció Plena (Mindfulness) a L'Espiral: les 40 setmanes de la transformació de Hara",
+ "kicker": "Curs gratuït · En línia · Des del 4 de gener",
+ "lead": "Un any de pràctica a poc a poc, des del Prat i en línia: cada setmana una sessió, una meditació i un conte de Hara.",
+ "micro": "Per a les persones de les nostres comunitats de WhatsApp · En català",
+ "image": {
+  "src": "/assets/img/curs-40-setmanes-hara.jpg",
+  "width": 760,
+  "height": 420,
+  "alt": "Portada del curs «Atenció Plena (Mindfulness): les 40 setmanes de la transformació de Hara», de L'Espiral, amb el dibuix d'un arbre, un camí i el sol."
+ },
+ "intro": {
+  "h": "Una sessió cada setmana",
+  "p": "Cada dilluns a les 10 h s'obre una sessió nova, amb una pàgina de recursos per meditar i un conte per escoltar o llegir. Les pots fer quan et vagi bé."
+ },
+ "facts": {
+  "h": "Quan, on i quant costa",
+  "items": [
+   {
+    "icon": "heart",
+    "l": "Preu",
+    "v": "Gratuït",
+    "p": "Per a les persones de les comunitats de WhatsApp."
+   },
+   {
+    "icon": "cal",
+    "l": "Quan",
+    "v": "Cada dilluns",
+    "p": "Del 4 de gener al 4 d'octubre de 2027, a les 10 h."
+   },
+   {
+    "icon": "play",
+    "l": "On",
+    "v": "En línia",
+    "p": "Al navegador o a l'app gratuïta de Thinkific."
+   },
+   {
+    "icon": "globe",
+    "l": "Idioma",
+    "v": "Català",
+    "p": "40 sessions en 8 capítols i una introducció."
+   }
+  ]
+ },
+ "path_h": "El recorregut",
+ "path_intro": "Comença amb una introducció, amb recomanacions de seguretat i avís legal.",
+ "chapters": [
+  "Els fonaments de la presència",
+  "Habitant el cos",
+  "Habitant les emocions",
+  "Reconeixent els pensaments",
+  "La pràctica bàsica",
+  "El cor i l'autocompassió",
+  "Mindfulness en les relacions",
+  "Viure despert: propòsit i acció"
+ ],
+ "how": {
+  "h": "Com demanar el curs",
+  "steps": [
+   {
+    "h": "Crea el teu compte",
+    "p": "A l'escola «L'Espiral - Elara Social». Si ja en tens un, entra-hi.",
+    "strong": "Si encara no ets a la comunitat, escriu SÍ al formulari."
+   },
+   {
+    "h": "Demana'ns el curs",
+    "p": "Escriu-nos per WhatsApp. El missatge ja surt escrit."
+   },
+   {
+    "h": "T'hi afegim",
+    "p": "Ho validem i t'avisem quan ja hi ets."
+   }
+  ],
+  "alert_strong": "Crear el compte no et dona accés al curs.",
+  "alert": "Cal que ens el demanis (pas 2).",
+  "btn1": "1 · Crear el compte",
+  "btn2": "2 · Demanar-lo per WhatsApp",
+  "link_label": "Enllaç per crear el compte:",
+  "signup": "https://espiral-elara-social.thinkific.com/users/sign_up",
+  "wa_msg": "Hola! He creat el compte a l'escola i voldria accedir al curs «Atenció Plena: les 40 setmanes de la transformació de Hara»."
+ },
+ "teacher": {
+  "h": "Qui ho imparteix",
+  "name": "Aleix Boronat",
+  "p": "Terapeuta gestalt i mentor de Mindfulness."
+ },
+ "help": {
+  "h": "Si vols acompanyament",
+  "p": "El curs és una pràctica que fas al teu ritme. Si sents que necessites un espai per a tu, a L'Espiral hi ha psicòlegs i terapeutes que et poden acompanyar, al Prat o en línia.",
+  "btn1": {
+   "text": "Conèixer la psicoteràpia individual",
+   "href": "/ca/psicoterapies/psicoterapia-adults/"
+  },
+  "btn2": {
+   "text": "Psicoteràpia en línia",
+   "href": "/ca/psicoterapies/psicoterapia-en-linia/"
+  },
+  "urgent": "No és un servei d'urgències: en cas d'urgència, truca al 112 o al 024."
+ }
+}

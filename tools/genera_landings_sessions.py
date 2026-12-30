@@ -17,7 +17,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 IMG = ROOT / "static/assets/img"
 AUD = ROOT / "static/assets/audio"
-THINKIFIC = "https://espiral-elara-social.thinkific.com/enroll/3982220"
+THINKIFIC = "https://espiral-elara-social.thinkific.com/enroll/3980400"
 
 # Enquadrament de la Hara a l'escriptori (object-position horitzontal; al mòbil és el de la taula anterior)
 POS_D = {2: "0%", 3: "60%", 4: "0%", 5: "63%"}
@@ -26,16 +26,16 @@ POS_D = {2: "0%", 3: "60%", 4: "0%", 5: "63%"}
 #     object-position mòbil, og CA, títol og CA, metàfora CA)
 S = {
     2: ("relaxacio-conscient", "Relaxació conscient", "Relajación consciente", "meditacio-2-relaxacio-conscient.mp3", "cuento-2-relajacion-consciente.mp3",
-        "capcalera-cuento-2-relajacion-consciente.jpg", "20%", "og-landing-sessio-2-relaxacio-conscient.jpg", "Aprèn a deixar anar la tensió",
+        "capcalera-cuento-2-relajacion-consciente.jpg", "20%", "og-landing-sessio-2-relaxacio-conscient-ritme.jpg", "Aprèn a deixar anar la tensió",
         "la metàfora dels dos gots d'aigua"),
     3: ("tornar-als-sentits", "Tornar als sentits", "Volver a los sentidos", "meditacio-3-tornar-als-sentits.mp3", "cuento-3-volver-a-los-sentidos.mp3",
-        "capcalera-cuento-3-volver-a-los-sentidos.jpg", "80%", "og-landing-sessio-3-tornar-als-sentits.jpg", "Aprèn a tornar als sentits",
+        "capcalera-cuento-3-volver-a-los-sentidos.jpg", "80%", "og-landing-sessio-3-tornar-als-sentits-ritme.jpg", "Aprèn a tornar als sentits",
         "la metàfora del pont cap a l'aquí i l'ara"),
     4: ("actitud-amable", "Una actitud amable", "Una actitud amable", "meditacio-4-una-actitud-amable.mp3", "cuento-4-una-actitud-amable.mp3",
-        "capcalera-cuento-4-una-actitud-amable.jpg", "12%", "og-landing-sessio-4-actitud-amable.jpg", "Aprèn a tractar-te amb amabilitat",
+        "capcalera-cuento-4-una-actitud-amable.jpg", "12%", "og-landing-sessio-4-actitud-amable-ritme.jpg", "Aprèn a tractar-te amb amabilitat",
         "la metàfora del nen que aprèn a caminar"),
     5: ("atencio-a-la-respiracio", "La consciència de la respiració", "La conciencia de la respiración", "meditacio-5-atencio-a-la-respiracio.mp3", "cuento-5-atencion-a-la-respiracion.mp3",
-        "capcalera-cuento-5-atencion-a-la-respiracion.jpg", "85%", "og-landing-sessio-5-atencio-a-la-respiracio.jpg", "Aprèn a ancorar-te en la respiració",
+        "capcalera-cuento-5-atencion-a-la-respiracion.jpg", "85%", "og-landing-sessio-5-atencio-a-la-respiracio-ritme.jpg", "Aprèn a ancorar-te en la respiració",
         "la metàfora del vaixell i l'àncora"),
 }
 
@@ -83,10 +83,10 @@ LANG = {
         "wafmt": "Te envío esto: una meditación corta y un cuento (en catalán) {t}.",
         # títol, descripció i og del castellà (indexable): PROPOSTA (Per confirmar)
         "meta": {
-            2: ("Meditación guiada de 12 minutos para soltar la tensión", "soltar la tensión", "la metáfora de los dos vasos de agua", "Aprende a soltar la tensión", "og-landing-sesion-2-relajacion-consciente-es.jpg"),
-            3: ("Meditación guiada de 11 minutos para volver a los sentidos", "volver a los sentidos y llegar al presente", "la metáfora del puente hacia el aquí y el ahora", "Aprende a volver a los sentidos", "og-landing-sesion-3-volver-a-los-sentidos-es.jpg"),
-            4: ("Meditación guiada de 14 minutos para tratarte con amabilidad", "tratarte con amabilidad", "la metáfora del niño que aprende a caminar", "Aprende a tratarte con amabilidad", "og-landing-sesion-4-una-actitud-amable-es.jpg"),
-            5: ("Meditación guiada de 10 minutos para anclarte en la respiración", "anclarte en la respiración", "la metáfora del barco y el ancla", "Aprende a anclarte en la respiración", "og-landing-sesion-5-atencion-a-la-respiracion-es.jpg"),
+            2: ("Meditación guiada de 12 minutos para soltar la tensión", "soltar la tensión", "la metáfora de los dos vasos de agua", "Aprende a soltar la tensión", "og-landing-sesion-2-relajacion-consciente-es-ritmo.jpg"),
+            3: ("Meditación guiada de 11 minutos para volver a los sentidos", "volver a los sentidos y llegar al presente", "la metáfora del puente hacia el aquí y el ahora", "Aprende a volver a los sentidos", "og-landing-sesion-3-volver-a-los-sentidos-es-ritmo.jpg"),
+            4: ("Meditación guiada de 14 minutos para tratarte con amabilidad", "tratarte con amabilidad", "la metáfora del niño que aprende a caminar", "Aprende a tratarte con amabilidad", "og-landing-sesion-4-una-actitud-amable-es-ritmo.jpg"),
+            5: ("Meditación guiada de 10 minutos para anclarte en la respiración", "anclarte en la respiración", "la metáfora del barco y el ancla", "Aprende a anclarte en la respiración", "og-landing-sesion-5-atencion-a-la-respiracion-es-ritmo.jpg"),
         },
     },
 }

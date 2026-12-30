@@ -997,7 +997,7 @@ main{padding-top:var(--topbar)}
   .curs .curs-spiral{width:300px;height:300px;right:-80px;bottom:-70px}
 }
 
-/* ===== Pàgines d'anunci dels cursos d'Atenció Plena (anunci.html): grup de gener 2027 i al teu ritme. Tot dins «.curs». ===== */
+/* ===== Pàgines d'anunci dels cursos d'Atenció Plena (anunci.html): cursos al teu ritme. Tot dins «.curs». ===== */
 .curs .spiral-box{display:grid;place-items:center;background:var(--c50);border:1px solid var(--c100);border-radius:14px;box-shadow:14px 14px 0 var(--c100);aspect-ratio:16/9;overflow:hidden}
 .curs .spiral-box .curs-spiral{position:static;width:auto;height:92%;max-width:100%;opacity:1}
 .curs .cursos-list{list-style:none}
@@ -1524,7 +1524,7 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
   .sess .s-card,.sess .s-btn{transition:none}
 }
 
-/* ===== Pàgina d'aterratge «Recursos gratuïts» (recursos.html; capçalera mínima i grup de gener amb targeta lateral). Tot dins «.curs» o «.topbar__min». ===== */
+/* ===== Pàgina d'aterratge «Recursos gratuïts» (recursos.html; capçalera mínima i els 4 cursos amb targeta lateral). Tot dins «.curs» o «.topbar__min». ===== */
 .topbar__min{display:flex;align-items:center;gap:12px;margin-left:auto;flex:none}
 .topbar__contact{white-space:nowrap}
 .topbar__contact-s{display:none}
@@ -1728,7 +1728,7 @@ html[lang="ca"] :is(h1,h2,h3,h4){overflow-wrap:break-word}
 /* Sessions en català: la part en cursiva del títol (H1) sempre a la línia de sota (23/12/2026). Només català; el castellà no canvia. */
 html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em}
 
-/* ===== Pàgines d'aterratge «Fer una pausa» (pausa.html): reproductor, secció de la Hara, grup de gener. Tot dins «.sess», classes «s-…». ===== */
+/* ===== Pàgines d'aterratge «Fer una pausa» (pausa.html): reproductor, secció de la Hara, els 4 cursos. Tot dins «.sess», classes «s-…». ===== */
 .sess.pausa .s-btn--primary{background:var(--c700);color:#fff}
 .sess.pausa .s-btn--primary:hover{background:var(--c800);color:#fff;transform:translateY(-1px);box-shadow:var(--shadow-hover)}
 .sess.pausa .s-band--player{padding-top:56px;padding-bottom:56px}
@@ -1782,7 +1782,7 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 .sess.pausa .s-hara__box>*+*{margin-top:14px}
 .sess.pausa .s-hara__box strong{color:#fff}
 .sess.pausa .s-hara .s-diary .s-kicker{color:var(--c700)}
-/* Grup de gener */
+/* Els 4 cursos */
 .sess.pausa .s-grup{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
 .sess.pausa .s-grup__main>*+*{margin-top:14px}
 .sess.pausa .s-grup h2{font-size:clamp(26px,3.2vw,36px);text-wrap:balance}

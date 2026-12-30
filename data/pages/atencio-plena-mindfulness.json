@@ -102,10 +102,10 @@
       "variant": "packs",
       "items": [
        {
-        "title": "Grupo de enero: cuatro cursos seguidos",
-        "text": "Empieza el 1 de enero de 2027. Cada día se abre una sesión nueva a las 9 h y avanzamos todas las personas por el mismo calendario. Las sesiones que te pierdas siguen disponibles.",
-        "href": "/atencio-plena-grup-gener-2027/",
-        "label": "Ver el grupo de enero",
+        "title": "Los cuatro cursos, a tu ritmo",
+        "text": "Con una sola inscripción accedes a los cuatro. Empiezas cuando quieras y las sesiones se abren a partir de ese día.",
+        "href": "/atencio-plena-ritme-personal/",
+        "label": "Ver los 4 cursos",
         "btn": true
        }
       ]
@@ -113,7 +113,7 @@
      {
       "t": "h",
       "tag": "p",
-      "html": "¿Prefieres empezar ya o hacer solo un curso? No hace falta apuntarse al grupo de enero. Aquí tienes los cuatro cursos por separado: elige el que te interese."
+      "html": "¿Prefieres hacer solo un curso? Aquí tienes los cuatro cursos por separado: elige el que te interese."
      },
      {
       "t": "tcards",

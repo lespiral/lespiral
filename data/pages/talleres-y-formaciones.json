@@ -561,12 +561,12 @@
        {
         "t": "h",
         "tag": "p",
-        "html": "Cuatro cursos gratuitos y en línea, en catalán. Puedes hacerlos con el grupo de enero de 2027 (una sesión nueva cada día desde el 1 de enero) o a tu ritmo."
+        "html": "Cuatro cursos gratuitos y en línea, en catalán. Puedes empezar cuando quieras y hacerlos a tu ritmo."
        },
        {
         "t": "btn",
-        "text": "Ver el grupo de enero",
-        "href": "/atencio-plena-grup-gener-2027/"
+        "text": "Ver los 4 cursos",
+        "href": "/atencio-plena-ritme-personal/"
        }
       ]
      }

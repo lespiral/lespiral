@@ -63,9 +63,9 @@
     [
      {
       "t": "strip",
-      "text": "Cursos gratuitos de Atención Plena (en catalán) · desde el 1 de enero",
-      "label": "Ver el grupo de enero",
-      "href": "/atencio-plena-grup-gener-2027/"
+      "text": "Cursos gratuitos de Atención Plena (en catalán) · a tu ritmo",
+      "label": "Ver los 4 cursos",
+      "href": "/atencio-plena-ritme-personal/"
      }
     ]
    ],
@@ -798,20 +798,20 @@
    "top": [
     {
      "t": "promo",
-     "tag": "Grupo especial · 1 de enero de 2027",
+     "tag": "A tu ritmo · Empieza cuando quieras",
      "title": "Atención Plena gratuita, en línea y en catalán",
-     "text": "Cuatro cursos de Atención Plena (Mindfulness), gratuitos y en línea, en catalán. Si te apetece, el 1 de enero empieza un grupo especial: todas las personas empiezan a la vez y siguen el mismo calendario, con una sesión nueva cada día a las 9 h.",
+     "text": "Cuatro cursos de Atención Plena (Mindfulness), gratuitos y en línea, en catalán. Con una sola inscripción accedes a los cuatro y empiezas el día que te vaya bien.",
      "btns": [
       {
-       "text": "Ver el grupo de enero",
-       "href": "/atencio-plena-grup-gener-2027/"
+       "text": "Ver los 4 cursos",
+       "href": "/atencio-plena-ritme-personal/"
       }
      ],
      "steps": [
       {
        "fig": "movil",
-       "alt": "Ilustración: una persona abstracta con el móvil en la mano y un reloj que marca las 9 h.",
-       "text": "Cada día se abre una sesión nueva, a las 9 h. La abres en el móvil cuando te vaya bien."
+       "alt": "Ilustración: una persona abstracta con el móvil en la mano y un reloj.",
+       "text": "Las sesiones se abren a partir del día en que te apuntas."
       },
       {
        "fig": "audio",
@@ -821,13 +821,13 @@
       {
        "fig": "grup",
        "alt": "Ilustración: cinco personas abstractas sentadas en arco, unidas por una línea de puntos.",
-       "text": "Y no vas solo: el grupo de enero sigue el mismo calendario, con otras personas practicando los mismos días."
+       "text": "Puedes parar cuando lo necesites y volver cuando te vaya bien."
       }
      ]
     },
     {
      "t": "note",
-     "text": "¿Prefieres empezar ya o hacer solo un curso? No hace falta apuntarse al grupo de enero. Aquí tienes los cuatro cursos por separado: elige el que te interese."
+     "text": "¿Prefieres hacer solo un curso? Aquí tienes los cuatro cursos por separado: elige el que te interese."
     }
    ],
    "band": "white",

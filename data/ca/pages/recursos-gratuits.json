@@ -16,22 +16,22 @@
  "kicker": "L'Espiral · En línia",
  "lead": "Hem rebut el teu missatge. Ens posarem en contacte amb tu abans de 24 hores.",
  "grup": {
-  "tag": "Comença l'1 de gener de 2027",
-  "h": "El grup de gener: els quatre cursos seguits",
-  "p1": "Un grup que fa els quatre cursos un darrere l'altre, per aquest ordre: quan acaba un curs, comença el següent. Hi ha una sessió nova cada dia a les 9 h i, si un dia no pots, la sessió t'espera. Són 101 sessions, de l'1 de gener a l'11 d'abril de 2027.",
+  "tag": "Al teu ritme · Comença quan vulguis",
+  "h": "Els quatre cursos, al teu ritme",
+  "p1": "Amb una sola inscripció tens accés a tots quatre: 101 sessions. Comences quan vulguis i les sessions s'obren a partir d'aquell dia.",
   "btn": "Inscripció gratuïta",
   "btn2": {
-   "text": "Veure el grup de gener",
-   "href": "/atencio-plena-grup-gener-2027/"
+   "text": "Veure els 4 cursos",
+   "href": "/atencio-plena-ritme-personal/"
   },
   "aside": {
-   "aria": "Els quatre cursos del grup de gener",
+   "aria": "Els quatre cursos",
    "chips": [
     "Gratuït",
     "En català · En línia"
    ]
   },
-  "id": "gener"
+  "id": "ritme"
  },
  "cursos": {
   "h": "O tria un sol curs",
@@ -42,22 +42,18 @@
   "items": [
    {
     "title": "Curs introductori de Mindfulness (gestió psicoemocional)",
-    "dates": "1 gen – 9 feb",
     "desc": "Pots començar des de zero. Hi ha pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració) que pots anar provant a poc a poc."
    },
    {
     "title": "Deslliurar-se de creences i patrons de pensament negatius",
-    "dates": "10 feb – 5 març",
     "desc": "Pots explorar les creences i els patrons de pensament que et sonen i practicar observar-los amb curiositat."
    },
    {
     "title": "Por, ansietat i Mindfulness (gestió psicoemocional)",
-    "dates": "6 – 26 març",
     "desc": "Pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme."
    },
    {
     "title": "Transformar el patiment amb Mindfulness (gestió psicoemocional)",
-    "dates": "27 març – 11 abril",
     "desc": "Pots conèixer i practicar R.A.I.N. (Reconèixer, Acceptar, Investigar i Nodrir), una manera de mirar les situacions difícils."
    }
   ]
@@ -75,7 +71,7 @@
    },
    {
     "h": "Entra al curs",
-    "p": "Hi pots entrar des del navegador o amb l'app gratuïta de Thinkific. Si t'apuntes al grup de gener, la primera sessió s'obre l'1 de gener a les 9 h."
+    "p": "Hi pots entrar des del navegador o amb l'app gratuïta de Thinkific. Les sessions s'obren a partir del dia que t'hi apuntes."
    }
   ]
  },
@@ -95,10 +91,10 @@
   "h3": "Pots començar de dues maneres",
   "cards": [
    {
-    "h": "Fer-los tots seguits",
-    "p": "Un grup que comença l'1 de gener de 2027: els quatre cursos un darrere l'altre, amb una sessió nova cada dia a les 9 h.",
-    "a": "Veure el grup de gener",
-    "href": "#gener"
+    "h": "Els quatre, al teu ritme",
+    "p": "Amb una sola inscripció tens accés a tots quatre i comences el dia que et vagi bé.",
+    "a": "Veure els 4 cursos",
+    "href": "#ritme"
    },
    {
     "h": "Triar un sol curs",

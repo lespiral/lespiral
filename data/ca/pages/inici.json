@@ -62,9 +62,9 @@
     [
      {
       "t": "strip",
-      "text": "Cursos gratuïts d'Atenció Plena · des de l'1 de gener",
-      "label": "Veure el grup de gener",
-      "href": "/atencio-plena-grup-gener-2027/"
+      "text": "Cursos gratuïts d'Atenció Plena · al teu ritme",
+      "label": "Veure els 4 cursos",
+      "href": "/atencio-plena-ritme-personal/"
      }
     ]
    ],
@@ -797,20 +797,20 @@
    "top": [
     {
      "t": "promo",
-     "tag": "Grup especial · 1 de gener de 2027",
+     "tag": "Al teu ritme · Comença quan vulguis",
      "title": "Atenció Plena gratuïta, en línia i en català",
-     "text": "Quatre cursos d'Atenció Plena (Mindfulness), gratuïts i en línia, en català. Si t'abelleix, l'1 de gener comença un grup especial: totes les persones comencen alhora i segueixen el mateix calendari, amb una sessió nova cada dia a les 9 h.",
+     "text": "Quatre cursos d'Atenció Plena (Mindfulness), gratuïts i en línia, en català. Amb una sola inscripció tens accés a tots quatre i comences el dia que et vagi bé.",
      "btns": [
       {
-       "text": "Veure el grup de gener",
-       "href": "/atencio-plena-grup-gener-2027/"
+       "text": "Veure els 4 cursos",
+       "href": "/atencio-plena-ritme-personal/"
       }
      ],
      "steps": [
       {
        "fig": "movil",
-       "alt": "Il·lustració: una persona abstracta amb el mòbil a la mà i un rellotge que marca les 9 h.",
-       "text": "Cada dia s'obre una sessió nova, a les 9 h. L'obres al mòbil quan et vagi bé."
+       "alt": "Il·lustració: una persona abstracta amb el mòbil a la mà i un rellotge.",
+       "text": "Les sessions s'obren a partir del dia que t'hi apuntes."
       },
       {
        "fig": "audio",
@@ -820,13 +820,13 @@
       {
        "fig": "grup",
        "alt": "Il·lustració: cinc persones abstractes assegudes en arc, unides per una línia de punts.",
-       "text": "I no vas sol: el grup de gener segueix el mateix calendari, amb altres persones practicant els mateixos dies."
+       "text": "Pots parar quan ho necessitis i tornar-hi quan et vagi bé."
       }
      ]
     },
     {
      "t": "note",
-     "text": "Prefereixes començar ja o fer només un curs? No cal apuntar-se al grup de gener. Aquí tens els quatre cursos per separat: tria el que t'interessi."
+     "text": "Prefereixes fer només un curs? Aquí tens els quatre cursos per separat: tria el que t'interessi."
     }
    ],
    "band": "white",

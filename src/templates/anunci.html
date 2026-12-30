@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "curs_svg.html" import spiral, ic, illu %}
-{# Pàgina d'anunci dels quatre cursos gratuïts d'Atenció Plena (grup de gener 2027 / al teu ritme). Textos comuns a data/anunci-atencio-plena.json;
+{# Pàgina d'anunci dels quatre cursos gratuïts d'Atenció Plena (al teu ritme). Textos comuns a data/anunci-atencio-plena.json;
    textos de cada pàgina a data/pages/<adreça>.json; els quatre cursos (títol, sessions, adreça), a data/cursos-atencio-plena.json.
    Mateixos components que curs.html; els estils nous van dins «.curs» (src/site.css). Una sola crida: «Inscripció gratuïta». #}
 {% set a = anunci_ap %}
@@ -116,8 +116,8 @@
 </div></div></section>
 
 {% if not page.sense_xlinks %}<section class="band band--slim"><div class="wrap">
-  <p class="xlinks"><a href="{{ page.other.href|u }}">{{ page.other.text }}</a></p>
-  <p class="xlinks"><a href="{{ '/ca/atencio-plena-mindfulness/'|u }}">Totes les propostes d'Atenció Plena (mindfulness) de L'Espiral</a></p>
+{% if page.other %}  <p class="xlinks"><a href="{{ page.other.href|u }}">{{ page.other.text }}</a></p>
+{% endif %}  <p class="xlinks"><a href="{{ '/ca/atencio-plena-mindfulness/'|u }}">Totes les propostes d'Atenció Plena (mindfulness) de L'Espiral</a></p>
 </div></section>
 {% endif %}
 

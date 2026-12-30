@@ -8,7 +8,7 @@
 {% set minimal_header = true %}
 {% set cu = cursos_ap %}
 {% set g = page.grup %}
-{% set enroll_grup = cu.enroll_base ~ '3982220' %}
+{% set enroll_grup = cu.enroll_base ~ '3980400' %}
 {% block content %}
 <div class="curs curs--recursos">
 <section class="pagehead">
@@ -53,7 +53,7 @@
     {% if g.aside.pend %}<p><span class="tbc">{{ g.aside.pend }}</span></p>{% endif %}
     <ol class="rec-list">
       {% for it in page.cursos['items'] %}
-      <li><span class="rec-list__t">{{ it.title }}</span><span class="rec-list__d">{{ it.dates }}</span></li>
+      <li><span class="rec-list__t">{{ it.title }}</span>{% if it.dates %}<span class="rec-list__d">{{ it.dates }}</span>{% endif %}</li>
       {% endfor %}
     </ol>
   </aside>

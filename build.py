@@ -994,6 +994,11 @@ else:
 if (ROOT / "CNAME").exists():
     shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 
+# Imatges de compartir (data/og.json): només toca les etiquetes og:image i twitter de cada pàgina
+sys.path.insert(0, str(ROOT / "tools"))
+from aplica_og import aplica as aplica_og
+aplica_og(OUT, SITE_URL)
+
 # Enllaços interns de les dades que no porten enlloc
 known = internal_targets() | {"/" + a["path"] + "/" for a in ca_articles} | {"/" + p["path"] + "/" for p in ca_pages} | {"/" + o.strip("/") + "/" for o in site.get("redirects", {})} | {"/" + g[0] + "/" for g in groups} | {"/feed/", "/category/articulos/feed/"}
 broken = set()

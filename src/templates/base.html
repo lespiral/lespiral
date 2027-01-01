@@ -44,9 +44,9 @@
 
   <header class="topbar">
     <div class="wrap topbar__in">
-      <a class="brand" href="{{ (L.home or '/')|u }}" aria-label="{{ site.name }}{{ L.brand_aria_tail }}">
+      <a class="brand" href="{{ (L.home or '/')|u }}" aria-label="{{ site.name }} - {{ L.brand_kind }}{{ L.brand_aria_tail }}">
         <img class="brand__logo" src="{{ '/assets/img/logo-espiral.png'|u }}" alt="" width="52" height="52">
-        <span class="brand__text"><span class="brand__name">{{ site.name }}</span><span class="brand__sub">{% set tg = L.tagline.split(' · ') %}<span class="brand__sub-a">{{ tg[0] }}</span>{% if tg|length > 1 %}<span class="brand__sub-b"> · {{ tg[1] }}</span>{% endif %}</span></span>
+        <span class="brand__text"><span class="brand__name">{{ site.name }} <span class="brand__kind"><span class="brand__dash">- </span>{{ L.brand_kind }}</span></span><span class="brand__sub">{% set tg = L.tagline.split(' · ') %}<span class="brand__sub-a">{{ tg[0] }}</span>{% if tg|length > 1 %}<span class="brand__sub-b"> · {{ tg[1] }}</span>{% endif %}</span></span>
       </a>
       {# Capçalera mínima (pàgines d'aterratge per a WhatsApp, p. ex. recursos-gratuits): logo, pestanya d'idioma i botó de contacte; sense menú. #}
       {% if minimal_header %}

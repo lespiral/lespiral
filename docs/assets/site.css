@@ -1931,3 +1931,17 @@ html[lang="ca"] .sess:not(.cnt) .s-pagehead h1 em{display:block;margin-top:.12em
 .curs--h40 .h40-urgent{margin-top:16px;font-size:14px;color:var(--muted)}
 @media (max-width:980px){.curs--h40 .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.curs--h40 .split{grid-template-columns:1fr;gap:28px}}
 @media (max-width:640px){.curs--h40 .tiles,.curs--h40 .h40-list{grid-template-columns:1fr}}
+
+/* Nom complet a la capçalera: «L'Espiral - Centro de Psicoterapia», en dues línies perquè hi càpiga el menú */
+.topbar .brand__kind{display:block;font-size:14px;line-height:1.3}
+.topbar .brand__dash{display:none}
+@media (min-width:1024px){.topbar .brand__sub{display:none}.topbar .brand{flex:none}}
+@media (min-width:1024px) and (max-width:1439px){.menu__list{gap:15px}.menu__item>a{font-size:13.5px}}
+@media (min-width:1024px) and (max-width:1239px){
+  :root{--topbar:113px}
+  .topbar .topbar__in{flex-wrap:wrap;justify-content:center;height:auto;row-gap:2px;padding-top:8px;padding-bottom:8px}
+  .topbar .topbar__in>.brand{flex:0 0 100%;justify-content:center}
+}
+@media (max-width:640px){.topbar .brand__sub{display:none}}
+@media (max-width:420px){.topbar .brand__kind{font-size:12px}}
+@media (max-width:350px){.topbar .topbar__in{gap:6px}.topbar .brand__logo{width:32px;height:32px}.topbar .brand{gap:6px}.topbar .brand__kind{font-size:10px}.topbar .brand__name{font-size:17px}}
